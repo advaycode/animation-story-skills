@@ -1,0 +1,14 @@
+{
+ "slug": "001-forgotten-plant",
+ "title": "The forgotten plant",
+ "idea": "Three neighbours each look after a seedling in their own way and nothing happens. The pot nobody remembered grows past all three floors and flowers.",
+ "seconds": 13.0,
+ "music": "quirky",
+ "labels": [
+  {"lines": ["WATERS IT", "DAILY"], "room": 2, "t": 0.15, "tilt": -2.0},
+  {"lines": ["TALKS", "TO IT"], "room": 1, "t": 0.4, "tilt": 1.6},
+  {"lines": ["BOUGHT IT", "A LAMP"], "room": 0, "t": 0.65, "tilt": -1.2},
+  {"lines": ["FORGOT IT", "OUTSIDE"], "at": "flower", "t": 10.55, "tilt": 2.5, "size": 50, "point": "right"}
+ ],
+ "caption": "Waters it daily vs talks to it vs bought it a lamp vs 🌻\n\nWhich neighbour are you?\n\n#claymation #stopmotion #plantparent #houseplants #animation #relatable #reels"
+}

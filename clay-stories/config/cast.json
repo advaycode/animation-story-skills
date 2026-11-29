@@ -1,0 +1,447 @@
+{
+ "_note": "Original house cast. `model` drives the fruit puppets and `person` the clay people (config render.cast picks which); ids, names and voices are the same for both, so every script works with either. `tts` is the local Kokoro voice (pitch 1.0 = unchanged; >1 higher). look/tag text is only a human description.",
+ "fig": {
+  "name": "Fenn",
+  "archetype": "gentle underdog",
+  "look": "a small purple-brown fig with a short green stem, round wire glasses, patched green overalls, thin clay arms and legs, big worried brown eyes",
+  "tag": "the small fig in green overalls",
+  "voice": "soft warm young male voice, slightly hesitant, medium-high pitch",
+  "model": {
+   "shape": "fig",
+   "color": "#6b3f5e",
+   "height": 0.9,
+   "eye": "#5a3a22",
+   "top": {
+    "kind": "stem",
+    "color": "#5c8a3a"
+   },
+   "wrap": {
+    "color": "#4f8a4a",
+    "from": 0.0,
+    "to": 0.36,
+    "straps": true
+   },
+   "extras": [
+    "glasses"
+   ],
+   "shoe": "#8a5a2b"
+  },
+  "tts": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch": 1.04
+  },
+  "person": {
+   "height": 1.0,
+   "face": 0.54,
+   "head": 1.1,
+   "skin": "#efbd98",
+   "hair": {
+    "style": "fringe",
+    "color": "#8a5a34"
+   },
+   "top": {
+    "kind": "overalls",
+    "color": "#4f8a4a",
+    "color2": "#e9c46a",
+    "pattern": "rib"
+   },
+   "extras": [
+    "glasses"
+   ],
+   "shoe": "#8a5a2b"
+  },
+  "person_look": "a small clay young man with a brown fringe, round wire glasses, green overalls over a mustard ribbed shirt, big worried eyes",
+  "person_tag": "the small young man in green overalls and round glasses"
+ },
+ "lemon": {
+  "name": "Madame Citra",
+  "archetype": "status-obsessed boss",
+  "look": "a tall bright-yellow lemon with a teal headscarf, a pearl necklace, sharp arched eyebrows, thin clay arms and legs, narrow green eyes",
+  "tag": "the tall lemon in the teal headscarf",
+  "voice": "sharp clipped older female voice, low pitch, slow and commanding",
+  "model": {
+   "shape": "lemon",
+   "color": "#f2d23c",
+   "height": 1.35,
+   "eye": "#3f8a4a",
+   "top": {
+    "kind": "none"
+   },
+   "extras": [
+    "headscarf:#1f9a9a",
+    "pearls"
+   ],
+   "shoe": "#1f9a9a"
+  },
+  "tts": {
+   "voice": "bf_emma",
+   "speed": 0.92,
+   "pitch": 0.94
+  },
+  "person": {
+   "height": 1.42,
+   "face": 0.54,
+   "girth": 0.96,
+   "skin": "#f1cfae",
+   "brow": "#6b4a1e",
+   "hair": {
+    "style": "bun",
+    "color": "#e2c15a"
+   },
+   "top": {
+    "kind": "dress",
+    "color": "#1f9a9a",
+    "skirt": "#178486",
+    "pattern": "dots"
+   },
+   "extras": [
+    "pearls",
+    "earrings:#e9b93a"
+   ],
+   "shoe": "#157476"
+  },
+  "person_look": "a tall clay lady with a high lemon-blonde bun, a teal dress, a pearl necklace and gold earrings, sharp arched eyebrows",
+  "person_tag": "the tall lady in the teal dress and pearls"
+ },
+ "mango": {
+  "name": "Manny",
+  "archetype": "smooth-talking hustler",
+  "look": "a plump orange-red mango with a thin black moustache, a mustard checked blazer, a gold pocket watch chain, thin clay arms and legs, half-closed amber eyes",
+  "tag": "the plump mango in the mustard blazer",
+  "voice": "smooth fast male salesman voice, medium-low pitch, grinning tone",
+  "model": {
+   "shape": "mango",
+   "color": "#f08a2e",
+   "height": 1.05,
+   "eye": "#b8862a",
+   "top": {
+    "kind": "stem"
+   },
+   "wrap": {
+    "color": "#c9a227",
+    "from": 0.0,
+    "to": 0.4
+   },
+   "extras": [
+    "moustache",
+    "chain"
+   ],
+   "shoe": "#5a3a22"
+  },
+  "tts": {
+   "voice": "am_michael",
+   "speed": 1.1,
+   "pitch": 0.97
+  },
+  "person": {
+   "height": 1.24,
+   "face": 0.54,
+   "girth": 1.28,
+   "skin": "#dea076",
+   "hair": {
+    "style": "sidepart",
+    "color": "#3b2416"
+   },
+   "top": {
+    "kind": "jacket",
+    "color": "#c9a227",
+    "color2": "#f1e6cf",
+    "stripe": "#b3402e",
+    "pattern": "plain"
+   },
+   "bottom": {
+    "kind": "trousers",
+    "color": "#5a3a22"
+   },
+   "extras": [
+    "moustache:#3b2416",
+    "chain"
+   ],
+   "shoe": "#3d2a1c"
+  },
+  "person_look": "a plump clay man with dark brown side-parted hair, a thin moustache, a mustard jacket over a red striped shirt, a gold chain",
+  "person_tag": "the plump man in the mustard jacket with the thin moustache"
+ },
+ "radish": {
+  "name": "Ruby",
+  "archetype": "fearless kid",
+  "look": "a tiny pink-red radish with a leafy green ponytail, red rain boots, a yellow backpack, thin clay arms and legs, huge round black eyes",
+  "tag": "the tiny radish in red rain boots",
+  "voice": "bright quick child voice, very high pitch, excited",
+  "model": {
+   "shape": "radish",
+   "color": "#e2557a",
+   "height": 0.62,
+   "eye": "#161616",
+   "top": {
+    "kind": "ponytail",
+    "color": "#57a044"
+   },
+   "extras": [
+    "backpack:#f2c230",
+    "boots:#c8322b"
+   ],
+   "shoe": "#c8322b"
+  },
+  "tts": {
+   "voice": "af_nova",
+   "speed": 1.08,
+   "pitch": 1.22
+  },
+  "person": {
+   "height": 0.8,
+   "face": 0.54,
+   "head": 1.2,
+   "eyes": 1.08,
+   "skin": "#f3c7a6",
+   "hair": {
+    "style": "pigtails",
+    "color": "#b8432e",
+    "tie": "#f2c230"
+   },
+   "top": {
+    "kind": "dress",
+    "color": "#e2557a",
+    "skirt": "#cf446b",
+    "pattern": "dots"
+   },
+   "extras": [
+    "backpack:#f2c230",
+    "boots:#c8322b"
+   ],
+   "shoe": "#c8322b"
+  },
+  "person_look": "a tiny clay girl with red pigtails, a pink dress, red rain boots and a yellow backpack, huge round eyes",
+  "person_tag": "the little girl with red pigtails and red rain boots"
+ },
+ "coconut": {
+  "name": "Old Coco",
+  "archetype": "wise elder",
+  "look": "a round hairy brown coconut with bushy white eyebrows, a knitted grey cardigan, a wooden cane, thin clay arms and legs, sleepy kind eyes",
+  "tag": "the old coconut in the grey cardigan",
+  "voice": "slow gravelly elderly male voice, very low pitch, calm",
+  "model": {
+   "shape": "coconut",
+   "color": "#7a5236",
+   "height": 1.0,
+   "eye": "#4a3524",
+   "top": {
+    "kind": "none"
+   },
+   "wrap": {
+    "color": "#9a9a9a",
+    "from": 0.0,
+    "to": 0.4
+   },
+   "extras": [
+    "bushy_brows:#f2f2f2"
+   ],
+   "shoe": "#6b6b6b"
+  },
+  "tts": {
+   "voice": "bm_george",
+   "speed": 0.85,
+   "pitch": 0.86
+  },
+  "person": {
+   "height": 1.12,
+   "face": 0.54,
+   "girth": 1.08,
+   "skin": "#c29b7e",
+   "hair": {
+    "style": "bald",
+    "color": "#f0eee8"
+   },
+   "top": {
+    "kind": "cardigan",
+    "color": "#9a9a9a",
+    "color2": "#e8e2d2",
+    "pattern": "rib",
+    "button": "#5b5148"
+   },
+   "bottom": {
+    "kind": "trousers",
+    "color": "#5b5148"
+   },
+   "extras": [
+    "bushy_brows:#f0eee8",
+    "moustache:#f0eee8"
+   ],
+   "shoe": "#4f4a44"
+  },
+  "person_look": "an old clay man, bald on top with white hair round the sides, bushy white eyebrows and moustache, a knitted grey cardigan",
+  "person_tag": "the old man in the grey cardigan with bushy white eyebrows"
+ },
+ "pear": {
+  "name": "Perla",
+  "archetype": "hard-working maker",
+  "look": "a green pear with a flour-dusted white apron, rolled-up sleeves, a red bandana around her stem, thin clay arms and legs, steady hazel eyes",
+  "tag": "the green pear in the white apron",
+  "voice": "warm steady adult female voice, medium pitch, plain and direct",
+  "model": {
+   "shape": "pear",
+   "color": "#a9c24a",
+   "height": 1.1,
+   "eye": "#7a6a2a",
+   "top": {
+    "kind": "stem"
+   },
+   "wrap": {
+    "color": "#f6f3ea",
+    "from": 0.0,
+    "to": 0.24,
+    "straps": false
+   },
+   "extras": [
+    "bandana:#c8322b"
+   ],
+   "face": 0.47,
+   "shoe": "#c8322b"
+  },
+  "tts": {
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.0
+  },
+  "person": {
+   "height": 1.28,
+   "face": 0.54,
+   "girth": 1.06,
+   "skin": "#e6ad82",
+   "hair": {
+    "style": "ponytail",
+    "color": "#4a2a18",
+    "tie": "#c8322b"
+   },
+   "top": {
+    "kind": "dress",
+    "color": "#8fae3e",
+    "skirt": "#7d9c36",
+    "pattern": "dots",
+    "sleeve": "short"
+   },
+   "extras": [
+    "apron:#f3efe4",
+    "bandana:#c8322b"
+   ],
+   "shoe": "#b3402e"
+  },
+  "person_look": "a clay woman with brown hair under a red bandana, a green dress with a white apron, steady hazel eyes",
+  "person_tag": "the woman in the green dress and white apron"
+ },
+ "chili": {
+  "name": "Chad",
+  "archetype": "vain rival",
+  "look": "a long glossy red chili with slicked green stem hair, a white tracksuit, a gold whistle on a cord, thin clay arms and legs, smug blue eyes",
+  "tag": "the red chili in the white tracksuit",
+  "voice": "loud cocky young male voice, medium-high pitch, fast",
+  "model": {
+   "shape": "chili",
+   "color": "#d22a22",
+   "height": 1.45,
+   "face": 0.7,
+   "eye": "#3a78c8",
+   "top": {
+    "kind": "tuft",
+    "color": "#3f8a3a"
+   },
+   "wrap": {
+    "color": "#f4f4f4",
+    "from": 0.0,
+    "to": 0.44
+   },
+   "extras": [
+    "whistle"
+   ],
+   "shoe": "#f4f4f4"
+  },
+  "tts": {
+   "voice": "am_liam",
+   "speed": 1.1,
+   "pitch": 1.06
+  },
+  "person": {
+   "height": 1.46,
+   "face": 0.54,
+   "girth": 0.9,
+   "skin": "#f0bb94",
+   "brow": "#17130f",
+   "hair": {
+    "style": "quiff",
+    "color": "#17130f"
+   },
+   "top": {
+    "kind": "tracksuit",
+    "color": "#f1efe9",
+    "trim": "#d22a22",
+    "pattern": "plain"
+   },
+   "bottom": {
+    "kind": "trousers",
+    "color": "#e9e6de"
+   },
+   "extras": [
+    "whistle"
+   ],
+   "shoe": "#d22a22"
+  },
+  "person_look": "a tall slim clay young man with a slick black quiff, a white tracksuit with red trim, a gold whistle on a cord, a smug look",
+  "person_tag": "the tall young man with the black quiff and white tracksuit"
+ },
+ "onion": {
+  "name": "Inspector Allie",
+  "archetype": "deadpan investigator",
+  "look": "a white onion with papery skin, a tan trench coat, a tiny notebook and pencil, thin clay arms and legs, flat unimpressed grey eyes",
+  "tag": "the white onion in the tan trench coat",
+  "voice": "dry flat adult female voice, low pitch, unhurried",
+  "model": {
+   "shape": "onion",
+   "color": "#f1e8d8",
+   "height": 1.0,
+   "eye": "#7a7f88",
+   "top": {
+    "kind": "tuft",
+    "color": "#b9c98a"
+   },
+   "wrap": {
+    "color": "#b8996a",
+    "from": 0.0,
+    "to": 0.42
+   },
+   "extras": [],
+   "face": 0.5,
+   "shoe": "#3d3328"
+  },
+  "tts": {
+   "voice": "af_nicole",
+   "speed": 0.92,
+   "pitch": 0.95
+  },
+  "person": {
+   "height": 1.24,
+   "face": 0.54,
+   "skin": "#ecc9ae",
+   "brow": "#6f675c",
+   "hair": {
+    "style": "bob",
+    "color": "#cfc8bb"
+   },
+   "top": {
+    "kind": "coat",
+    "color": "#b8996a",
+    "color2": "#f1ebdd",
+    "pattern": "plain",
+    "button": "#6b5335"
+   },
+   "bottom": {
+    "kind": "trousers",
+    "color": "#3d3328"
+   },
+   "extras": [],
+   "shoe": "#3d3328"
+  },
+  "person_look": "a clay woman with a silver bob, a belted tan trench coat, flat unimpressed grey eyes",
+  "person_tag": "the woman with the silver bob in the tan trench coat"
+ }
+}

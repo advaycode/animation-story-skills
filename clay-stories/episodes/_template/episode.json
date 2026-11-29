@@ -1,0 +1,280 @@
+{
+ "series": "Orchard Row",
+ "part": 1,
+ "title": "Manny Blames Fenn For His Missing Moneybag, Then Ruby Finds Manny's Key In The Storeroom",
+ "logline": "A shopkeeper says his handyman stole the shop's money, until a little girl finds the bag where the shopkeeper hid it.",
+ "moral": "Blaming someone else does not make a lie true.",
+ "twist": "Manny locked the moneybag in his own storeroom so he would not have to pay Fenn; his key gives him away.",
+ "answers": {
+  "hero": "fig",
+  "wrongdoer": "mango",
+  "proof": "key",
+  "outcome": "wrongdoer_says_sorry"
+ },
+ "locations": {
+  "shop": {
+   "kind": "indoor",
+   "time": "warm",
+   "wall": "#e6cfa6",
+   "ground": "#a9773f",
+   "elements": [
+    "counter@bc",
+    "shelf@bl",
+    "window@br",
+    "door@mr",
+    "hanging_lamp@bc"
+   ]
+  },
+  "street": {
+   "kind": "outdoor",
+   "time": "noon",
+   "ground": "#cdbb9c",
+   "elements": [
+    "house@bl",
+    "tall_house@br",
+    "bench@ml",
+    "lamp_post@mr",
+    "bunting@bc"
+   ]
+  },
+  "storeroom": {
+   "kind": "indoor",
+   "time": "dim",
+   "wall": "#6a6480",
+   "ground": "#6b5a4a",
+   "elements": [
+    "barrel@bl",
+    "crates@br",
+    "shelf@bc",
+    "candle@mr"
+   ]
+  }
+ },
+ "clips": [
+  {
+   "beat": "hook",
+   "location": "shop",
+   "shot": "medium",
+   "move": "push_in",
+   "music": "tense",
+   "staging": [
+    {
+     "who": "mango",
+     "at": "left",
+     "gesture": "point",
+     "emotion": "angry",
+     "holds": "key"
+    },
+    {
+     "who": "fig",
+     "at": "right",
+     "gesture": "hands_up",
+     "emotion": "shocked"
+    }
+   ],
+   "speaker": "mango",
+   "line": "Fenn, you stole my moneybag!",
+   "sfx": [
+    "sting@0.1"
+   ]
+  },
+  {
+   "beat": "setup",
+   "location": "shop",
+   "shot": "close",
+   "move": "static",
+   "focus": "fig",
+   "music": "sad",
+   "staging": [
+    {
+     "who": "fig",
+     "at": "center",
+     "gesture": "clutch",
+     "emotion": "pleading",
+     "holds": "toolbox",
+     "look": "camera"
+    }
+   ],
+   "speaker": "fig",
+   "line": "Manny, I only fixed your door."
+  },
+  {
+   "beat": "escalation",
+   "location": "street",
+   "shot": "low_wide",
+   "move": "tilt_up",
+   "music": "tense",
+   "staging": [
+    {
+     "who": "mango",
+     "at": "left",
+     "gesture": "cross_arms",
+     "emotion": "smug"
+    },
+    {
+     "who": "fig",
+     "at": "right",
+     "gesture": "slump",
+     "emotion": "sad"
+    }
+   ],
+   "speaker": "mango",
+   "line": "No pay for you, Fenn. Go away!"
+  },
+  {
+   "beat": "escalation",
+   "location": "street",
+   "shot": "wide",
+   "move": "static",
+   "music": "sad",
+   "staging": [
+    {
+     "who": "fig",
+     "at": "left",
+     "gesture": "slump",
+     "emotion": "sad"
+    },
+    {
+     "who": "radish",
+     "at": "right",
+     "gesture": "lean_in",
+     "emotion": "sad"
+    }
+   ],
+   "speaker": "fig",
+   "line": "Ruby, now I cannot buy bread."
+  },
+  {
+   "beat": "escalation",
+   "location": "street",
+   "shot": "medium",
+   "move": "push_in",
+   "music": "quirky",
+   "staging": [
+    {
+     "who": "fig",
+     "at": "left",
+     "gesture": "nod",
+     "emotion": "sad"
+    },
+    {
+     "who": "radish",
+     "at": "right",
+     "gesture": "jump",
+     "emotion": "determined"
+    }
+   ],
+   "speaker": "radish",
+   "line": "Fenn, I believe you. I will look!"
+  },
+  {
+   "beat": "reaction",
+   "location": "storeroom",
+   "shot": "wide",
+   "move": "push_in",
+   "music": "quirky",
+   "duration": 3,
+   "staging": [
+    {
+     "who": "radish",
+     "at": "center",
+     "gesture": "walk_in",
+     "emotion": "determined"
+    }
+   ],
+   "placed": [
+    {
+     "prop": "moneybag",
+     "at": "right",
+     "y": 0.3,
+     "scale": 2.4
+    }
+   ],
+   "sfx": [
+    "steps@0.2",
+    "creak@1.6"
+   ]
+  },
+  {
+   "beat": "twist",
+   "location": "storeroom",
+   "shot": "close",
+   "move": "push_in",
+   "focus": "radish",
+   "music": "tense",
+   "staging": [
+    {
+     "who": "radish",
+     "at": "center",
+     "gesture": "hold_out",
+     "emotion": "shocked",
+     "holds": "key",
+     "look": "camera"
+    }
+   ],
+   "speaker": "radish",
+   "line": "Look! Manny's key, and the moneybag!",
+   "sfx": [
+    "sting@0",
+    "sparkle@0.5"
+   ],
+   "placed": [
+    {
+     "prop": "moneybag",
+     "at": "right",
+     "y": 0.3,
+     "scale": 2.4
+    }
+   ]
+  },
+  {
+   "beat": "consequence",
+   "location": "shop",
+   "shot": "close",
+   "move": "push_in",
+   "focus": "mango",
+   "music": "tense",
+   "staging": [
+    {
+     "who": "mango",
+     "at": "center",
+     "gesture": "tremble",
+     "emotion": "scared",
+     "look": "camera"
+    }
+   ],
+   "speaker": "mango",
+   "line": "Oh no. I hid it to skip the pay.",
+   "sfx": [
+    "gasp@0.1"
+   ]
+  },
+  {
+   "beat": "payoff",
+   "location": "shop",
+   "shot": "medium",
+   "move": "static",
+   "music": "quirky",
+   "staging": [
+    {
+     "who": "mango",
+     "at": "left",
+     "gesture": "hold_out",
+     "emotion": "sad",
+     "holds": "coin"
+    },
+    {
+     "who": "fig",
+     "at": "right",
+     "gesture": "nod",
+     "emotion": "happy"
+    }
+   ],
+   "speaker": "mango",
+   "line": "I am sorry, Fenn. Here is your pay.",
+   "sfx": [
+    "ding@1.2"
+   ]
+  }
+ ]
+}

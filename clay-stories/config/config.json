@@ -1,0 +1,58 @@
+{
+  "look": {
+    "style_line": "Rendered locally in Blender as a claymation family drama: hand-sculpted plasticine people with big heads, bead eyes under rolled lids, hair laid on in clay strands, ribbed and scored clay clothes, soft tabletop light, shallow focus, poses held on twos like stop motion."
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "limits": {
+    "min_total_s": 25,
+    "max_total_s": 60,
+    "min_clips": 7,
+    "max_clips": 16,
+    "max_words_per_second_in_clip": 2.2,
+    "max_visible_characters": 3,
+    "max_speaking_characters": 3
+  },
+  "audio": {
+    "target_lufs": -14,
+    "music_gain_db": -19,
+    "caption_words_per_card": 3
+  },
+  "render": {
+    "cast": "people",
+    "look": "clay",
+    "quality": "auto",
+    "step": 2,
+    "profiles": {
+      "draft": {
+        "engine": "eevee",
+        "scale": 0.5,
+        "samples": 16
+      },
+      "fast": {
+        "engine": "eevee",
+        "scale": 0.75,
+        "samples": 16
+      },
+      "laptop": {
+        "engine": "eevee",
+        "scale": 1.0,
+        "samples": 24
+      },
+      "gpu": {
+        "engine": "eevee",
+        "scale": 1.0,
+        "samples": 64
+      },
+      "film": {
+        "engine": "cycles",
+        "scale": 1.0,
+        "samples": 128
+      }
+    },
+    "_note": "cast: people (sculpted clay people) or fruit (the earlier fruit puppets); both use the same ids, names and voices. look: clay (claymation) or classic (the earlier smooth look). quality auto = film when Blender's Cycles finds a graphics card, laptop when it does not. laptop = Eevee at full 1080x1920, 24 samples (about 5.5 s a photo on this machine). fast = Eevee at 810x1440, upscaled. gpu = Eevee at full size, 64 samples. film = Cycles path tracing on the card, the best picture. step = frames each pose is held (2 = on twos, which also halves the frames to render)."
+  }
+}

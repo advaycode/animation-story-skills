@@ -1,0 +1,26 @@
+{
+  "queries": [
+    "ai fruit story shorts",
+    "fruit drama ai story shorts",
+    "fruit love story ai animation shorts",
+    "strawberry banana story ai shorts",
+    "fruit family drama ai shorts",
+    "vegetable drama ai story shorts",
+    "ai fruit story betrayal",
+    "ai fruit story rich poor",
+    "ai fruit story karma",
+    "fruit story part 2 ai"
+  ],
+  "channels": ["@aifruitstories-333"],
+  "per_query": 30,
+  "per_channel": 60,
+  "max_seconds": 130,
+  "must_match": [
+    ", (but|then|until|and then) ", "\\bstory\\b", "\\bdrama\\b", "betray", "cheat", "karma", "revenge", "secret", "reveals?",
+    "exposes?", "\\blies?\\b", "\\bpart \\d", "steals?", "abandon", "left behind", "marries", "wedding", "poor", "rich"
+  ],
+  "exclude": [
+    "kids? song", "rhyme", "nursery", "learn", "asmr", "toddler", "baby", "babies", "satisfying", "recipe", "cutting", "smoothie",
+    "juice", "mukbang", "diy", "how to", "tutorial", "prompt", "make ai", "scene$", "trailer", "caesar"
+  ]
+}

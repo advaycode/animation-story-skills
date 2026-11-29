@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+# renders, caches and working files are never part of this repository
+**/work/
+**/out/
+**/frames*/
+**/stills*/
+*.mp4
+*.wav
+*.jpg
+*.png
+# private: queues, logs, contact cards
+inbox.md
+publish_log.jsonl
+contact/
+.inbox_mail_seen

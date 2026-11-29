@@ -1,0 +1,27 @@
+{
+ "slug": "002-sharpen-the-axe",
+ "title": "Sharpen the axe",
+ "idea": "Two identical woodcutters, two identical trees. One never stops; the other stops to sharpen his axe, seems to fall behind, then fells his tree in three blows.",
+ "seconds": 12.8,
+ "lanes": [{"id": "a", "height": 860}, {"id": "b", "height": 1060}],
+ "timeline": {
+  "both": [0.4, 1.1, 1.8, 2.5],
+  "a_more": [3.15, 3.6, 4.05, 4.45, 4.85, 5.2, 5.55, 5.9, 6.2, 6.5, 6.75],
+  "strokes": [3.7, 4.15, 4.6, 5.05, 5.5, 5.95, 6.4],
+  "quiet": 6.95,
+  "glint": 6.95,
+  "sharp": [7.7, 8.4, 9.1],
+  "fall": [9.15, 10.0],
+  "boom": 10.0,
+  "a_drop": 10.9
+ },
+ "labels": [
+  {"lines": ["STOPS TO", "SHARPEN"], "lane": "b", "t": 3.2, "tilt": -1.6, "size": 44},
+  {"lines": ["NEVER", "STOPS"], "lane": "a", "t": 3.6, "tilt": 1.6, "size": 44}
+ ],
+ "counters": [
+  {"lane": "a", "events": ["both", "a_more"], "unit": "CHOPS", "size": 46},
+  {"lane": "b", "events": ["both", "sharp"], "unit": "CHOPS", "size": 46}
+ ],
+ "caption": "Busy vs sharp.\n\nWhich one were you this week?\n\n#claymation #stopmotion #mindset #discipline #animation #relatable #reels"
+}

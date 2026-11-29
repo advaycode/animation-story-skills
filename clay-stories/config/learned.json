@@ -1,0 +1,282 @@
+{
+ "rules": [
+  {
+   "id": "L001",
+   "area": "hook",
+   "rule": "In clip 1 the story's object is already on screen and someone is doing something with it (hold_out, raise, clutch or point), and the clip-1 line is 6 words or fewer.",
+   "status": "proven",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 v.visuals7 - quits at 99",
+     "creator": "v.visuals7",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 v.visuals7 - motivation vs discipline vs ego",
+     "creator": "v.visuals7",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 olive.explains - gave his last",
+     "creator": "olive.explains",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 zackdfilms - how outlets work",
+     "creator": "zackdfilms",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 sarahbentoon - the jar trick",
+     "creator": "sarahbentoon",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 antrofrog - the umbrella walk",
+     "creator": "antrofrog",
+     "views": null
+    }
+   ],
+   "against": [],
+   "proven_on": "2026-11-28"
+  },
+  {
+   "id": "L002",
+   "area": "story",
+   "rule": "Show the story's object in at least three clips before the payoff: first only seen, then used for something small, then it decides the twist.",
+   "status": "proven",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 olive.explains - gave his last",
+     "creator": "olive.explains",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 sarahbentoon - the jar trick",
+     "creator": "sarahbentoon",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 doudududi - the thirsty diaper",
+     "creator": "doudududi",
+     "views": null
+    }
+   ],
+   "against": [],
+   "proven_on": "2026-11-28"
+  },
+  {
+   "id": "L003",
+   "area": "pacing",
+   "rule": "Write 14 to 16 clips so the episode runs 45 to 58 seconds.",
+   "status": "dropped",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    }
+   ],
+   "against": [],
+   "dropped_why": "First wording promised 45 to 58 s, but a linted 15-clip test episode came to about 42 s; replaced by L006 with numbers the linter confirms.",
+   "dropped_on": "2026-11-28"
+  },
+  {
+   "id": "L004",
+   "area": "story",
+   "rule": "Use three escalation clips that show the same struggle three times, each time worse for the hero, and never add a side plot to fill time.",
+   "status": "trial",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 sarahbentoon - the jar trick",
+     "creator": "sarahbentoon",
+     "views": null
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "L005",
+   "area": "sound",
+   "rule": "Give the payoff clip the same music value as clip 1, and give every clip from the twist up to the payoff a different one.",
+   "status": "dropped",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    }
+   ],
+   "against": [],
+   "dropped_why": "The template already ends this way (tense from the twist, quirky payoff), and tying the payoff to clip 1 would force a tense ending whenever the hook is tense.",
+   "dropped_on": "2026-11-28"
+  },
+  {
+   "id": "L006",
+   "area": "pacing",
+   "rule": "Write 14 to 16 clips so the episode runs 40 to 48 seconds.",
+   "status": "trial",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 antrofrog - the umbrella walk",
+     "creator": "antrofrog",
+     "views": null
+    }
+   ],
+   "against": [
+    {
+     "note": "2026-11-28 v.visuals7 - quits at 99",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 v.visuals7 - motivation vs discipline vs ego",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 olive.explains - gave his last",
+     "views": null
+    }
+   ]
+  },
+  {
+   "id": "L007",
+   "area": "story",
+   "rule": "In the payoff clip, a different character says back a short line (5 words or fewer) that was first said to them in clips 2 to 5, word for word except for the name, so the ending answers the beginning.",
+   "status": "trial",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 olive.explains - gave his last",
+     "creator": "olive.explains",
+     "views": null
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "L008",
+   "area": "story",
+   "rule": "In the twist clip, stage two characters: the one who shows or uses the story's object, and the one it proves wrong, on screen watching with emotion shocked; do not reveal the truth with the wrong one out of the frame.",
+   "status": "trial",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 sarahbentoon - the jar trick",
+     "creator": "sarahbentoon",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "L009",
+   "area": "sound",
+   "rule": "Give the clip just before the twist music none, and start the twist clip with a sound effect at 0 seconds (sting@0 or boom@0), so the reveal lands out of a quiet moment.",
+   "status": "proven",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 sarahbentoon - the jar trick",
+     "creator": "sarahbentoon",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 zackdfilms - how outlets work",
+     "creator": "zackdfilms",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 v.visuals7 - quits at 99",
+     "creator": "v.visuals7",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 bingoaiworld - royal vs wise",
+     "creator": "bingoaiworld",
+     "views": null
+    }
+   ],
+   "against": [
+    {
+     "note": "2026-11-28 doudududi - the thirsty diaper",
+     "views": null
+    }
+   ],
+   "proven_on": "2026-11-28"
+  },
+  {
+   "id": "L010",
+   "area": "sound",
+   "rule": "Put a sound effect on every action a viewer can see: steps when someone walks in or out, thud or rattle when something is put down or dropped, paper or creak when something is opened, pop when something appears.",
+   "status": "proven",
+   "added": "2026-11-28",
+   "evidence": [
+    {
+     "note": "2026-11-28 v.visuals7 - quits at 99",
+     "creator": "v.visuals7",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 zackdfilms - how outlets work",
+     "creator": "zackdfilms",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 sarahbentoon - the jar trick",
+     "creator": "sarahbentoon",
+     "views": null
+    },
+    {
+     "note": "2026-11-28 doudududi - the thirsty diaper",
+     "creator": "doudududi",
+     "views": null
+    }
+   ],
+   "against": [],
+   "proven_on": "2026-11-28"
+  }
+ ],
+ "changes": [
+  {
+   "id": "C001",
+   "time": "2026-11-28 11:14",
+   "rule": "L003",
+   "kind": "setting",
+   "key": "limits.max_clips",
+   "old": 10,
+   "new": 16,
+   "state": "applied"
+  }
+ ]
+}

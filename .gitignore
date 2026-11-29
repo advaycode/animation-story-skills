@@ -14,3 +14,5 @@ inbox.md
 publish_log.jsonl
 contact/
 .inbox_mail_seen
+# the local sync script names private details in order to strip them: never published
+.sync/

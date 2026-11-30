@@ -1,0 +1,13 @@
+{
+  "name": "shorts-studio-market",
+  "owner": {
+    "name": "animation-story-skills"
+  },
+  "plugins": [
+    {
+      "name": "shorts-studio",
+      "source": "./shorts-studio/plugins/shorts-studio",
+      "description": "Local AI Shorts studio: hooks/story rules, series writing, blocky-3D Blender kit with a JSON stage director, local voice (Qwen3-TTS) and music (ACE-Step), new style packs, partner hand-off."
+    }
+  ]
+}

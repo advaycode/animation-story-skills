@@ -1,0 +1,114 @@
+{
+  "_source": "File names, folders and sampler settings read on 2026-11-23 from docs.comfy.org/tutorials/video/wan/wan2_2, the Comfy-Org workflow_templates JSON (video_wan2_2_5B_ti2v, video_wan2_2_14B_i2v) and ComfyUI master (comfy_extras/nodes_wan.py, nodes.py). Sizes are the Hugging Face listing.",
+  "comfy_portable": {
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z",
+    "note": "The Nvidia portable build ships Python 3.13 and PyTorch CUDA 13.0. An RTX 50-series card needs that build (not the cu126 legacy one) and a current Nvidia driver."
+  },
+  "base": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files",
+  "files": {
+    "ti2v5b": {
+      "folder": "diffusion_models",
+      "name": "wan2.2_ti2v_5B_fp16.safetensors",
+      "gb": 10.0
+    },
+    "vae22": {
+      "folder": "vae",
+      "name": "wan2.2_vae.safetensors",
+      "gb": 1.41
+    },
+    "umt5": {
+      "folder": "text_encoders",
+      "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "gb": 6.74,
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    },
+    "i2v_hi": {
+      "folder": "diffusion_models",
+      "name": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+      "gb": 14.3
+    },
+    "i2v_lo": {
+      "folder": "diffusion_models",
+      "name": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+      "gb": 14.3
+    },
+    "vae21": {
+      "folder": "vae",
+      "name": "wan_2.1_vae.safetensors",
+      "gb": 0.25
+    },
+    "lora_hi": {
+      "folder": "loras",
+      "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+      "gb": 1.23
+    },
+    "lora_lo": {
+      "folder": "loras",
+      "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+      "gb": 1.23
+    }
+  },
+  "profiles": {
+    "5b": {
+      "about": "Wan 2.2 TI2V 5B. One model makes the stills and the clips. 24 fps at 1280x704, which is the shot guide's render target. Fits 8 GB cards with ComfyUI's own offloading. The fallback.",
+      "needs": [
+        "ti2v5b",
+        "vae22",
+        "umt5"
+      ],
+      "fps": 24,
+      "size": [
+        1280,
+        704
+      ],
+      "draft_size": [
+        960,
+        544
+      ],
+      "max_length": 121,
+      "steps": 20,
+      "draft_steps": 14,
+      "cfg": 5.0,
+      "sampler": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8.0,
+      "hq_size": [
+        1280,
+        704
+      ]
+    },
+    "14b": {
+      "about": "Wan 2.2 14B image-to-video with the 4-step lightx2v LoRAs for the clips (better people, hands and smoke); the 5B model still makes the stills and the wall photos. 16 fps, brought to 24 in the stitch by motion interpolation. For a 16 GB card. The default.",
+      "needs": [
+        "ti2v5b",
+        "vae22",
+        "umt5",
+        "i2v_hi",
+        "i2v_lo",
+        "vae21",
+        "lora_hi",
+        "lora_lo"
+      ],
+      "fps": 16,
+      "size": [
+        1024,
+        576
+      ],
+      "draft_size": [
+        832,
+        480
+      ],
+      "max_length": 81,
+      "steps": 4,
+      "split": 2,
+      "cfg": 1.0,
+      "sampler": "euler",
+      "scheduler": "simple",
+      "shift": 5.0,
+      "hq_size": [
+        1280,
+        720
+      ]
+    }
+  }
+}

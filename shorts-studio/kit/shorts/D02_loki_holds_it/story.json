@@ -1,0 +1,582 @@
+{
+ "id": "D02",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 2,
+ "parts": 10,
+ "title": "Loki is holding up the multiverse",
+ "hook_title": "LOKI'S ENDING|WASN'T SAD",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "dark cinematic hybrid orchestral underscore, pulsing low synth bass, brooding strings, soft taiko, instrumental, no vocals, ticking clock percussion, lonely celesta motif, vast choir pad",
+  "bpm": 118,
+  "key": "E minor",
+  "lifts": [
+   "s06",
+   "s12"
+  ],
+  "drop_out": [
+   "s17"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Everyone thinks Loki's story ended sad.",
+   "instruct": "calm, setting up a common belief",
+   "accent": "sad",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "sit_throne"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": []
+   },
+   "tag": "LOKI",
+   "id": "s01",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "Look closer.",
+   "instruct": "a firm, quiet snap",
+   "accent": "closer",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "sit_throne",
+       "look_down@0.5"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "fx": []
+   },
+   "flash": "green",
+   "id": "s02",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "He's the only thing holding the multiverse together.",
+   "instruct": "awe, slow",
+   "accent": "only",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "sit_throne",
+       "glow_hands@0.3"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "fx": []
+   },
+   "id": "s03",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "It started at the TVA, an office that erases any timeline that goes off-script.",
+   "instruct": "brisk, explaining",
+   "accent": "erases",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "tva_office",
+    "mood": "tva",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       -1.5,
+       0
+      ],
+      "face": "smirk",
+      "turn": 20,
+      "do": [
+       "talk"
+      ]
+     },
+     {
+      "who": "mobius",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "smile",
+      "turn": -20,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "THE TVA",
+   "id": "s04",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "And his partner, Mobius, became the first real friend he ever had.",
+   "instruct": "warm",
+   "accent": "friend",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "tva_office",
+    "mood": "tva",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       -1.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 20,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "mobius",
+      "at": [
+       1.4,
+       0.3
+      ],
+      "face": "smile",
+      "turn": -20,
+      "do": [
+       "talk"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "fx": []
+   },
+   "tag": "MOBIUS",
+   "id": "s05",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "Loki got arrested there for stepping outside his own story.",
+   "instruct": "amused",
+   "accent": "arrested",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "tva_office",
+    "mood": "tva",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       0
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "shocked@0.3"
+      ]
+     },
+     {
+      "who": "tva",
+      "at": [
+       -2.2,
+       1
+      ],
+      "face": "stern",
+      "turn": 25,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "tva",
+      "at": [
+       2.2,
+       1
+      ],
+      "face": "stern",
+      "turn": -25,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s06",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "Behind it was one man, He Who Remains, deleting every other reality.",
+   "instruct": "cold, ominous on 'deleting'",
+   "accent": "deleting",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "hwr",
+      "at": [
+       0,
+       4
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "sit_throne"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "HE WHO REMAINS",
+   "id": "s07",
+   "hud": 95,
+   "sfx": []
+  },
+  {
+   "line": "Then Sylvie killed him.",
+   "instruct": "blunt, a beat before 'killed'",
+   "accent": "killed",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "sylvie",
+      "at": [
+       -1.5,
+       0
+      ],
+      "face": "angry",
+      "turn": 20,
+      "do": [
+       "fight@0.3"
+      ]
+     },
+     {
+      "who": "hwr",
+      "at": [
+       1.6,
+       1
+      ],
+      "face": "shock",
+      "turn": -20,
+      "do": [
+       "shocked@0.4"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "fx": []
+   },
+   "flash": "white",
+   "sfx": [
+    "hit@0.4"
+   ],
+   "id": "s08",
+   "hud": 95
+  },
+  {
+   "line": "Timelines exploded in every direction.",
+   "instruct": "big, fast",
+   "accent": "exploded",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": [
+     "flash@0.1"
+    ]
+   },
+   "hud": 90,
+   "sfx": [
+    "boom@0.1"
+   ],
+   "id": "s09"
+  },
+  {
+   "line": "Every branch was a brand-new universe, growing out of control.",
+   "instruct": "awe, unease",
+   "accent": "control",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [],
+    "frame": "wide",
+    "cam": "crane",
+    "fx": [
+     "timeline_tree"
+    ]
+   },
+   "id": "s10",
+   "hud": 90,
+   "sfx": []
+  },
+  {
+   "line": "The machine built to hold them blew apart.",
+   "instruct": "tense",
+   "accent": "blew",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "tva_office",
+    "mood": "tva",
+    "cast": [
+     {
+      "who": "mobius",
+      "at": [
+       0,
+       0
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "shocked@0.3"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "static",
+    "fx": [
+     "machine@0,6",
+     "flash@0.3"
+    ],
+    "machine_blow": 0.3
+   },
+   "sfx": [
+    "boom@0.4"
+   ],
+   "id": "s11",
+   "hud": 90
+  },
+  {
+   "line": "So Loki grabbed every timeline with his bare hands...",
+   "instruct": "rising, heroic",
+   "accent": "grabbed",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       0
+      ],
+      "face": "angry",
+      "turn": 0,
+      "do": [
+       "walk:0,3",
+       "glow_hands@0.5"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": [
+     "timeline_tree"
+    ]
+   },
+   "id": "s12",
+   "hud": 90,
+   "sfx": []
+  },
+  {
+   "line": "...and sat on a throne at the end of time. Forever.",
+   "instruct": "slow, bittersweet, weight on 'forever'",
+   "accent": "Forever",
+   "pause_after": 0.5,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "sit_throne"
+      ]
+     }
+    ],
+    "frame": "epic",
+    "cam": "pull",
+    "fx": []
+   },
+   "id": "s13",
+   "hud": 90,
+   "sfx": []
+  },
+  {
+   "line": "He gave up his freedom, his friends, everything.",
+   "instruct": "quiet, moved",
+   "accent": "everything",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "worried",
+      "turn": 0,
+      "do": [
+       "sit_throne",
+       "look_down@0.4"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s14",
+   "hud": 90,
+   "sfx": []
+  },
+  {
+   "line": "Lonely? Yes. But every universe survives because of him.",
+   "instruct": "warm, proud",
+   "accent": "survives",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "sit_throne"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s15",
+   "hud": 90,
+   "sfx": []
+  },
+  {
+   "line": "Surviving isn't the same as safe. Now, universes can crash.",
+   "instruct": "ominous cliffhanger",
+   "accent": "crash",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "space",
+    "mood": "cosmic",
+    "cast": [],
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "earths_collide"
+    ]
+   },
+   "hud": 86,
+   "sfx": [
+    "rumble@0.2"
+   ],
+   "id": "s16"
+  },
+  {
+   "line": "Part three: when two universes collide.",
+   "instruct": "low, a promise",
+   "accent": "collide",
+   "pause_after": 1.0,
+   "scene": "card_secretwars",
+   "card": "NEXT: PART 3|WHEN UNIVERSES COLLIDE",
+   "id": "s17",
+   "hud": 86,
+   "sfx": []
+  }
+ ]
+}

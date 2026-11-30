@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doomsday Render Watch</title>
+<style>
+:root{--bg:#0F1411;--surface:#172019;--ink:#E5EBE6;--muted:#93A198;--line:#2A352E;--accent:#71C095;--warn:#E2A94A;--bad:#E07A6A;
+  --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;--body:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);padding:24px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1200px;margin:0 auto;display:grid;gap:22px}
+h1{font-size:1.8rem;margin:0;letter-spacing:.01em}
+.meta{display:flex;flex-wrap:wrap;gap:6px 20px;font:13px var(--mono);color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600}
+.now{font:600 14px var(--mono);color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.ep{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;display:grid;gap:10px;align-content:start}
+.ep.running{border-color:var(--accent)}
+.ep h2{font-size:1rem;margin:0;line-height:1.3}
+.id{font:600 12px var(--mono);color:var(--muted)}
+.stage{font:600 12px var(--mono);padding:3px 7px;border-radius:4px;background:var(--line);justify-self:start}
+.stage.done{background:var(--accent);color:var(--bg)}
+.stage.run{background:var(--warn);color:var(--bg)}
+.stage.bad{background:var(--bad);color:var(--bg)}
+.bar{display:grid;grid-template-columns:62px 1fr 64px;gap:8px;align-items:center;font:12px var(--mono);color:var(--muted)}
+.track{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.fill{height:100%;background:var(--accent)}
+video{width:100%;aspect-ratio:9/16;background:#000;border-radius:6px}
+.ph{width:100%;aspect-ratio:9/16;border-radius:6px;background:repeating-linear-gradient(135deg,#1b241e 0 12px,#18201b 12px 24px);display:grid;place-items:center;color:var(--muted);font:13px var(--mono);text-align:center;padding:10px}
+a{color:var(--accent)}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;margin:0;font:12px/1.45 var(--mono);color:var(--muted);max-height:260px;overflow:auto;white-space:pre-wrap}
+.note{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Doomsday render watch</h1>
+    <div class="meta" id="meta">loading…</div>
+  </div>
+  <div class="now" id="now"></div>
+  <div class="grid" id="grid"></div>
+  <div>
+    <div class="note">Supervisor log (newest last). Finished episodes play above; each is a 720p preview of the full 1080×1920 film in <code>out\&lt;EP&gt;\</code>.</div>
+    <pre id="log"></pre>
+  </div>
+</div>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bar = (name, pair) => {
+  const [a, b] = pair || [0, 0];
+  const p = b ? Math.round(100 * a / b) : 0;
+  return `<div class="bar"><span>${name}</span><div class="track"><div class="fill" style="width:${p}%"></div></div><span>${a}/${b}</span></div>`;
+};
+let seen = {};
+async function tick() {
+  let s;
+  try { s = await (await fetch("status.json?" + Date.now())).json(); } catch (e) { return; }
+  const g = s.gpu || {};
+  document.getElementById("meta").innerHTML =
+    `<span>started <b>${esc(s.started)}</b></span><span>updated <b>${esc(s.updated)}</b></span>` +
+    (g.util !== undefined ? `<span>GPU <b>${g.util}%</b> · ${g.mem_gb}/${g.mem_total_gb} GB · ${g.temp}°C</span>` : "");
+  document.getElementById("now").textContent = s.now ? "Now: " + s.now : "";
+  const grid = document.getElementById("grid");
+  for (const [id, e] of Object.entries(s.episodes)) {
+    let card = document.getElementById("ep-" + id);
+    if (!card) { card = document.createElement("div"); card.id = "ep-" + id; card.className = "ep"; card.innerHTML = `<div class="info"></div><div class="media"></div>`; grid.appendChild(card); }
+    const st = e.stage || "";
+    const cls = st === "done" ? "done" : /fail/.test(st) ? "bad" : st === "waiting" ? "" : "run";
+    card.classList.toggle("running", cls === "run");
+    card.querySelector(".info").innerHTML =
+      `<div class="id">${id} · posts ${esc((e.release || "").slice(5))} · ${e.duration_s ? e.duration_s.toFixed(0) + " s" : ""}</div>` +
+      `<h2>${esc(e.title)}</h2><span class="stage ${cls}">${esc(st === "done" ? (e.complete ? "COMPLETE" : "done, NOT COMPLETE") : st)}</span>` +
+      bar("voice", e.voice) + bar("frames", e.stills) + bar("clips", e.clips) +
+      (e.sec_per_clip ? `<div class="note">${e.sec_per_clip} s per clip on this card</div>` : "") +
+      (e.not_final && e.not_final.length ? `<div class="note">not final: ${esc(e.not_final.join(", "))}</div>` : "");
+    const media = card.querySelector(".media");
+    if (e.video && seen[id] !== e.video + e.finished) {
+      seen[id] = e.video + e.finished;
+      media.innerHTML = `<video controls preload="metadata" poster="${esc(id)}.jpg" src="${esc(e.video)}?v=${encodeURIComponent(e.finished || "")}"></video>` +
+        `<div class="note">finished ${esc(e.finished)} · <a href="${esc(id)}_storyboard.jpg" target="_blank">storyboard</a></div>`;
+    } else if (!e.video && !media.querySelector(".ph")) {
+      media.innerHTML = `<div class="ph">plays here when it's finished</div>`;
+    }
+  }
+  const log = document.getElementById("log");
+  const atEnd = log.scrollTop + log.clientHeight >= log.scrollHeight - 4;
+  log.textContent = (s.log || []).join("\n");
+  if (atEnd) log.scrollTop = log.scrollHeight;
+}
+tick(); setInterval(tick, 10000);
+</script>
+</body>
+</html>

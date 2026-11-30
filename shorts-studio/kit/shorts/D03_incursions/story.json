@@ -1,0 +1,532 @@
+{
+ "id": "D03",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 3,
+ "parts": 10,
+ "title": "When universes collide",
+ "hook_title": "WHEN THESE TWO TOUCH|BOTH DISAPPEAR",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "dark cinematic hybrid orchestral underscore, pulsing low synth bass, brooding strings, soft taiko, instrumental, no vocals, deep sub pulses, rising tension, metallic hits, cosmic dread",
+  "bpm": 120,
+  "key": "C minor",
+  "lifts": [
+   "s06",
+   "s12"
+  ],
+  "drop_out": [
+   "s17"
+  ]
+ },
+ "shots": [
+  {
+   "line": "When these two Earths touch, both universes die.",
+   "instruct": "calm, chilling",
+   "accent": "die",
+   "pause_after": 0.25,
+   "scene": "earths_collide",
+   "sfx": [
+    "rumble@0.5"
+   ],
+   "id": "s01",
+   "hud": 86
+  },
+  {
+   "line": "Marvel calls it an incursion.",
+   "instruct": "naming it, deliberate",
+   "accent": "incursion",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "space",
+    "mood": "cosmic",
+    "cast": [],
+    "frame": "wide",
+    "cam": "drift",
+    "fx": [
+     "earths"
+    ]
+   },
+   "id": "s02",
+   "hud": 86,
+   "sfx": []
+  },
+  {
+   "line": "It's the scariest idea in all of Marvel, and Doomsday is built on it.",
+   "instruct": "serious, leaning in",
+   "accent": "scariest",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "space",
+    "mood": "red",
+    "cast": [],
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "earths"
+    ]
+   },
+   "id": "s03",
+   "hud": 86,
+   "sfx": []
+  },
+  {
+   "line": "Picture every universe as a bubble.",
+   "instruct": "explaining to a friend",
+   "accent": "bubble",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       1.6,
+       0
+      ],
+      "face": "smile",
+      "turn": -15,
+      "do": [
+       "talk"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": [
+     "holo_table@-1.5,-0.5"
+    ]
+   },
+   "tag": "REED RICHARDS",
+   "id": "s04",
+   "hud": 86,
+   "sfx": []
+  },
+  {
+   "line": "When two bubbles drift together, the spot where they touch is Earth.",
+   "instruct": "clear, a little ominous at the end",
+   "accent": "Earth",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       1.6,
+       0
+      ],
+      "face": "worried",
+      "turn": -15,
+      "do": [
+       "point@0.4"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": [
+     "holo_table@-1.5,-0.5"
+    ]
+   },
+   "id": "s05",
+   "hud": 86,
+   "sfx": []
+  },
+  {
+   "line": "Nothing can push them apart. Not a shield. Not a spell. Not a hammer.",
+   "instruct": "staccato",
+   "accent": "Nothing",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       0,
+       0
+      ],
+      "face": "worried",
+      "turn": 0,
+      "do": [
+       "shake_head@0.3"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": [
+     "holo_table@-1.5,-0.5"
+    ]
+   },
+   "id": "s06",
+   "hud": 86,
+   "sfx": []
+  },
+  {
+   "line": "The sky cracks open. You can see the other Earth above you.",
+   "instruct": "awe and fear",
+   "accent": "other",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nyc_street",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "civ_a",
+      "at": [
+       -1.4,
+       0
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "look_up@0.2"
+      ]
+     },
+     {
+      "who": "civ_b",
+      "at": [
+       1.4,
+       0.5
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "look_up@0.25"
+      ]
+     },
+     {
+      "who": "kid",
+      "at": [
+       0,
+       -1
+      ],
+      "face": "worried",
+      "turn": 0,
+      "do": [
+       "look_up@0.3"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "tilt_up",
+    "fx": [
+     "rift"
+    ]
+   },
+   "id": "s07",
+   "hud": 86,
+   "sfx": []
+  },
+  {
+   "line": "Eight hours later, both worlds are gone.",
+   "instruct": "heavy, slow",
+   "accent": "gone",
+   "pause_after": 0.25,
+   "scene": "earths_explode",
+   "hud": 80,
+   "sfx": [
+    "boom@0.3"
+   ],
+   "id": "s08"
+  },
+  {
+   "line": "Unless... you destroy the other Earth first.",
+   "instruct": "a dark whisper after a pause",
+   "accent": "destroy",
+   "pause_after": 0.4,
+   "stage": {
+    "set": "space",
+    "mood": "red",
+    "cast": [],
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "earths"
+    ]
+   },
+   "id": "s09",
+   "hud": 80,
+   "sfx": []
+  },
+  {
+   "line": "In the comics, the smartest heroes alive faced that exact choice.",
+   "instruct": "serious",
+   "accent": "choice",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       -2.6,
+       0
+      ],
+      "face": "worried",
+      "turn": 20,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "strange",
+      "at": [
+       -0.9,
+       0.6
+      ],
+      "face": "stern",
+      "turn": 10,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "shuri",
+      "at": [
+       0.9,
+       0.6
+      ],
+      "face": "neutral",
+      "turn": -10,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "namor",
+      "at": [
+       2.6,
+       0
+      ],
+      "face": "stern",
+      "turn": -20,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "orbit",
+    "fx": [
+     "holo_table@0,-2"
+    ]
+   },
+   "tag": "THE ILLUMINATI",
+   "id": "s10",
+   "hud": 80,
+   "sfx": []
+  },
+  {
+   "line": "Kill billions to save billions?",
+   "instruct": "quiet, letting it hang",
+   "accent": "Kill",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       -1.4,
+       0
+      ],
+      "face": "worried",
+      "turn": 20,
+      "do": [
+       "face@0.4"
+      ],
+      "face_b": "shock"
+     },
+     {
+      "who": "strange",
+      "at": [
+       1.4,
+       0.5
+      ],
+      "face": "stern",
+      "turn": -20,
+      "do": [
+       "face@0.5"
+      ],
+      "face_b": "worried"
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s11",
+   "hud": 80,
+   "sfx": []
+  },
+  {
+   "line": "In the comics, Captain America said no. And it tore the heroes apart.",
+   "instruct": "heavy",
+   "accent": "apart",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "cap_steve",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "angry",
+      "turn": 20,
+      "do": [
+       "point@0.3"
+      ]
+     },
+     {
+      "who": "reed",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "worried",
+      "turn": -20,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "fx": []
+   },
+   "id": "s12",
+   "hud": 80,
+   "sfx": []
+  },
+  {
+   "line": "Some of them said yes.",
+   "instruct": "cold",
+   "accent": "yes",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "namor",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "NAMOR",
+   "sfx": [
+    "hit_low@0.2"
+   ],
+   "id": "s13",
+   "hud": 80
+  },
+  {
+   "line": "In the MCU, it's already started. Doctor Strange caused one.",
+   "instruct": "conspiratorial",
+   "accent": "started",
+   "pause_after": 0.25,
+   "scene": "nyc_rift",
+   "hud": 76,
+   "id": "s14",
+   "sfx": []
+  },
+  {
+   "line": "Which means our universe is already on the clock.",
+   "instruct": "ominous",
+   "accent": "clock",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "space",
+    "mood": "cosmic",
+    "cast": [],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": [
+     "earths_collide"
+    ]
+   },
+   "id": "s15",
+   "hud": 76,
+   "sfx": []
+  },
+  {
+   "line": "And one universe was dying before anyone noticed. The one with Deadpool in it.",
+   "instruct": "cliffhanger, the last words playful",
+   "accent": "Deadpool",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "void",
+    "mood": "void",
+    "cast": [
+     {
+      "who": "deadpool",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "shrug@0.6"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s16",
+   "hud": 76,
+   "sfx": []
+  },
+  {
+   "line": "Part four: Deadpool's dying world.",
+   "instruct": "low, a promise",
+   "accent": "dying",
+   "pause_after": 1.0,
+   "scene": "card_secretwars",
+   "card": "NEXT: PART 4|DEADPOOL'S DYING WORLD",
+   "id": "s17",
+   "hud": 76,
+   "sfx": []
+  }
+ ]
+}

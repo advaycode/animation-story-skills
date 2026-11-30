@@ -1,0 +1,508 @@
+{
+ "id": "D10",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 10,
+ "parts": 10,
+ "title": "Everything before Doomsday",
+ "hook_title": "EVERYTHING BEFORE|DOOMSDAY",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "dark cinematic hybrid orchestral underscore, pulsing low synth bass, brooding strings, soft taiko, instrumental, no vocals, relentless driving ostinato, building to a huge final hit, epic finale",
+  "bpm": 128,
+  "key": "D minor",
+  "lifts": [
+   "s07",
+   "s13"
+  ],
+  "drop_out": [
+   "s18"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Everything you need before Doomsday. Ready?",
+   "instruct": "fast, excited",
+   "accent": "Ready",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "doom",
+      "at": [
+       0,
+       2
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ],
+      "eyes": 24
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "fx": []
+   },
+   "flash": "green",
+   "id": "s01",
+   "hud": 22,
+   "sfx": []
+  },
+  {
+   "line": "Doom: a genius from Latveria who never forgave the world.",
+   "instruct": "quick",
+   "accent": "genius",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "latveria",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "victor_scar",
+      "at": [
+       0,
+       0
+      ],
+      "face": "angry",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "hud": 20,
+   "id": "s02",
+   "sfx": []
+  },
+  {
+   "line": "Scarred by his own machine, hidden behind iron.",
+   "instruct": "quick",
+   "accent": "iron",
+   "pause_after": 0.25,
+   "scene": "mask_close",
+   "id": "s03",
+   "hud": 20,
+   "sfx": []
+  },
+  {
+   "line": "Loki holds every timeline together.",
+   "instruct": "quick",
+   "accent": "Loki",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "loki",
+      "at": [
+       0,
+       4
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "sit_throne"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": []
+   },
+   "id": "s04",
+   "hud": 20,
+   "sfx": []
+  },
+  {
+   "line": "The TVA can't fix it anymore.",
+   "instruct": "quick",
+   "accent": "TVA",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "tva_office",
+    "mood": "red",
+    "cast": [],
+    "frame": "wide",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s05",
+   "hud": 20,
+   "sfx": []
+  },
+  {
+   "line": "But universes are crashing.",
+   "instruct": "quick, ominous",
+   "accent": "crashing",
+   "pause_after": 0.25,
+   "scene": "earths_collide",
+   "hud": 17,
+   "id": "s06",
+   "sfx": []
+  },
+  {
+   "line": "Deadpool's world almost died.",
+   "instruct": "quick",
+   "accent": "Deadpool",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "void",
+    "mood": "void",
+    "cast": [
+     {
+      "who": "deadpool",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "shrug@0.4"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s07",
+   "hud": 17,
+   "sfx": []
+  },
+  {
+   "line": "Gambit, Nightcrawler and the whole Fox team return.",
+   "instruct": "quick, hype",
+   "accent": "Fox",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "gambit",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "nightcrawler",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s08",
+   "hud": 17,
+   "sfx": []
+  },
+  {
+   "line": "The X-Men are back.",
+   "instruct": "quick, hype",
+   "accent": "X-Men",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "profx",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "magneto",
+      "at": [
+       -2.8,
+       0.8
+      ],
+      "face": "stern",
+      "turn": 15,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "cyclops",
+      "at": [
+       2.8,
+       0.8
+      ],
+      "face": "stern",
+      "turn": -15,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "push",
+    "fx": []
+   },
+   "hud": 13,
+   "id": "s09",
+   "sfx": []
+  },
+  {
+   "line": "Steve Rogers came back with something to lose.",
+   "instruct": "quick, heavier",
+   "accent": "lose",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nursery",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       1.6,
+       2.5
+      ],
+      "face": "smile",
+      "turn": -30,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": [
+     "baby@0,3.4,2.2"
+    ]
+   },
+   "id": "s10",
+   "hud": 13,
+   "sfx": []
+  },
+  {
+   "line": "Sam leads a team nobody trusts.",
+   "instruct": "quick",
+   "accent": "trusts",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "plaza",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "sam",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": []
+   },
+   "id": "s11",
+   "hud": 13,
+   "sfx": []
+  },
+  {
+   "line": "Doom wants a baby who can rewrite reality.",
+   "instruct": "quick, cold",
+   "accent": "reality",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nursery",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "doom",
+      "at": [
+       1.5,
+       5.5
+      ],
+      "face": "neutral",
+      "turn": -30,
+      "do": [
+       "idle"
+      ],
+      "eyes": 25
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": [
+     "baby@0,4,2.2"
+    ]
+   },
+   "hud": 9,
+   "id": "s12",
+   "sfx": []
+  },
+  {
+   "line": "The Avengers are split. And Doom's only weakness is himself.",
+   "instruct": "quick",
+   "accent": "himself",
+   "pause_after": 0.25,
+   "scene": "mask_split",
+   "hud": 6,
+   "id": "s13",
+   "sfx": []
+  },
+  {
+   "line": "The Fantastic Four cross universes, and bring trouble with them.",
+   "instruct": "quick",
+   "accent": "trouble",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "retro_city",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       -1.4,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "sue",
+      "at": [
+       1.4,
+       0.3
+      ],
+      "face": "worried",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s14",
+   "hud": 6,
+   "sfx": []
+  },
+  {
+   "line": "Avengers: Doomsday. December eighteenth.",
+   "instruct": "big, slow, theatrical",
+   "accent": "December",
+   "pause_after": 0.25,
+   "scene": "battleworld",
+   "hud": 3,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s15"
+  },
+  {
+   "line": "In theaters only. Go opening weekend, before the spoilers hit.",
+   "instruct": "friendly urgency",
+   "accent": "spoilers",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "deadpool",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "point@0.3"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "fx": []
+   },
+   "id": "s16",
+   "hud": 3,
+   "sfx": []
+  },
+  {
+   "line": "When this bar hits zero, so does the multiverse.",
+   "instruct": "low, final",
+   "accent": "zero",
+   "pause_after": 0.25,
+   "scene": "earths_explode",
+   "hud": 0,
+   "stamp": "0%",
+   "sfx": [
+    "boom@0.5"
+   ],
+   "id": "s17"
+  },
+  {
+   "line": "Which part was your favorite? Tell me, and the next series is about it.",
+   "instruct": "warm, direct to the viewer",
+   "accent": "favorite",
+   "pause_after": 1.2,
+   "scene": "card_secretwars",
+   "card": "WHICH PART WAS BEST?|COMMENT 1 - 10",
+   "id": "s18",
+   "hud": 0,
+   "sfx": []
+  }
+ ]
+}

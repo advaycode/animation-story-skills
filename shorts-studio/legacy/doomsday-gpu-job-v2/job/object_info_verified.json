@@ -1,0 +1,49 @@
+{
+  "_what": "The node inputs this job relies on, as read from ComfyUI's source on 2026-11-23 (master: nodes.py, comfy_extras/nodes_wan.py, comfy_extras/nodes_model_advanced.py; release v0.46.0). It is the same shape as the live server's /object_info. `run_job.py selftest` checks every graph against it; on the GPU machine `preflight` checks against the real server instead, so a newer ComfyUI that has renamed something is caught before any GPU time is spent. Sampler and scheduler lists hold only the values the stock Wan 2.2 workflow templates use.",
+  "nodes": {
+    "UNETLoader": {"input": {"required": {
+      "unet_name": [["wan2.2_ti2v_5B_fp16.safetensors", "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors", "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors"]],
+      "weight_dtype": [["default", "fp8_e4m3fn", "fp8_e4m3fn_fast", "fp8_e5m2"]]}}},
+    "CLIPLoader": {"input": {"required": {
+      "clip_name": [["umt5_xxl_fp8_e4m3fn_scaled.safetensors"]],
+      "type": [["stable_diffusion", "stable_cascade", "sd3", "stable_audio", "mochi", "ltxv", "pixart", "cosmos", "lumina2", "wan", "hidream", "chroma", "ace", "omnigen2", "qwen_image", "hunyuan_image", "flux2"]]},
+      "optional": {"device": [["default", "cpu"]]}}},
+    "VAELoader": {"input": {"required": {"vae_name": [["wan2.2_vae.safetensors", "wan_2.1_vae.safetensors", "pixel_space"]]}}},
+    "LoraLoaderModelOnly": {"input": {"required": {
+      "model": ["MODEL"],
+      "lora_name": [["wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors", "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"]],
+      "strength_model": ["FLOAT", {"default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01}]}}},
+    "ModelSamplingSD3": {"input": {"required": {"model": ["MODEL"], "shift": ["FLOAT", {"default": 3.0, "min": 0.0, "max": 100.0, "step": 0.01}]}}},
+    "CLIPTextEncode": {"input": {"required": {"text": ["STRING", {"multiline": true}], "clip": ["CLIP"]}}},
+    "LoadImage": {"input": {"required": {"image": [[], {"image_upload": true}]}}},
+    "Wan22ImageToVideoLatent": {"input": {"required": {
+      "vae": ["VAE"],
+      "width": ["INT", {"default": 1280, "min": 32, "step": 32}],
+      "height": ["INT", {"default": 704, "min": 32, "step": 32}],
+      "length": ["INT", {"default": 49, "min": 1, "step": 4}],
+      "batch_size": ["INT", {"default": 1, "min": 1, "max": 4096}]},
+      "optional": {"start_image": ["IMAGE"]}}},
+    "WanImageToVideo": {"input": {"required": {
+      "positive": ["CONDITIONING"], "negative": ["CONDITIONING"], "vae": ["VAE"],
+      "width": ["INT", {"default": 832, "min": 16, "step": 16}],
+      "height": ["INT", {"default": 480, "min": 16, "step": 16}],
+      "length": ["INT", {"default": 81, "min": 1, "step": 4}],
+      "batch_size": ["INT", {"default": 1, "min": 1, "max": 4096}]},
+      "optional": {"clip_vision_output": ["CLIP_VISION_OUTPUT"], "start_image": ["IMAGE"], "ref_pad_image": ["IMAGE"]}}},
+    "KSampler": {"input": {"required": {
+      "model": ["MODEL"], "seed": ["INT", {"default": 0}], "steps": ["INT", {"default": 20, "min": 1, "max": 10000}],
+      "cfg": ["FLOAT", {"default": 8.0, "min": 0.0, "max": 100.0}],
+      "sampler_name": [["euler", "uni_pc"]], "scheduler": [["simple"]],
+      "positive": ["CONDITIONING"], "negative": ["CONDITIONING"], "latent_image": ["LATENT"],
+      "denoise": ["FLOAT", {"default": 1.0, "min": 0.0, "max": 1.0}]}}},
+    "KSamplerAdvanced": {"input": {"required": {
+      "model": ["MODEL"], "add_noise": [["enable", "disable"]], "noise_seed": ["INT", {"default": 0}],
+      "steps": ["INT", {"default": 20, "min": 1, "max": 10000}], "cfg": ["FLOAT", {"default": 8.0}],
+      "sampler_name": [["euler", "uni_pc"]], "scheduler": [["simple"]],
+      "positive": ["CONDITIONING"], "negative": ["CONDITIONING"], "latent_image": ["LATENT"],
+      "start_at_step": ["INT", {"default": 0, "min": 0, "max": 10000}], "end_at_step": ["INT", {"default": 10000, "min": 0, "max": 10000}],
+      "return_with_leftover_noise": [["disable", "enable"]]}}},
+    "VAEDecode": {"input": {"required": {"samples": ["LATENT"], "vae": ["VAE"]}}},
+    "SaveImage": {"input": {"required": {"images": ["IMAGE"], "filename_prefix": ["STRING", {"default": "ComfyUI"}]}}}
+  }
+}

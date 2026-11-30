@@ -65,3 +65,17 @@ motion-graphics engine that `film-knowledge` was written for is a separate libra
 
 No licence has been chosen yet, so all rights are reserved for now. Items marked **(original)** in
 `skills/film-knowledge` are the author's own story and visual devices.
+
+## Shorts Studio (`shorts-studio/`)
+
+The full local pipeline for animated vertical Shorts, packaged as a Claude Code plugin plus the renderer kit:
+18 skills (start with `shorts-studio`), the blocky-3D Blender kit with a JSON stage director and character library,
+local voice (Qwen3-TTS) and music (ACE-Step 1.5), the finish and mix, the 10-part DOOMSDAY FILES series scripts,
+machine setup, research, and the earlier Wan 2.2 Doomsday job under `legacy/`.
+
+Install the skills in Claude Code:
+```
+/plugin marketplace add advaycode/animation-story-skills
+/plugin install shorts-studio@shorts-studio-market
+```
+Set up a rendering PC: `shorts-studio/setup/SETUP.ps1 -InstallMissing`. Full guide: `shorts-studio/README.md`.

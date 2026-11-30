@@ -1,0 +1,10 @@
+{
+ "kit_python": "<CONTENT_DIR>\\.venv\\Scripts\\python.exe",
+ "audio_python": "C:\\AI\\audio\\env313\\Scripts\\python.exe",
+ "audio_root": "C:\\AI\\audio",
+ "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+ "kokoro_dir": "C:\\AI\\doomsday-gpu-job-v2\\voice",
+ "copy_to": "C:\\AI\\doomsday-gpu-job-v2\\watch",
+ "resume_job": "C:\\AI\\doomsday-gpu-job-v2",
+ "_note": "Paths for THIS PC. setup\\SETUP.ps1 writes this file on a new machine. Empty copy_to / resume_job = skip."
+}

@@ -1,0 +1,6 @@
+{
+  "comfy_dir": "C:\\AI\\ComfyUI_windows_portable",
+  "python": "C:\\AI\\ComfyUI_windows_portable\\python_embeded\\python.exe",
+  "url": "http://127.0.0.1:8188",
+  "model": "14b"
+}

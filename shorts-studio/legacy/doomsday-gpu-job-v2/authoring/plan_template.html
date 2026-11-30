@@ -1,0 +1,175 @@
+<title>Doomsday Shorts Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a production binder. Calendar and formats up top, then one tab per episode with its frame-exact shot sheet. */
+:root{
+  --bg:#F3F4F0; --surface:#FFFFFF; --ink:#18211C; --muted:#5E6B63; --line:#D8DDD6;
+  --accent:#2E6A4E; --accent-ink:#FFFFFF; --beat:#B7791F; --soft:#E6EEE8;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F1411; --surface:#161E19; --ink:#E5EBE6; --muted:#97A59C; --line:#2A352E;
+  --accent:#71C095; --accent-ink:#0F1411; --beat:#E2A94A; --soft:#1C2A22; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1411; --surface:#161E19; --ink:#E5EBE6; --muted:#97A59C; --line:#2A352E;
+  --accent:#71C095; --accent-ink:#0F1411; --beat:#E2A94A; --soft:#1C2A22; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.wrap{max-width:1180px;margin:0 auto;display:grid;gap:40px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:.01em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.4rem,6vw,3.6rem)}
+h2{font-size:1.9rem}
+h3{font-size:1.35rem}
+p{margin:0;max-width:68ch}
+.eyebrow{font:600 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+header{display:grid;gap:14px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;font:500 .9rem var(--mono);color:var(--muted)}
+.stats b{color:var(--ink);font-weight:600}
+section{display:grid;gap:16px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font:600 .68rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--soft);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.f{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+td.vo{font-style:italic;min-width:180px}
+td.does{min-width:260px}
+.tag{display:inline-block;font:600 .68rem/1 var(--mono);padding:4px 6px;border-radius:3px;border:1px solid var(--line);white-space:nowrap}
+.tag.wan{border-color:var(--accent);color:var(--accent)}
+.tag.hero{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tag.card{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tag.dark{color:var(--beat);border-color:var(--beat)}
+.formats{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.fmt{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:10px;min-width:0}
+.fmt ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.stages{margin:0;padding-left:22px;display:grid;gap:8px;max-width:80ch}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:600 .8rem var(--mono);padding:8px 10px;border-radius:4px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tabs button:focus-visible{outline:2px solid var(--beat);outline-offset:2px}
+.ep{display:grid;gap:14px}
+.ephead{display:grid;gap:8px}
+.hook{font-family:var(--display);font-size:1.5rem;font-weight:500;line-height:1.2;color:var(--accent);max-width:60ch}
+.facts{margin:0;padding-left:18px;color:var(--muted);font-size:.88rem;display:grid;gap:4px;max-width:90ch}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.grid2>*{min-width:0}
+@media (prefers-reduced-motion:no-preference){.ep{animation:in .18s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Production plan · fan series · rendered locally on one RTX 5060 Ti</span>
+  <h1>Doomsday Shorts Plan</h1>
+  <p>Ten Shorts that get people ready for Avengers: Doomsday (December 18, 2026). Seven are blocky-3D fables told by the character, three are wordless chibi one-minute recaps. Every shot below is locked to frames at 24 fps; the full GPU job for each episode is in <span class="mono">jobs/&lt;ID&gt;/film.json</span>.</p>
+  <div class="stats" id="totals"></div>
+</header>
+
+<section>
+  <h2>Release calendar</h2>
+  <div class="scroll"><table id="cal"><thead><tr><th>Release</th><th>ID</th><th>Style</th><th>Episode</th><th>Length</th><th>Frames</th><th>Shots</th><th>Wan clips</th><th>GPU est.</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">After the film: B04 "Avengers: Doomsday in 1 minute" (Dec 20) and A08 "The Doomsday ending as a fable" (Dec 22), written once the film is out so nothing is guessed.</p>
+</section>
+
+<section>
+  <h2>The two formats</h2>
+  <div class="formats">
+    <div class="fmt">
+      <span class="eyebrow">Style A · narrated · GPU</span>
+      <h3>"In this town" blocky 3D fable</h3>
+      <p class="note">Modelled on a Doctor Doom fable that hit 21× its account's median on Instagram (Nov 18).</p>
+      <ul>
+        <li>80 BPM grid: 1 beat = 18 frames. Shots of 1 to 4 beats, about 1.5 s.</li>
+        <li>Rule → Priya, Marcus, Gus (Gus gets the joke) → "My name is…" → the turn → a motto → time skip → silence → the reveal in the dark detailed look → callback → tease → the loop.</li>
+        <li>Blender stills of one blocky town kit, animated by Wan 2.2 i2v 14B (4-step), every camera move done in the stitch.</li>
+        <li>Yellow one-word captions, Montserrat Black, 73% down the frame.</li>
+      </ul>
+    </div>
+    <div class="fmt">
+      <span class="eyebrow">Style B · wordless · no GPU</span>
+      <h3>Chibi 2D "in 1 minute"</h3>
+      <p class="note">Modelled on "Spider-Man in 1min", 1M likes: a saga in a minute, music only.</p>
+      <ul>
+        <li>120 BPM grid: 1 beat = 12 frames. Events of 2 to 4 beats.</li>
+        <li>Big-head chibis, flat colour, 4 px outline, on cream paper with pencil-line scenery.</li>
+        <li>Comic stickers on every hit (PEEW!, SNAP!), teams introduced in one-per-half-beat line-ups, whip-pan transitions.</li>
+        <li>Code-drawn SVG rigs rendered frame by frame; original 120 BPM score with a stop on every snap.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How each episode is made</h2>
+  <ol class="stages">
+    <li><b>Voice first.</b> Render every line, then re-lock the shots to the real voice (<span class="mono">build.py ID --vo</span>).</li>
+    <li><b>Stills.</b> Blender kit at 1296×2304 (20% overscan); hero shots from Wan 2.2 TI2V 5B. Approve the storyboard sheet before anything moves.</li>
+    <li><b>Clips.</b> Wan 2.2 i2v 14B, lightx2v 4-step, 576×1024 at 16 fps, cfg 1, shift 5, "Static camera" in every prompt; two takes on close shots.</li>
+    <li><b>Stitch.</b> Drop head frames, retime to 24 fps, upscale, camera ops on the overscan, cards, captions, grade, sound, master at −14 LUFS.</li>
+    <li><b>Gates.</b> No timing warnings, every word heard, the biggest sound rise on the reveal, a cold viewer understands it, facts checked.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Episodes, shot by shot</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="ep"></div>
+</section>
+</div>
+
+<script>
+const DATA = __DATA__;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric"});
+const order = [...DATA].sort((a, b) => a.release.localeCompare(b.release));
+
+const tot = order.reduce((t, e) => ({clips: t.clips + e.b.clips, mf: t.mf + e.b.model_frames, min: t.min + e.b.est_gpu_minutes, s: t.s + e.dur, shots: t.shots + e.b.shots}), {clips: 0, mf: 0, min: 0, s: 0, shots: 0});
+document.getElementById("totals").innerHTML =
+  `<span><b>${order.length}</b> episodes</span><span><b>${tot.shots}</b> shots</span><span><b>${Math.round(tot.s)}</b> s of film</span>` +
+  `<span><b>${tot.clips}</b> Wan clips</span><span><b>${tot.mf.toLocaleString()}</b> model frames</span><span><b>~${(tot.min / 60).toFixed(1)}</b> GPU hours (estimate)</span>`;
+
+document.querySelector("#cal tbody").innerHTML = order.map(e =>
+  `<tr><td class="f">${fmtDate(e.release)}</td><td class="f">${e.id}</td><td>${e.style === "A" ? "3D fable" : "chibi 2D"}</td><td>${esc(e.title)}</td>` +
+  `<td class="f">${e.dur.toFixed(1)} s</td><td class="f">${e.frames}</td><td class="f">${e.b.shots}</td><td class="f">${e.b.clips || "—"}</td>` +
+  `<td class="f">${e.b.est_gpu_minutes ? "~" + e.b.est_gpu_minutes + " min" : "CPU only"}</td></tr>`).join("");
+
+function render(id) {
+  const e = order.find(x => x.id === id) || order[0];
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.id === e.id));
+  const head = `<div class="ephead"><span class="eyebrow">${e.id} · releases ${fmtDate(e.release)} · ${e.dur.toFixed(2)} s · ${e.frames} frames · ${e.bpm} BPM (1 beat = ${e.bf} frames)</span>` +
+    `<h3>${esc(e.title)}</h3>${e.hook ? `<p class="hook">“${esc(e.hook)}”</p>` : ""}` +
+    (e.narr ? `<p class="note">Narrator: ${esc(e.narr)} · voice ${esc(e.voice.kokoro)} at ${e.voice.speed}× (Chatterbox exaggeration ${e.voice.chatterbox_exaggeration})</p>` : `<p class="note">No narration: music, stickers and sound effects carry it.</p>`) + `</div>`;
+  const facts = `<div><span class="eyebrow">Facts the episode may claim</span><ul class="facts">${e.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>`;
+  let table;
+  if (e.style === "A") {
+    table = `<div class="scroll"><table><thead><tr><th>#</th><th>Frames</th><th>In</th><th>Size</th><th>Source</th><th>Camera</th><th>What we see</th><th>Narration</th><th>Sound</th></tr></thead><tbody>` +
+      e.shots.map(s => `<tr><td class="f">${s.n}</td><td class="f">${s.f0}–${s.f1 - 1}</td><td class="f">${s.tc}</td><td class="f">${s.sz}</td>` +
+        `<td><span class="tag ${s.src}">${s.src}</span>${s.look === "dark" ? ` <span class="tag dark">dark</span>` : ""}</td><td class="f">${s.cam}</td>` +
+        `<td class="does">${esc(s.does)}</td><td class="vo">${esc(s.vo)}</td><td class="f">${[s.mu && "♪ " + s.mu, s.sfx].filter(Boolean).map(esc).join("<br>")}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  } else {
+    table = `<div class="scroll"><table><thead><tr><th>#</th><th>Frames</th><th>In</th><th>Cast</th><th>Background</th><th>Action</th><th>Stickers / sound</th><th>Camera</th><th>Music</th><th>Transition</th></tr></thead><tbody>` +
+      e.shots.map(s => `<tr><td class="f">${s.n}</td><td class="f">${s.f0}–${s.f1 - 1}</td><td class="f">${s.tc}</td><td>${esc(s.cast)}</td><td>${esc(s.bg)}</td>` +
+        `<td class="does">${esc(s.does)}</td><td class="f">${esc(s.sfx)}</td><td class="f">${s.cam}</td><td>${esc(s.mu)}</td><td class="f">${s.tr}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+  const b = e.b;
+  const budget = `<p class="note mono">${b.shots} shots · ${b.stills_blender} Blender stills · ${b.stills_wan5b} hero stills · ${b.clips} Wan clips (${b.clip_takes} takes) · ${b.model_frames} model frames · ~${b.est_gpu_minutes} GPU min</p>`;
+  document.getElementById("ep").innerHTML = `<div class="ep">${head}<div class="grid2">${facts}</div>${budget}${table}</div>`;
+}
+
+document.getElementById("tabs").innerHTML = order.map(e =>
+  `<button role="tab" data-id="${e.id}" aria-selected="false">${e.id} · ${fmtDate(e.release)}</button>`).join("");
+document.getElementById("tabs").addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  render(b.dataset.id); history.replaceState(null, "", "#" + b.dataset.id);
+});
+const start = (location.hash || "").slice(1);
+render(order.some(e => e.id === start) ? start : order[0].id);
+window.addEventListener("hashchange", () => render(location.hash.slice(1)));
+</script>

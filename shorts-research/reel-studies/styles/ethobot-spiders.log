@@ -1,0 +1,8 @@
+video   360x640 30.0fps 58.9s
+shots   {'count': 41, 'mean_shot_s': 1.43, 'shortest_s': 0.5, 'longest_s': 3.23, 'mean_shot_beats': 3.1}
+look    {'low_key_shots': 0.07, 'moving_camera_shots': 0.95, 'mean_brightness': 0.333, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   129.2 bpm, first beat 0.07s, noise floor -25.1 dB, phase_inverted=False
+best 30s windows: [28.7, 26.77, 24.92, 23.03, 11.54]
+peak candidates (build → hit): [(13.47, 'lift'), (30.65, 'lift'), (39.29, 'lift')]
+motion  on ones (22.7 drawings/s), tension peaks at [24.458, 39.375, 57.875]
+wrote research/styles/ethobot-spiders\report.json

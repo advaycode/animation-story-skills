@@ -1,0 +1,449 @@
+{
+ "id": "W02",
+ "series": "SIMULATED",
+ "part": 2,
+ "parts": 6,
+ "min_sec": 61.5,
+ "title": "What if the Sun went out right now?",
+ "hook_title": "WHAT IF THE SUN|WENT OUT?",
+ "hook_sec": 2.2,
+ "look": "sim (cinematic what-if simulation, wordless)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.0,
+ "voice": {
+  "engine": "none"
+ },
+ "mix": {
+  "bed_db": 0,
+  "duck_db": 0,
+  "fx_db": 7
+ },
+ "hud": {
+  "type": "readout",
+  "label": "Surface temperature",
+  "fmt": "{:.0f}°C"
+ },
+ "tags": "#whatif #simulation #science #animation #3danimation #physics #fyp #shorts #reels",
+ "endcard": {
+  "q": "What if the Sun went out right now?",
+  "accent": "Sun",
+  "ask": "What should we simulate next?"
+ },
+ "music": {
+  "caption": "cold cinematic ambient score, icy synth pads, sparse low piano notes, distant wind, slow sub pulses, desolate and beautiful, 80 bpm, instrumental, no vocals",
+  "bpm": 96,
+  "key": "D minor",
+  "lifts": [
+   "s10",
+   "s15"
+  ],
+  "drop_out": [
+   "s16"
+  ]
+ },
+ "shots": [
+  {
+   "line": "A frozen city. Under a black sky. Forever.",
+   "instruct": "",
+   "accent": "Forever",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "blackout",
+    "frame": "aerial",
+    "cam": "spin_down",
+    "fx": [
+     "snow"
+    ]
+   },
+   "hud": -73,
+   "sfx": [
+    "boom@0",
+    "wind@0.2"
+   ],
+   "id": "s01"
+  },
+  {
+   "line": "Right now, the Sun goes dark.",
+   "instruct": "",
+   "accent": "dark",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "push",
+    "cast": [
+     {
+      "crowd": 18,
+      "area": [
+       24,
+       30
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 21,
+   "place": "12:00. Central Park, New York.",
+   "id": "s02"
+  },
+  {
+   "line": "But you won't know for eight minutes and twenty seconds.",
+   "instruct": "",
+   "accent": "eight",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "noon",
+    "frame": "medium",
+    "cam": "drift",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       -4,
+       3
+      ],
+      "do": [
+       "sit"
+      ]
+     }
+    ]
+   },
+   "hud": 21,
+   "sfx": [
+    "tick@0",
+    "tick@1"
+   ],
+   "id": "s03"
+  },
+  {
+   "line": "That's how long the last sunlight takes to reach you.",
+   "instruct": "",
+   "accent": "last",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "space",
+    "time": "noon",
+    "frame": "epic",
+    "cam": "push"
+   },
+   "hud": 21,
+   "id": "s04"
+  },
+  {
+   "line": "8:20. The sky switches off like a light.",
+   "instruct": "",
+   "accent": "off",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "blackout",
+    "frame": "wide",
+    "cam": "static",
+    "cast": [
+     {
+      "crowd": 18,
+      "area": [
+       24,
+       30
+      ],
+      "do": [
+       "look_up"
+      ]
+     }
+    ]
+   },
+   "hud": 21,
+   "sfx": [
+    "hit_low@0",
+    "heartbeat@0.5"
+   ],
+   "flash": "black",
+   "id": "s05"
+  },
+  {
+   "line": "A second later, the Moon vanishes too.",
+   "instruct": "",
+   "accent": "Moon",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "blackout",
+    "frame": "street",
+    "cam": "tilt_up",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "look_up"
+      ]
+     }
+    ]
+   },
+   "hud": 21,
+   "id": "s06"
+  },
+  {
+   "line": "Stars appear at noon.",
+   "instruct": "",
+   "accent": "noon",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "space",
+    "time": "night",
+    "frame": "epic",
+    "cam": "drift"
+   },
+   "hud": 20,
+   "id": "s07"
+  },
+  {
+   "line": "Here's the strange part. Earth doesn't fly away.",
+   "instruct": "",
+   "accent": "doesn't",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "orbit",
+    "time": "night",
+    "frame": "epic",
+    "cam": "push"
+   },
+   "hud": 19,
+   "id": "s08"
+  },
+  {
+   "line": "The Sun's gravity is still there. We keep circling a dead star.",
+   "instruct": "",
+   "accent": "dead",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "orbit",
+    "time": "night",
+    "frame": "epic",
+    "cam": "orbit"
+   },
+   "hud": 18,
+   "id": "s09"
+  },
+  {
+   "line": "Every plant stops making food. Instantly.",
+   "instruct": "",
+   "accent": "Instantly",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "blackout",
+    "frame": "close",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "kneel"
+      ]
+     }
+    ]
+   },
+   "hud": 15,
+   "stamp": "+1 HOUR",
+   "id": "s10"
+  },
+  {
+   "line": "Day one. The cold creeps in.",
+   "instruct": "",
+   "accent": "cold",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "blackout",
+    "frame": "full",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "shiver"
+      ]
+     }
+    ],
+    "fx": [
+     "snow"
+    ]
+   },
+   "hud": 5,
+   "stamp": "+1 DAY",
+   "id": "s11"
+  },
+  {
+   "line": "Power grids crash as everyone turns on the heat.",
+   "instruct": "",
+   "accent": "crash",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "blackout",
+    "frame": "wide",
+    "cam": "drift",
+    "fx": [
+     "lights_out@0.3"
+    ]
+   },
+   "hud": -2,
+   "sfx": [
+    "hit@0.3"
+   ],
+   "id": "s12"
+  },
+  {
+   "line": "One week. Minus 18 across the planet.",
+   "instruct": "",
+   "accent": "18",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "blackout",
+    "frame": "street",
+    "cam": "push",
+    "cast": [
+     {
+      "crowd": 8,
+      "do": [
+       "shiver"
+      ]
+     }
+    ],
+    "fx": [
+     "snow"
+    ]
+   },
+   "hud": -18,
+   "stamp": "+1 WEEK",
+   "id": "s13"
+  },
+  {
+   "line": "The oceans freeze over. But only on top.",
+   "instruct": "",
+   "accent": "top",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "night",
+    "frame": "wide",
+    "cam": "drift",
+    "fx": [
+     "snow"
+    ]
+   },
+   "hud": -40,
+   "stamp": "+1 MONTH",
+   "id": "s14"
+  },
+  {
+   "line": "Under the ice, the deep sea stays liquid. For thousands of years.",
+   "instruct": "",
+   "accent": "thousands",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "wide",
+    "cam": "push"
+   },
+   "hud": -55,
+   "id": "s15"
+  },
+  {
+   "line": "One year in. Minus 73. Colder than almost anywhere on Earth today.",
+   "instruct": "",
+   "accent": "73",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "blackout",
+    "frame": "aerial",
+    "cam": "crane",
+    "fx": [
+     "snow"
+    ]
+   },
+   "hud": -73,
+   "sfx": [
+    "drone_low@0"
+   ],
+   "stamp": "+1 YEAR",
+   "id": "s16"
+  },
+  {
+   "line": "The only warm places left? Down by the volcanic vents.",
+   "instruct": "",
+   "accent": "warm",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "medium",
+    "cam": "push",
+    "fx": [
+     "embers",
+     "sub@0,6,3"
+    ]
+   },
+   "hud": -73,
+   "id": "s17"
+  },
+  {
+   "line": "Life would survive. Just not up here.",
+   "instruct": "",
+   "accent": "survive",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "space",
+    "time": "night",
+    "frame": "epic",
+    "cam": "pull"
+   },
+   "hud": -73,
+   "id": "s18"
+  },
+  {
+   "line": "",
+   "instruct": "",
+   "accent": "",
+   "pause_after": 0.0,
+   "endcard": true,
+   "hold": 4.5,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s19"
+  }
+ ]
+}

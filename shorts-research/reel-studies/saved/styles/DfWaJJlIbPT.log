@@ -1,0 +1,8 @@
+video   720x1280 30.0fps 14.2s  crop → 622x898 (picture is a strip inside a larger frame (screen recording / letterbox))
+shots   {'count': 2, 'mean_shot_s': 7.0, 'shortest_s': 3.83, 'longest_s': 10.17, 'mean_shot_beats': 11.6}
+look    {'low_key_shots': 1.0, 'moving_camera_shots': 0.0, 'mean_brightness': 0.11, 'camera_kinds': ['static']}
+audio   99.38 bpm, first beat 0.116s, noise floor -18.8 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(1.97, 'lift'), (9.89, 'lift')]
+motion  on ones (24.0 drawings/s), tension peaks at [1.875, 10.083]
+wrote styles/DfWaJJlIbPT\report.json

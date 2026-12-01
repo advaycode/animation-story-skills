@@ -1,0 +1,8 @@
+video   720x1280 30.0fps 57.7s
+shots   {'count': 44, 'mean_shot_s': 1.31, 'shortest_s': 0.53, 'longest_s': 2.6, 'mean_shot_beats': 2.5}
+look    {'low_key_shots': 0.0, 'moving_camera_shots': 1.0, 'mean_brightness': 0.431, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'push_in', 'roll/orbit']}
+audio   112.35 bpm, first beat 0.116s, noise floor -21.7 dB, phase_inverted=False
+best 30s windows: [26.28, 21.94, 24.17, 13.44, 15.44]
+peak candidates (build → hit): [(24.17, 'lift'), (43.61, 'lift'), (51.69, 'lift')]
+motion  on ones (22.0 drawings/s), tension peaks at [25.292, 45.583, 53.958]
+wrote styles/DgOXt5VBx2f\report.json

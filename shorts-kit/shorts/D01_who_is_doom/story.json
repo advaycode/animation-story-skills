@@ -1,0 +1,594 @@
+{
+ "id": "D01",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 1,
+ "parts": 10,
+ "title": "Who is Doctor Doom?",
+ "hook_title": "POV:|YOU ARE VICTOR VON DOOM",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "dark cinematic hybrid orchestral underscore, pulsing low synth bass, brooding strings, soft taiko, instrumental, no vocals, old-world Eastern European melody on solo violin, a story being told by a fire",
+  "bpm": 112,
+  "key": "D minor",
+  "lifts": [
+   "s06",
+   "s11"
+  ],
+  "drop_out": [
+   "s16"
+  ]
+ },
+ "shots": [
+  {
+   "line": "POV: you're the smartest kid alive... born in the poorest country in Europe.",
+   "instruct": "intimate, drawing the listener in, a small pause after 'alive'",
+   "accent": "smartest",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "latveria",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "victor_kid",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "look_up@0.5"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "crane",
+    "fx": []
+   },
+   "tag": "LATVERIA",
+   "id": "s01",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "Your mother practices magic. One night, she never comes home.",
+   "instruct": "soft, sad, slower on the second sentence",
+   "accent": "magic",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "latveria",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "cynthia",
+      "at": [
+       -1.2,
+       1.5
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "glow_hands@0.25",
+       "face@0.6"
+      ],
+      "face_b": "worried"
+     },
+     {
+      "who": "victor_kid",
+      "at": [
+       1.4,
+       0
+      ],
+      "face": "smile",
+      "turn": -25,
+      "do": [
+       "face@0.7"
+      ],
+      "face_b": "worried"
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s02",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "So you make one promise: you'll bring her back.",
+   "instruct": "quiet determination",
+   "accent": "promise",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "latveria",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "victor_kid",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "look_up@0.4"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": [
+     "magic_circle@0,0"
+    ]
+   },
+   "id": "s03",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "You grow up and win a place at a top American university.",
+   "instruct": "lighter, things looking up",
+   "accent": "university",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "victor",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "walk:0,3"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "drift",
+    "fx": []
+   },
+   "id": "s04",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "Your roommate? Reed Richards. He thinks you're reckless.",
+   "instruct": "dry, a hint of rivalry",
+   "accent": "Reed",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "victor",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "stern",
+      "turn": 20,
+      "do": [
+       "arms_cross"
+      ]
+     },
+     {
+      "who": "reed",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "worried",
+      "turn": -20,
+      "do": [
+       "talk"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "orbit",
+    "fx": []
+   },
+   "tag": "REED RICHARDS",
+   "id": "s05",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "He's the only person who's ever been smarter than you. You hate him for it.",
+   "instruct": "bitter, low",
+   "accent": "hate",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "victor",
+      "at": [
+       0,
+       0
+      ],
+      "face": "angry",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s06",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "You build a machine to reach your mother's soul.",
+   "instruct": "obsessive, hushed",
+   "accent": "soul",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "victor",
+      "at": [
+       -2.5,
+       0
+      ],
+      "face": "stern",
+      "turn": 25,
+      "do": [
+       "glow_hands@0.4"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": [
+     "machine@1.5,5"
+    ]
+   },
+   "id": "s07",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "Reed spots a mistake in your math. You ignore him.",
+   "instruct": "matter-of-fact, then cold on 'ignore'",
+   "accent": "ignore",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       1.8,
+       0.5
+      ],
+      "face": "worried",
+      "turn": -25,
+      "do": [
+       "point@0.3"
+      ]
+     },
+     {
+      "who": "victor",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "angry",
+      "turn": 20,
+      "do": [
+       "shake_head@0.6"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s08",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "The machine explodes. It scars your face.",
+   "instruct": "sudden, heavy, a beat between the sentences",
+   "accent": "scars",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "victor",
+      "at": [
+       -2.5,
+       0
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "shocked@0.25"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "static",
+    "fx": [
+     "machine@1.5,5",
+     "flash@0.2"
+    ],
+    "machine_blow": 0.2
+   },
+   "flash": "white",
+   "sfx": [
+    "boom@0.3"
+   ],
+   "id": "s09",
+   "hud": 100
+  },
+  {
+   "line": "You run to the mountains of Tibet, where monks forge you a suit of armor.",
+   "instruct": "travelling, mythic",
+   "accent": "armor",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "tibet",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "victor_scar",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "look_up@0.5"
+      ]
+     },
+     {
+      "who": "monk",
+      "at": [
+       -2.6,
+       1.6
+      ],
+      "face": "neutral",
+      "turn": 25,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "monk",
+      "at": [
+       2.6,
+       1.6
+      ],
+      "face": "neutral",
+      "turn": -25,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "fx": []
+   },
+   "tag": "TIBET",
+   "id": "s10",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "You put the iron mask on while it's still burning hot.",
+   "instruct": "slow, almost a whisper",
+   "accent": "burning",
+   "pause_after": 0.25,
+   "scene": "mask_close",
+   "sfx": [
+    "ignite@0.4"
+   ],
+   "id": "s11",
+   "hud": 100
+  },
+  {
+   "line": "Then you go home... and take Latveria for yourself.",
+   "instruct": "rising, regal",
+   "accent": "Latveria",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "latveria",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "doom",
+      "at": [
+       0,
+       4
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "walk:0,0"
+      ],
+      "eyes": 22
+     },
+     {
+      "who": "civ_a",
+      "at": [
+       -3,
+       -1
+      ],
+      "face": "shock",
+      "turn": 30,
+      "do": [
+       "kneel@0.5"
+      ]
+     },
+     {
+      "who": "civ_b",
+      "at": [
+       3,
+       -1
+      ],
+      "face": "worried",
+      "turn": -30,
+      "do": [
+       "kneel@0.55"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": []
+   },
+   "tag": "DOCTOR DOOM",
+   "id": "s12",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "People call you a tyrant. But under you, Latveria has never been richer or safer.",
+   "instruct": "proud, a little defiant",
+   "accent": "safer",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "latveria",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "civ_a",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "cheer@0.4"
+      ]
+     },
+     {
+      "who": "civ_b",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "wave@0.5"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "crane",
+    "fx": []
+   },
+   "id": "s13",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "You're not a hero. You're not a villain. You're Doom.",
+   "instruct": "proud, staccato, each sentence landing",
+   "accent": "Doom",
+   "pause_after": 0.4,
+   "scene": "balcony",
+   "id": "s14",
+   "hud": 100,
+   "sfx": []
+  },
+  {
+   "line": "And one day, reality itself starts to crack.",
+   "instruct": "ominous cliffhanger, slow",
+   "accent": "crack",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nyc_street",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "civ_c",
+      "at": [
+       -1.4,
+       0
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "look_up@0.3"
+      ]
+     },
+     {
+      "who": "civ_d",
+      "at": [
+       1.4,
+       0.5
+      ],
+      "face": "shock",
+      "turn": 0,
+      "do": [
+       "look_up@0.35"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "tilt_up",
+    "fx": [
+     "rift"
+    ]
+   },
+   "hud": 95,
+   "sfx": [
+    "rumble@0.3"
+   ],
+   "id": "s15"
+  },
+  {
+   "line": "Part two: the day the multiverse broke.",
+   "instruct": "low, a promise",
+   "accent": "broke",
+   "pause_after": 1.0,
+   "scene": "card_secretwars",
+   "card": "NEXT: PART 2|THE DAY THE MULTIVERSE BROKE",
+   "id": "s16",
+   "hud": 95,
+   "sfx": []
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "K01",
+ "title": "What if Doctor Doom is right?",
+ "based_on": "V06 hot take, rewritten with the 3-step hook (context lean, scroll-stop interjection, contrarian snapback), a persistent verdict meter, one protagonist, a twist and a vote ending",
+ "look": "blocky engine 3D (the saved 'lightsaber at 18' reel): cube-head toy people with drawn faces, glowing emissive light, fog, bloom, shallow depth of field",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice.",
+  "fallback_kokoro": "bm_lewis"
+ },
+ "music": {
+  "caption": "dark cinematic hybrid orchestral underscore, pulsing low synth bass ostinato, soft taiko and toms, brooding low strings, sparse piano motif, tension building, epic but restrained, instrumental, no vocals",
+  "bpm": 120,
+  "key": "D minor",
+  "lifts": [
+   "s04",
+   "s10",
+   "s12"
+  ],
+  "drop_out": [
+   "s02",
+   "s12",
+   "s16"
+  ]
+ },
+ "hook_title": "WHAT IF DOOM IS RIGHT?",
+ "shots": [
+  {
+   "id": "s01",
+   "line": "Everyone says Doctor Doom is the villain.",
+   "instruct": "matter-of-fact, quiet, setting up a common belief",
+   "accent": "villain",
+   "scene": "mask_close",
+   "cam": "push_slow",
+   "meter": -0.95,
+   "meter_in": true,
+   "sfx": [
+    "drone_in@0",
+    "ignite@0.25"
+   ],
+   "tag": "DOCTOR DOOM",
+   "pause_after": 0.09
+  },
+  {
+   "id": "s02",
+   "line": "Wrong.",
+   "instruct": "one sharp cold word, firm and final",
+   "accent": "Wrong",
+   "scene": "doom_turn",
+   "cam": "punch_in",
+   "meter": -0.55,
+   "sfx": [
+    "hit@0",
+    "whoosh@0"
+   ],
+   "pause_after": 0.21
+  },
+  {
+   "id": "s03",
+   "line": "He might be the only one trying to save the multiverse.",
+   "instruct": "lower, intrigued, building curiosity",
+   "accent": "save",
+   "scene": "balcony",
+   "cam": "crane_out",
+   "meter": -0.4,
+   "sfx": [
+    "wind@0"
+   ],
+   "pause_after": 0.3
+  },
+  {
+   "id": "s04",
+   "line": "Here's the problem. Universes are crashing into each other.",
+   "instruct": "serious, slow, with a short pause after 'Here's the problem.'",
+   "accent": "crashing",
+   "scene": "earths_collide",
+   "cam": "drift",
+   "meter": -0.4,
+   "sfx": [
+    "rumble@0.6"
+   ],
+   "wan": true,
+   "pause_after": 0.18
+  },
+  {
+   "id": "s05",
+   "line": "Doctor Strange was warned. It's called an incursion.",
+   "instruct": "ominous, almost whispered on 'incursion'",
+   "accent": "incursion",
+   "scene": "nyc_rift",
+   "cam": "tilt_up",
+   "meter": -0.4,
+   "sfx": [
+    "magic@0.2"
+   ],
+   "tag": "DOCTOR STRANGE + CLEA",
+   "pause_after": 0.18
+  },
+  {
+   "id": "s06",
+   "line": "Every crash deletes two whole worlds.",
+   "instruct": "heavy, deliberate, each word weighted",
+   "accent": "two",
+   "scene": "earths_explode",
+   "cam": "shake_static",
+   "meter": -0.4,
+   "sfx": [
+    "boom@0.9"
+   ],
+   "stamp": "2 WORLDS GONE",
+   "pause_after": 0.36
+  },
+  {
+   "id": "s07",
+   "line": "And the heroes' plan? They're fighting each other.",
+   "instruct": "dry, a little sarcastic, pause after the question",
+   "accent": "fighting",
+   "scene": "heroes_argue",
+   "cam": "orbit_slow",
+   "meter": -0.15,
+   "sfx": [
+    "crowd@0"
+   ],
+   "pause_after": 0.18
+  },
+  {
+   "id": "s08",
+   "line": "Doom's plan? Take control, so it never happens again.",
+   "instruct": "confident, rising certainty, slow on 'never happens again'",
+   "accent": "control",
+   "scene": "hall_map",
+   "cam": "push_slow",
+   "meter": 0.15,
+   "sfx": [
+    "magic@1.2"
+   ],
+   "pause_after": 0.18
+  },
+  {
+   "id": "s09",
+   "line": "Sounds crazy. But in the comics, it worked.",
+   "instruct": "conspiratorial, a small knowing smile in the voice",
+   "accent": "worked",
+   "scene": "battleworld_reveal",
+   "cam": "push_slow",
+   "meter": 0.35,
+   "sfx": [
+    "riser@0"
+   ],
+   "tag": "SECRET WARS · 2015 COMIC",
+   "pause_after": 0.12
+  },
+  {
+   "id": "s10",
+   "line": "When the multiverse died, Doom stitched the pieces into one world, and saved what was left.",
+   "instruct": "epic, awe, building to the end",
+   "accent": "saved",
+   "scene": "battleworld",
+   "cam": "orbit_up",
+   "meter": 0.7,
+   "sfx": [
+    "swell@0",
+    "magic@2.0"
+   ],
+   "pause_after": 0.3
+  },
+  {
+   "id": "s11",
+   "line": "And Marvel's next Avengers movie? It's literally called Secret Wars.",
+   "instruct": "excited reveal, slightly faster",
+   "accent": "Secret Wars",
+   "scene": "card_secretwars",
+   "cam": "static",
+   "meter": 0.7,
+   "sfx": [
+    "hit@1.6"
+   ],
+   "card": "NEXT AVENGERS MOVIE|SECRET WARS",
+   "pause_after": 0.36
+  },
+  {
+   "id": "s12",
+   "line": "But here's the catch.",
+   "instruct": "sudden drop, quiet and serious",
+   "accent": "catch",
+   "scene": "mask_red",
+   "cam": "punch_in",
+   "meter": -0.2,
+   "sfx": [
+    "record_stop@0",
+    "hit_low@0.2"
+   ],
+   "pause_after": 0.18
+  },
+  {
+   "id": "s13",
+   "line": "He's waking robots built to hunt mutants,",
+   "instruct": "dark, menacing, measured",
+   "accent": "hunt",
+   "scene": "sentinel",
+   "cam": "tilt_up",
+   "meter": -0.5,
+   "sfx": [
+    "stomp@0.5",
+    "stomp@1.6"
+   ],
+   "tag": "SENTINELS",
+   "pause_after": 0.06
+  },
+  {
+   "id": "s14",
+   "line": "and he's coming for a four-year-old's powers.",
+   "instruct": "quiet, unsettling, slow",
+   "accent": "four-year-old's",
+   "scene": "franklin",
+   "cam": "push_slow",
+   "meter": -0.8,
+   "sfx": [
+    "drone_low@0"
+   ],
+   "tag": "FRANKLIN RICHARDS",
+   "pause_after": 0.42
+  },
+  {
+   "id": "s15",
+   "line": "So which is he? Villain, or the only adult in the room?",
+   "instruct": "thoughtful, open question, a beat between the two options",
+   "accent": "adult",
+   "scene": "mask_split",
+   "cam": "push_slow",
+   "meter": 0.0,
+   "meter_wobble": true,
+   "sfx": [],
+   "pause_after": 0.18
+  },
+  {
+   "id": "s16",
+   "line": "Comment your verdict.",
+   "instruct": "warm, direct to the viewer, inviting",
+   "accent": "verdict",
+   "scene": "end_card",
+   "cam": "static",
+   "meter": 0.0,
+   "meter_wobble": true,
+   "sfx": [
+    "hit_soft@0"
+   ],
+   "card": "VILLAIN  or  HERO?|COMMENT YOUR VERDICT",
+   "pause_after": 1.2
+  }
+ ]
+}

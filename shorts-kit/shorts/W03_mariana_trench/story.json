@@ -1,0 +1,394 @@
+{
+ "id": "W03",
+ "series": "SIMULATED",
+ "part": 3,
+ "parts": 6,
+ "min_sec": 61.5,
+ "title": "What if you sank to the bottom of the Mariana Trench?",
+ "hook_title": "WHAT IF YOU SANK|11 KM DOWN?",
+ "hook_sec": 2.2,
+ "look": "sim (cinematic what-if simulation, wordless)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.0,
+ "voice": {
+  "engine": "none"
+ },
+ "mix": {
+  "bed_db": 0,
+  "duck_db": 0,
+  "fx_db": 7
+ },
+ "hud": {
+  "type": "readout",
+  "label": "Depth",
+  "fmt": "{:,.0f} m",
+  "sub": "Pressure rising"
+ },
+ "tags": "#whatif #simulation #science #animation #3danimation #physics #fyp #shorts #reels",
+ "endcard": {
+  "q": "What if you sank to the bottom of the Mariana Trench?",
+  "accent": "Mariana",
+  "ask": "What should we simulate next?"
+ },
+ "music": {
+  "caption": "deep ocean cinematic score, low whale-like drones, slow sonar pings, pressure creaks, dark strings, sense of crushing depth, 70 bpm, instrumental, no vocals",
+  "bpm": 96,
+  "key": "D minor",
+  "lifts": [
+   "s10",
+   "s14"
+  ],
+  "drop_out": [
+   "s15"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Total darkness. 10,935 metres down. The deepest place on Earth.",
+   "instruct": "",
+   "accent": "deepest",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "medium",
+    "cam": "push",
+    "fx": [
+     "sub@0,6,3"
+    ]
+   },
+   "hud": 10935,
+   "sfx": [
+    "boom@0",
+    "drone_low@0.2"
+   ],
+   "id": "s01"
+  },
+  {
+   "line": "Four hours earlier. You climb into a steel ball.",
+   "instruct": "",
+   "accent": "steel",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ship_deck",
+    "time": "morning",
+    "frame": "full",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "walk:0,3"
+      ]
+     }
+    ]
+   },
+   "hud": 0,
+   "place": "Pacific Ocean. 06:00.",
+   "id": "s02"
+  },
+  {
+   "line": "The hatch seals. The crane lets go.",
+   "instruct": "",
+   "accent": "go",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "morning",
+    "frame": "wide",
+    "cam": "drift",
+    "fx": [
+     "sub@0,0,1"
+    ]
+   },
+   "hud": 0,
+   "sfx": [
+    "hit@0.4",
+    "splash@0.6"
+   ],
+   "id": "s03"
+  },
+  {
+   "line": "At 20 metres, red light is gone. Everything turns blue.",
+   "instruct": "",
+   "accent": "blue",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "sub@0,6,4",
+     "bubbles"
+    ]
+   },
+   "hud": 20,
+   "id": "s04"
+  },
+  {
+   "line": "At 200 metres, the sunlight fades out.",
+   "instruct": "",
+   "accent": "fades",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "noon",
+    "frame": "medium",
+    "cam": "drift",
+    "fx": [
+     "sub@0,6,4"
+    ]
+   },
+   "hud": 200,
+   "id": "s05"
+  },
+  {
+   "line": "At 1,000 metres, total darkness. Forever.",
+   "instruct": "",
+   "accent": "darkness",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "wide",
+    "cam": "static",
+    "fx": [
+     "sub@0,6,4"
+    ]
+   },
+   "hud": 1000,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s06"
+  },
+  {
+   "line": "The only light now is the creatures making their own.",
+   "instruct": "",
+   "accent": "own",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "embers",
+     "sub@0,6,4"
+    ]
+   },
+   "hud": 2000,
+   "id": "s07"
+  },
+  {
+   "line": "Deeper than the Titanic. That's 3,800 metres.",
+   "instruct": "",
+   "accent": "Titanic",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "medium",
+    "cam": "orbit",
+    "fx": [
+     "sub@0,6,4"
+    ]
+   },
+   "hud": 3800,
+   "id": "s08"
+  },
+  {
+   "line": "Every 10 metres adds the weight of a whole sky above you.",
+   "instruct": "",
+   "accent": "sky",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "close",
+    "cam": "push",
+    "fx": [
+     "sub@0,4,3"
+    ]
+   },
+   "hud": 5000,
+   "sfx": [
+    "rumble@0"
+   ],
+   "id": "s09"
+  },
+  {
+   "line": "The hull creaks. The window shrinks, a little.",
+   "instruct": "",
+   "accent": "shrinks",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "close",
+    "cam": "handheld",
+    "fx": [
+     "sub@0,3,3"
+    ]
+   },
+   "hud": 7000,
+   "sfx": [
+    "stomp@0.3"
+   ],
+   "id": "s10"
+  },
+  {
+   "line": "Four hours down. You touch the bottom.",
+   "instruct": "",
+   "accent": "bottom",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "full",
+    "cam": "low_push",
+    "fx": [
+     "sub@0,6,2",
+     "dust"
+    ]
+   },
+   "hud": 10935,
+   "sfx": [
+    "hit_low@0"
+   ],
+   "flash": "white",
+   "id": "s11"
+  },
+  {
+   "line": "Over a tonne pressing on every square centimetre.",
+   "instruct": "",
+   "accent": "tonne",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "close",
+    "cam": "push",
+    "fx": [
+     "sub@0,4,2"
+    ]
+   },
+   "hud": 10935,
+   "stat": "1,070 ATM|THE PRESSURE OUTSIDE YOUR WINDOW",
+   "id": "s12"
+  },
+  {
+   "line": "Like a small car balanced on every fingertip.",
+   "instruct": "",
+   "accent": "car",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "medium",
+    "cam": "drift",
+    "fx": [
+     "sub@0,6,2"
+    ]
+   },
+   "hud": 10935,
+   "id": "s13"
+  },
+  {
+   "line": "One crack in the hull, and you would not even feel it.",
+   "instruct": "",
+   "accent": "feel",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "ecu",
+    "cam": "push",
+    "fx": [
+     "sub@0,3,2"
+    ]
+   },
+   "hud": 10935,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s14"
+  },
+  {
+   "line": "Outside, something is still alive. Pale, slow, unbothered.",
+   "instruct": "",
+   "accent": "alive",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "sub@0,8,2",
+     "dust"
+    ]
+   },
+   "hud": 10935,
+   "id": "s15"
+  },
+  {
+   "line": "Fewer people have been here than have been to space.",
+   "instruct": "",
+   "accent": "space",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "space",
+    "time": "night",
+    "frame": "epic",
+    "cam": "push"
+   },
+   "hud": 10935,
+   "id": "s16"
+  },
+  {
+   "line": "Then the weights drop. And you start the four hours back up.",
+   "instruct": "",
+   "accent": "up",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "night",
+    "frame": "wide",
+    "cam": "tilt_up",
+    "fx": [
+     "sub@0,6,4",
+     "bubbles"
+    ]
+   },
+   "hud": 9000,
+   "sfx": [
+    "whoosh@0"
+   ],
+   "id": "s17"
+  },
+  {
+   "line": "",
+   "instruct": "",
+   "accent": "",
+   "pause_after": 0.0,
+   "endcard": true,
+   "hold": 4.5,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s18"
+  }
+ ]
+}

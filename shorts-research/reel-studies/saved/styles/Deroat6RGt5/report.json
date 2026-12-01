@@ -1,0 +1,277 @@
+{
+ "source": "source.mp4",
+ "input": "dl/Deroat6RGt5.mp4",
+ "video": {
+  "duration": 13.116417,
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "has_audio": true,
+  "channels": 2
+ },
+ "crop": {
+  "w": 720,
+  "h": 192,
+  "x": 0,
+  "y": 516,
+  "note": "moving picture band between static UI (phone screen recording)"
+ },
+ "analysed": "proxy.mp4",
+ "shots": [
+  [
+   0.0,
+   4.733
+  ],
+  [
+   4.733,
+   5.8
+  ],
+  [
+   5.8,
+   6.5
+  ],
+  [
+   6.5,
+   13.0
+  ]
+ ],
+ "pacing": {
+  "count": 4,
+  "mean_shot_s": 3.25,
+  "shortest_s": 0.7,
+  "longest_s": 6.5,
+  "mean_shot_beats": 6.5
+ },
+ "audio": {
+  "present": true,
+  "silent": false,
+  "levels_db": {
+   "L": -14.4,
+   "R": -14.7,
+   "mono": -14.7
+  },
+  "phase_inverted": false,
+  "noise_floor_db": -14.0,
+  "bpm": 120.19,
+  "beat_seconds": 0.4992,
+  "first_beat": 1.927,
+  "beats": [
+   1.927,
+   2.438,
+   2.926,
+   3.437,
+   3.924,
+   4.435,
+   4.923,
+   5.433,
+   5.944,
+   6.432,
+   6.92,
+   7.43,
+   7.941,
+   8.429,
+   8.94,
+   9.427,
+   9.915,
+   10.379,
+   10.937,
+   11.424,
+   11.935,
+   12.423,
+   12.934
+  ],
+  "best_30s_starts": [],
+  "peak_candidates": [
+   {
+    "t": 4.44,
+    "rise": 0.93,
+    "level_after": 0.9,
+    "kind": "lift"
+   },
+   {
+    "t": 10.94,
+    "rise": 1.39,
+    "level_after": 1.04,
+    "kind": "lift"
+   }
+  ],
+  "quality_warning": null
+ },
+ "shot_details": [
+  {
+   "shot": 1,
+   "start": 0.0,
+   "end": 4.73,
+   "camera": {
+    "pan_x": -0.0026,
+    "tilt_y": -0.0314,
+    "zoom": -0.0477,
+    "rotate": 0.0049,
+    "kind": [
+     "pull_out",
+     "move_down"
+    ],
+    "speed": 0.048,
+    "pace": "medium"
+   },
+   "look": {
+    "brightness": 0.136,
+    "contrast": 0.213,
+    "dark_ratio": 0.539,
+    "colourfulness": 0.048,
+    "dominant": [
+     "#0A0505",
+     "#291E1A",
+     "#685D59",
+     "#E7E3E4"
+    ]
+   }
+  },
+  {
+   "shot": 2,
+   "start": 4.73,
+   "end": 5.8,
+   "camera": {
+    "pan_x": 0.0094,
+    "tilt_y": -0.0039,
+    "zoom": 0.0083,
+    "rotate": 0.0043,
+    "kind": [
+     "push_in",
+     "move_left"
+    ],
+    "speed": 0.009,
+    "pace": "slow"
+   },
+   "look": {
+    "brightness": 0.138,
+    "contrast": 0.207,
+    "dark_ratio": 0.456,
+    "colourfulness": 0.035,
+    "dominant": [
+     "#1D1A1C",
+     "#040104",
+     "#5E5B57",
+     "#DFDCDE"
+    ]
+   }
+  },
+  {
+   "shot": 3,
+   "start": 5.8,
+   "end": 6.5,
+   "camera": {
+    "pan_x": 0.0194,
+    "tilt_y": -0.0048,
+    "zoom": 0.04,
+    "rotate": 0.0532,
+    "kind": [
+     "push_in",
+     "move_left",
+     "roll/orbit"
+    ],
+    "speed": 0.053,
+    "pace": "medium"
+   },
+   "look": {
+    "brightness": 0.126,
+    "contrast": 0.199,
+    "dark_ratio": 0.609,
+    "colourfulness": 0.033,
+    "dominant": [
+     "#080509",
+     "#241F1E",
+     "#5F5E5A",
+     "#DAD8DA"
+    ]
+   }
+  },
+  {
+   "shot": 4,
+   "start": 6.5,
+   "end": 13.0,
+   "camera": {
+    "pan_x": -0.0188,
+    "tilt_y": 0.0074,
+    "zoom": -0.0083,
+    "rotate": 0.0018,
+    "kind": [
+     "pull_out",
+     "move_right"
+    ],
+    "speed": 0.019,
+    "pace": "slow"
+   },
+   "look": {
+    "brightness": 0.123,
+    "contrast": 0.181,
+    "dark_ratio": 0.567,
+    "colourfulness": 0.035,
+    "dominant": [
+     "#050307",
+     "#211E1E",
+     "#595A55",
+     "#C4C0C2"
+    ]
+   }
+  }
+ ],
+ "flashes": [],
+ "look_summary": {
+  "low_key_shots": 0.75,
+  "moving_camera_shots": 1.0,
+  "mean_brightness": 0.131,
+  "camera_kinds": [
+   "move_down",
+   "move_left",
+   "move_right",
+   "pull_out",
+   "push_in",
+   "roll/orbit"
+  ]
+ },
+ "fingerprint": {
+  "file": "fingerprint.json",
+  "cadence": {
+   "moving_frames": 142,
+   "hold_ratio": 0.007,
+   "frames_per_drawing": 1.01,
+   "drawings_per_second": 23.8,
+   "label": "on ones"
+  },
+  "peaks": [
+   {
+    "t": 1.708,
+    "height": 0.346,
+    "prominence": 0.156,
+    "build_slope": 0.0,
+    "breath_s": 1.708,
+    "breath_depth": 0.0,
+    "rise_frames": 22,
+    "hold_s": 0.208,
+    "decay_s": 0.333,
+    "beat_offset_frames": -5.2
+   },
+   {
+    "t": 5.833,
+    "height": 0.593,
+    "prominence": 0.428,
+    "build_slope": 0.0142,
+    "breath_s": 2.208,
+    "breath_depth": 0.063,
+    "rise_frames": 48,
+    "hold_s": 0.333,
+    "decay_s": 0.833,
+    "beat_offset_frames": -2.7
+   }
+  ],
+  "static_overlay": 0.0,
+  "rhythm": {
+   "on_beat_ratio": 0.0,
+   "mean_offset_frames": -2.06,
+   "phase_mean": 0.708,
+   "phase_R": 0.338,
+   "cuts_per_beat": 0.136
+  }
+ }
+}

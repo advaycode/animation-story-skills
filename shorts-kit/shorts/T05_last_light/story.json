@@ -1,0 +1,890 @@
+{
+ "id": "T05",
+ "series": "IN THIS TOWN",
+ "part": 5,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, never be outside when the last light goes out",
+ "hook_title": "NEVER BE OUT|WHEN THE LIGHTS DIE",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "LIGHTS LEFT",
+  "unit": ""
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "creepy suspense score, music box melody, low drones, ticking clock, soft heartbeat pulses, eerie kids horror, builds to a tense climax then a warm resolve, 90 bpm, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s18"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, never be out after dark.",
+   "instruct": "hushed, tense, fast",
+   "accent": "out",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "angle": 0,
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "sfx": [
+    "boom@0",
+    "heartbeat@0.5"
+   ],
+   "hud": 12,
+   "id": "s01"
+  },
+  {
+   "line": "Every night, the streetlights die one by one. Never be outside for the last.",
+   "instruct": "whisper, serious",
+   "accent": "never",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s02",
+   "hud": 12
+  },
+  {
+   "line": "Nobody knows why. Everyone just runs home.",
+   "instruct": "playful, quick",
+   "accent": "runs",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "run:-3,12"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "woman1",
+      "at": [
+       3,
+       2,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "run:3,12"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "fly",
+    "angle": 0
+   },
+   "id": "s03",
+   "hud": 12
+  },
+  {
+   "line": "Shops shut at dusk. Doors get three locks.",
+   "instruct": "playful, quick",
+   "accent": "three",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "golden",
+    "cast": [
+     {
+      "who": "man2",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "CLOSED|BEFORE DARK",
+      "at": [
+       5,
+       6,
+       5
+      ],
+      "w": 6,
+      "h": 3
+     }
+    ]
+   },
+   "id": "s04",
+   "hud": 12
+  },
+  {
+   "line": "Even the dogs go inside.",
+   "instruct": "playful, quick",
+   "accent": "dogs",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "golden",
+    "cast": [
+     {
+      "who": "kid2",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "run:0,8"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s05",
+   "hud": 12
+  },
+  {
+   "line": "But me? My bike chain snapped three streets from home.",
+   "instruct": "playful, quick",
+   "accent": "snapped",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "kneel"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "hit_soft@0.5"
+   ],
+   "hud": 9,
+   "id": "s06"
+  },
+  {
+   "line": "Nine lights left.",
+   "instruct": "playful, quick",
+   "accent": "Nine",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "tick@0",
+    "tick@0.5"
+   ],
+   "hud": 9,
+   "id": "s07"
+  },
+  {
+   "line": "I ran.",
+   "instruct": "breathless",
+   "accent": "ran",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "run:0,10"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "fly",
+    "angle": 0
+   },
+   "id": "s08",
+   "hud": 9
+  },
+  {
+   "line": "Eight. Seven. Something was walking behind me.",
+   "instruct": "playful, quick",
+   "accent": "behind",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "run:0,8"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "hud": 7,
+   "id": "s09"
+  },
+  {
+   "line": "Every time a light died, the footsteps got closer.",
+   "instruct": "playful, quick",
+   "accent": "closer",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [],
+    "frame": "wide",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.2",
+    "stomp@0.6"
+   ],
+   "hud": 6,
+   "id": "s10"
+  },
+  {
+   "line": "Six. Five. Our street.",
+   "instruct": "playful, quick",
+   "accent": "street",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "run:0,6"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 5,
+   "id": "s11"
+  },
+  {
+   "line": "Four. Three. My porch.",
+   "instruct": "playful, quick",
+   "accent": "porch",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "run:0,4"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "hud": 3,
+   "id": "s12"
+  },
+  {
+   "line": "The door was locked. Mom was asleep.",
+   "instruct": "playful, quick",
+   "accent": "locked",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "hit@0.3"
+   ],
+   "id": "s13",
+   "hud": 3
+  },
+  {
+   "line": "Two.",
+   "instruct": "whisper",
+   "accent": "Two",
+   "pause_after": 0.6,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 2,
+   "id": "s14"
+  },
+  {
+   "line": "One.",
+   "instruct": "whisper",
+   "accent": "One",
+   "pause_after": 0.6,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 1,
+   "id": "s15"
+  },
+  {
+   "line": "A hand landed on my shoulder.",
+   "instruct": "gasp",
+   "accent": "hand",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "grandpa",
+      "at": [
+       -3,
+       1,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "boom@0"
+   ],
+   "id": "s16",
+   "hud": 1
+  },
+  {
+   "line": "It was old Mr. Hollis, holding a lantern.",
+   "instruct": "playful, quick",
+   "accent": "lantern",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 1,
+   "id": "s17"
+  },
+  {
+   "line": "Kid, he said. The lights don't go out by themselves.",
+   "instruct": "low, wise",
+   "accent": "themselves",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s18",
+   "hud": 1
+  },
+  {
+   "line": "I turn them off. So the town stays inside.",
+   "instruct": "playful, quick",
+   "accent": "I",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s19",
+   "hud": 1
+  },
+  {
+   "line": "Because out there, past the hills, something hates the light.",
+   "instruct": "playful, quick",
+   "accent": "hates",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "hills",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0
+   },
+   "sfx": [
+    "drone_low@0"
+   ],
+   "id": "s20",
+   "hud": 1
+  },
+  {
+   "line": "Those footsteps? That was me. Keeping you safe.",
+   "instruct": "warm",
+   "accent": "safe",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "nod"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s21",
+   "hud": 1
+  },
+  {
+   "line": "He walked me inside and handed me his lantern.",
+   "instruct": "playful, quick",
+   "accent": "lantern",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       -3,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       3,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s22",
+   "hud": 1
+  },
+  {
+   "line": "I'm getting old, kid. Tomorrow night, it's your turn.",
+   "instruct": "low, serious",
+   "accent": "turn",
+   "pause_after": 0.5,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s23",
+   "hud": 1
+  },
+  {
+   "line": "So now I'm the one who turns off the lights.",
+   "instruct": "playful, quick",
+   "accent": "lights",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "walk:0,6"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "angle": 0
+   },
+   "hud": 0,
+   "id": "s24"
+  },
+  {
+   "line": "And if you hear footsteps behind you... it's probably me.",
+   "instruct": "creepy whisper",
+   "accent": "me",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "turn_cam"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "heartbeat@0.2"
+   ],
+   "id": "s25",
+   "hud": 0
+  },
+  {
+   "line": "Probably.",
+   "instruct": "whisper",
+   "accent": "Probably",
+   "pause_after": 1.0,
+   "stage": {
+    "set": "night_town",
+    "mood": "night_red",
+    "cast": [],
+    "frame": "wide",
+    "cam": "pull",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.4"
+   ],
+   "id": "s26",
+   "hud": 0
+  }
+ ]
+}

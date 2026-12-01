@@ -16,3 +16,7 @@ contact/
 .inbox_mail_seen
 # the local sync script names private details in order to strip them: never published
 .sync/
+
+# our own skill reference keyframes and storyboards are published
+!skills/**/references/*.png
+!skills/**/references/*.jpg

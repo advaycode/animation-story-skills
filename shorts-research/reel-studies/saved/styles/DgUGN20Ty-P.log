@@ -1,0 +1,8 @@
+video   720x1280 30.0fps 83.8s
+shots   {'count': 33, 'mean_shot_s': 2.54, 'shortest_s': 0.7, 'longest_s': 7.03, 'mean_shot_beats': 5.0}
+look    {'low_key_shots': 0.03, 'moving_camera_shots': 0.85, 'mean_brightness': 0.574, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   117.45 bpm, first beat 0.07s, noise floor -20.3 dB, phase_inverted=False
+best 30s windows: [16.76, 18.78, 20.71, 8.24, 22.59]
+peak candidates (build → hit): [(26.59, 'lift'), (48.85, 'lift'), (64.83, 'lift')]
+motion  on ones (23.2 drawings/s), tension peaks at [22.083, 68.083, 77.458]
+wrote styles/DgUGN20Ty-P\report.json

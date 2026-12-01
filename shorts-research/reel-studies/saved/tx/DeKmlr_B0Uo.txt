@@ -1,0 +1,19 @@
+[   0.0] I thought Claude had to doom scroll all my save reels
+[   2.3] and turn them into skills for my business.
+[   4.0] I know we all have like 50 save reels that sound important
+[   6.7] but we completely forget about later.
+[   8.5] Now Claude can actually go through your entire folder
+[  11.2] and find ones that would actually benefit you.
+[  13.3] So first it opens Chrome, logs into Instagram
+[  15.4] and starts scrolling through on its own
+[  16.8] while recording every video.
+[  18.4] Now if two creators posted the same trick,
+[  20.6] it merges them, keeps the best details
+[  22.9] and tests whether it's useful or not
+[  24.5] because popular does not mean good.
+[  26.4] Now finally it's gonna check your current stack,
+[  28.7] your Claude.md file, any existing skills
+[  31.2] and hand you a ranked list of exactly what to build first
+[  34.0] so nothing actually gets done until you agree to it.
+[  36.6] Comment skill, send over the exact prompts
+[  38.8] you can doom scroll using Claude.

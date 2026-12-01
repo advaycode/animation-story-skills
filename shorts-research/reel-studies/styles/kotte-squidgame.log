@@ -1,0 +1,8 @@
+video   360x640 29.97fps 20.0s
+shots   {'count': 16, 'mean_shot_s': 1.25, 'shortest_s': 0.53, 'longest_s': 2.57, 'mean_shot_beats': 3.0}
+look    {'low_key_shots': 0.12, 'moving_camera_shots': 1.0, 'mean_brightness': 0.258, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit']}
+audio   143.55 bpm, first beat 0.627s, noise floor -15.4 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(6.78, 'lift'), (13.84, 'lift')]
+motion  on ones (23.8 drawings/s), tension peaks at [6.958, 12.292, 17.917]
+wrote research/styles/kotte-squidgame\report.json

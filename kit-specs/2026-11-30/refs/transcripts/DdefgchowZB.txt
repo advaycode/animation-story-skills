@@ -1,0 +1,29 @@
+[   0.0] Oh my gosh.
+[   1.0] There's too much water.
+[   2.0] weight of 30,000 pounds.
+[   3.0] Thanks for watching.
+[   4.0] Hope you enjoy.
+[   5.0] I'll see you next time.
+[   6.0] Bye!!!
+[   7.0] Uh oh.
+[   8.0] Bye.
+[   9.0] Bye.
+[  10.0] Bye.
+[  11.0] Bye.
+[  12.0] Bye.
+[  13.0] See you next time.
+[  14.0] Bye bye.
+[  15.0] Bye bye.
+[  16.0] Bye, guys!
+[  17.0] Bye!
+[  18.0] Bye.
+[  19.0] Bye.
+[  20.0] Bye.
+[  21.0] Bye.
+[  22.0] Bye.
+[  23.0] Bye.
+[  24.0] Bye.
+[  25.0] Bye.
+[  26.0] Bye bye.
+[  27.0] Bye.
+[  28.0] Bye.

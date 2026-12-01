@@ -1,0 +1,996 @@
+{
+ "id": "T06",
+ "series": "IN THIS TOWN",
+ "part": 6,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, every wish comes true... for the person next to you",
+ "hook_title": "YOUR WISH|GOES NEXT DOOR",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "WISHES WASTED",
+  "unit": ""
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "playful bouncy cartoon comedy score, pizzicato strings, ukulele, marimba and whistling, light claps, cheeky kids TV adventure, upbeat 118 bpm, bright and funny, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s17"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, your wishes go next door.",
+   "instruct": "excited, punchy, fast",
+   "accent": "next",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "bully",
+      "at": [
+       3,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0,
+    "money": true,
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 0,
+   "id": "s01"
+  },
+  {
+   "line": "Dad wished for a sports car. The neighbour got it.",
+   "instruct": "playful, quick",
+   "accent": "neighbour",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "dad",
+      "at": [
+       -4,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man3",
+      "at": [
+       4,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0.6"
+   ],
+   "id": "s02",
+   "hud": 0
+  },
+  {
+   "line": "Mom wished for a holiday. The mailman went to Hawaii.",
+   "instruct": "playful, quick",
+   "accent": "Hawaii",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mom",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "angry",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.7"
+   ],
+   "id": "s03",
+   "hud": 0
+  },
+  {
+   "line": "So here, people choose who they stand next to very carefully.",
+   "instruct": "playful, quick",
+   "accent": "carefully",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -6,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "woman2",
+      "at": [
+       6,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "drift",
+    "angle": 0
+   },
+   "id": "s04",
+   "hud": 0
+  },
+  {
+   "line": "Best friends are worth a fortune.",
+   "instruct": "playful, quick",
+   "accent": "fortune",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "kid2",
+      "at": [
+       -2,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "kid4",
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "money": true
+   },
+   "id": "s05",
+   "hud": 0
+  },
+  {
+   "line": "But me? I sit next to Brock. Every single day.",
+   "instruct": "playful, quick",
+   "accent": "Brock",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "bully",
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s06",
+   "hud": 0
+  },
+  {
+   "line": "I wished for a dog. Brock got a dog.",
+   "instruct": "playful, quick",
+   "accent": "dog",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.4"
+   ],
+   "hud": 1,
+   "id": "s07"
+  },
+  {
+   "line": "I wished for an A in maths. Brock got an A.",
+   "instruct": "playful, quick",
+   "accent": "maths",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "A+",
+      "at": [
+       4,
+       4,
+       6
+      ],
+      "w": 3,
+      "h": 3,
+      "bg": "#3ac85a",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "hud": 2,
+   "id": "s08"
+  },
+  {
+   "line": "I wished for Brock to move away. I moved away.",
+   "instruct": "playful, quick",
+   "accent": "I",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "pull",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.6"
+   ],
+   "hud": 3,
+   "id": "s09"
+  },
+  {
+   "line": "For a week. Long story.",
+   "instruct": "deadpan",
+   "accent": "week",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "id": "s10",
+   "hud": 3
+  },
+  {
+   "line": "Then the town's wishing well started to crack.",
+   "instruct": "playful, quick",
+   "accent": "crack",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "handheld",
+    "angle": 0,
+    "crowd": {
+     "n": 14,
+     "do": [
+      "shocked"
+     ],
+     "face": "shock"
+    }
+   },
+   "sfx": [
+    "rumble@0"
+   ],
+   "id": "s11",
+   "hud": 3
+  },
+  {
+   "line": "One wish left in it. Ever.",
+   "instruct": "playful, quick",
+   "accent": "One",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "1 WISH LEFT",
+      "at": [
+       5,
+       8,
+       5
+      ],
+      "w": 6,
+      "h": 2.2,
+      "bg": "#ffd23a"
+     }
+    ]
+   },
+   "id": "s12",
+   "hud": 3
+  },
+  {
+   "line": "And the mayor picked who gets to make it. Me.",
+   "instruct": "playful, quick",
+   "accent": "Me",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0.6"
+   ],
+   "id": "s13",
+   "hud": 3
+  },
+  {
+   "line": "Because I'd wasted more wishes than anyone.",
+   "instruct": "playful, quick",
+   "accent": "wasted",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 99,
+   "id": "s14"
+  },
+  {
+   "line": "The whole town lined up to stand next to me.",
+   "instruct": "playful, quick",
+   "accent": "whole",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "crowd": {
+     "n": 26,
+     "do": [
+      "arms_up"
+     ],
+     "face": "smile"
+    },
+    "money": true
+   },
+   "id": "s15",
+   "hud": 99
+  },
+  {
+   "line": "People offered me cash. Cars. A castle.",
+   "instruct": "playful, quick",
+   "accent": "castle",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man2",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "woman1",
+      "at": [
+       3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "money": true
+   },
+   "sfx": [
+    "cash@0.3"
+   ],
+   "id": "s16",
+   "hud": 99
+  },
+  {
+   "line": "Brock just stood there. Alone. For once.",
+   "instruct": "softer",
+   "accent": "Alone",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s17",
+   "hud": 99
+  },
+  {
+   "line": "His mom had moved away. His dog ran off.",
+   "instruct": "soft, slow",
+   "accent": "alone",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s18",
+   "hud": 99
+  },
+  {
+   "line": "So I walked over and stood next to Brock.",
+   "instruct": "playful, quick",
+   "accent": "Brock",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "walk:2,0"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "bully",
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "crowd@0"
+   ],
+   "id": "s19",
+   "hud": 99
+  },
+  {
+   "line": "And I wished that he had a real friend.",
+   "instruct": "warm, slow",
+   "accent": "friend",
+   "pause_after": 0.5,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s20",
+   "hud": 99
+  },
+  {
+   "line": "The well glowed. Brock looked around.",
+   "instruct": "playful, quick",
+   "accent": "glowed",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0,
+    "confetti": true
+   },
+   "sfx": [
+    "magic@0"
+   ],
+   "id": "s21",
+   "hud": 99
+  },
+  {
+   "line": "Then he looked at me.",
+   "instruct": "playful, quick",
+   "accent": "me",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "turn_cam"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s22",
+   "hud": 99
+  },
+  {
+   "line": "Turns out, wishes come true for the person next to you.",
+   "instruct": "warm, smiling",
+   "accent": "next",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "bully",
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "angle": 0
+   },
+   "id": "s23",
+   "hud": 99
+  },
+  {
+   "line": "And that person was me.",
+   "instruct": "playful, quick",
+   "accent": "me",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       -2,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "bully",
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true,
+    "balloons": true
+   },
+   "sfx": [
+    "cheer@0"
+   ],
+   "id": "s24",
+   "hud": 99
+  },
+  {
+   "line": "Comment the rule for our next town. Season two.",
+   "instruct": "cheerful sign-off",
+   "accent": "Season",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s25",
+   "hud": 99
+  }
+ ]
+}

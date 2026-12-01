@@ -1,0 +1,9 @@
+video   720x900 30.0fps 217.7s
+shots   {'count': 77, 'mean_shot_s': 2.83, 'shortest_s': 0.5, 'longest_s': 6.8, 'mean_shot_beats': 6.1}
+look    {'low_key_shots': 0.0, 'moving_camera_shots': 0.12, 'mean_brightness': 0.766, 'camera_kinds': ['move_down', 'move_right', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   129.2 bpm, first beat 0.139s, noise floor -21.8 dB, phase_inverted=False
+best 30s windows: [78.37, 74.63, 72.96, 76.39, 71.19]
+peak candidates (build → hit): [(67.96, 'lift'), (123.3, 'drop'), (138.65, 'lift')]
+motion  on ones (24.0 drawings/s), tension peaks at [60.75, 166.0, 197.208]
+flash frames: [4.17, 60.67, 88.67, 158.83, 166.0, 171.33, 173.67, 176.83, 192.33, 215.83]
+wrote C:\Users\<user>\OneDrive\Desktop\Content Creation\research\hooks\Dbkvp1uToks\report.json

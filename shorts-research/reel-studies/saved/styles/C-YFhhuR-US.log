@@ -1,0 +1,8 @@
+video   720x1280 30.0fps 7.7s  crop → 720x252 (moving picture band between static UI (phone screen recording))
+shots   {'count': 0, 'mean_shot_s': None, 'shortest_s': None, 'longest_s': None}
+look    {'low_key_shots': 0.0, 'moving_camera_shots': 0.0, 'mean_brightness': 0.6, 'camera_kinds': ['static']}
+audio   112.35 bpm, first beat 0.07s, noise floor -16.6 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(4.25, 'lift')]
+motion  on ones (24.0 drawings/s), tension peaks at []
+wrote styles/C-YFhhuR-US\report.json

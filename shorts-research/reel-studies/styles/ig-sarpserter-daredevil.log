@@ -1,0 +1,8 @@
+video   1280x720 24.0fps 44.1s
+shots   {'count': 27, 'mean_shot_s': 1.63, 'shortest_s': 0.67, 'longest_s': 4.17, 'mean_shot_beats': 3.9}
+look    {'low_key_shots': 0.33, 'moving_camera_shots': 0.89, 'mean_brightness': 0.123, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   143.55 bpm, first beat 0.07s, noise floor -16.3 dB, phase_inverted=False
+best 30s windows: [0.07, 1.76, 9.87, 8.13, 3.37]
+peak candidates (build → hit): [(6.13, 'drop'), (25.59, 'lift'), (38.75, 'lift')]
+motion  on ones (22.5 drawings/s), tension peaks at [4.292, 17.667, 38.75]
+wrote research/styles/ig-sarpserter-daredevil\report.json

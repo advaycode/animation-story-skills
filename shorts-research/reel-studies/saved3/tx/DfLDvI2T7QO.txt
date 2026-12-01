@@ -1,0 +1,7 @@
+[   0.0] Hey, wait up! I'm coming with ya!
+[   4.0] Whoa, this bridge is moving!
+[   8.0] Slow down! Slow down! We're gonna flip! No, no, no, no!
+[  12.0] My back!
+[  16.0] Landed on your head again, huh?
+[  20.0] Come on!
+[  24.0] Not the hill again.

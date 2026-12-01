@@ -1,0 +1,668 @@
+{
+ "id": "D08",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 8,
+ "parts": 10,
+ "title": "The Avengers don't exist anymore",
+ "hook_title": "THE AVENGERS|DON'T EXIST ANYMORE",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "gritty military snare and low brass, rebuilding-the-team montage, hopeful horn swell later, instrumental, no vocals",
+  "bpm": 122,
+  "key": "D minor",
+  "lifts": [
+   "s06",
+   "s12"
+  ],
+  "drop_out": [
+   "s17"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Right now, the Avengers don't exist.",
+   "instruct": "flat, stark",
+   "accent": "don't",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "nyc_street",
+    "mood": "dusk",
+    "cast": [],
+    "frame": "wide",
+    "cam": "drift",
+    "fx": []
+   },
+   "id": "s01",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "No team. No tower. No Tony Stark.",
+   "instruct": "staccato, quieter each time",
+   "accent": "Tony",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "dusk",
+    "cast": [],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": [
+     "embers"
+    ]
+   },
+   "id": "s02",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "After Endgame, the team just fell apart.",
+   "instruct": "sad, simple",
+   "accent": "apart",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "plaza",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "sam",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": "worried",
+      "turn": -30,
+      "do": [
+       "walk:-4,2"
+      ]
+     },
+     {
+      "who": "thor",
+      "at": [
+       2.4,
+       0.4
+      ],
+      "face": "worried",
+      "turn": 30,
+      "do": [
+       "walk:4,2"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": []
+   },
+   "id": "s03",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Sam Wilson is Captain America now, and he's rebuilding the team from scratch.",
+   "instruct": "earnest",
+   "accent": "rebuilding",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "plaza",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "sam",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "walk:0,-1.5"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": []
+   },
+   "tag": "SAM WILSON",
+   "id": "s04",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "But the government beat him to it. They hired the Thunderbolts.",
+   "instruct": "wry",
+   "accent": "Thunderbolts",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "yelena",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     },
+     {
+      "who": "bucky",
+      "at": [
+       0,
+       0.3
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "civ_d",
+      "at": [
+       2.4,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "shrug@0.4"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "THUNDERBOLTS",
+   "id": "s05",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Ex-assassins and misfits, now branded 'The New Avengers'.",
+   "instruct": "dry, amused on the name",
+   "accent": "New",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "yelena",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "wave@0.4"
+      ]
+     },
+     {
+      "who": "bucky",
+      "at": [
+       0,
+       0.3
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "civ_d",
+      "at": [
+       2.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "cheer@0.5"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "sfx": [
+    "hit_soft@0.3"
+   ],
+   "id": "s06",
+   "hud": 46
+  },
+  {
+   "line": "Bucky's there too. Steve's best friend, finally on a team.",
+   "instruct": "warm",
+   "accent": "Bucky",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "bucky",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "BUCKY BARNES",
+   "id": "s07",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Their leader? Yelena, Black Widow's little sister.",
+   "instruct": "intrigued",
+   "accent": "Yelena",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "yelena",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "YELENA BELOVA",
+   "id": "s08",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Thor, who has lost almost everything.",
+   "instruct": "gentle, sad",
+   "accent": "lost",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "thor",
+      "at": [
+       0,
+       0
+      ],
+      "face": "worried",
+      "turn": 0,
+      "do": [
+       "look_down@0.3"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": [
+     "lightning"
+    ]
+   },
+   "tag": "THOR",
+   "id": "s09",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Shuri, the new Black Panther.",
+   "instruct": "proud",
+   "accent": "Panther",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "wakanda",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "shuri",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": []
+   },
+   "tag": "BLACK PANTHER",
+   "id": "s10",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Namor, king of an underwater nation, who doesn't really like anyone.",
+   "instruct": "dry humour on the last part",
+   "accent": "anyone",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "wakanda",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "namor",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "NAMOR",
+   "id": "s11",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "And Ant-Man. Yes, still.",
+   "instruct": "comic deadpan",
+   "accent": "still",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "antman",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "wave@0.3"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "fx": []
+   },
+   "tag": "ANT-MAN",
+   "sfx": [
+    "hit_soft@0.1"
+   ],
+   "id": "s12",
+   "hud": 46
+  },
+  {
+   "line": "And the Fantastic Four are arriving from another Earth.",
+   "instruct": "hopeful",
+   "accent": "Fantastic",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "retro_city",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "sue",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "johnny",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "ben",
+      "at": [
+       2.8,
+       0.5
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s13",
+   "hud": 46,
+   "sfx": []
+  },
+  {
+   "line": "Two teams. Zero trust. And Doom is coming.",
+   "instruct": "staccato, ominous",
+   "accent": "Doom",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "sam",
+      "at": [
+       -2.6,
+       0
+      ],
+      "face": "stern",
+      "turn": -20,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "thor",
+      "at": [
+       -1.0,
+       0.6
+      ],
+      "face": "angry",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "yelena",
+      "at": [
+       1.0,
+       0.6
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "shuri",
+      "at": [
+       2.6,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "embers"
+    ]
+   },
+   "hud": 40,
+   "id": "s14",
+   "sfx": []
+  },
+  {
+   "line": "They work together, or there won't be a universe left to save.",
+   "instruct": "serious",
+   "accent": "together",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "sam",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "stern",
+      "turn": 20,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "yelena",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "stern",
+      "turn": -20,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s15",
+   "hud": 40,
+   "sfx": []
+  },
+  {
+   "line": "So could any of them actually beat him? I ranked every option.",
+   "instruct": "cliffhanger, inviting",
+   "accent": "ranked",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "doom",
+      "at": [
+       0,
+       2
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ],
+      "eyes": 22
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "hud": 37,
+   "id": "s16",
+   "sfx": []
+  },
+  {
+   "line": "Part nine: who can beat Doom?",
+   "instruct": "low, a promise",
+   "accent": "beat",
+   "pause_after": 1.0,
+   "scene": "card_secretwars",
+   "card": "NEXT: PART 9|WHO CAN BEAT DOOM?",
+   "id": "s17",
+   "hud": 37,
+   "sfx": []
+  }
+ ]
+}

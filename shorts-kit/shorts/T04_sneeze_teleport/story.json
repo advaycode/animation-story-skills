@@ -1,0 +1,987 @@
+{
+ "id": "T04",
+ "series": "IN THIS TOWN",
+ "part": 4,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, every sneeze teleports something random to you",
+ "hook_title": "SNEEZE =|TELEPORT",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "SNEEZES TODAY",
+  "unit": ""
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "playful bouncy cartoon comedy score, pizzicato strings, ukulele, marimba and whistling, light claps, cheeky kids TV adventure, upbeat 118 bpm, bright and funny, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s19"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, sneezes teleport stuff to you.",
+   "instruct": "excited, punchy, fast",
+   "accent": "teleports",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0,
+    "money": true,
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 0,
+   "id": "s01"
+  },
+  {
+   "line": "Something random. The baker sneezed and got a bathtub.",
+   "instruct": "playful, quick",
+   "accent": "bathtub",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.4"
+   ],
+   "id": "s02",
+   "hud": 0
+  },
+  {
+   "line": "Grandma sneezed and got a motorbike. She kept it.",
+   "instruct": "playful, quick",
+   "accent": "kept",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.5"
+   ],
+   "id": "s03",
+   "hud": 0
+  },
+  {
+   "line": "The mayor sneezed during a speech and got a whole cow.",
+   "instruct": "playful, quick",
+   "accent": "cow",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "crowd": {
+     "n": 12,
+     "do": [
+      "shocked"
+     ],
+     "face": "shock"
+    }
+   },
+   "sfx": [
+    "pop@0.6"
+   ],
+   "id": "s04",
+   "hud": 0
+  },
+  {
+   "line": "Nobody here sells pepper. It's illegal.",
+   "instruct": "playful, quick",
+   "accent": "illegal",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "NO PEPPER",
+      "at": [
+       5,
+       6,
+       5
+      ],
+      "w": 5,
+      "h": 2,
+      "bg": "#e8452a",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "id": "s05",
+   "hud": 0
+  },
+  {
+   "line": "But me? I'm allergic to everything.",
+   "instruct": "playful, quick",
+   "accent": "everything",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 0,
+   "id": "s06"
+  },
+  {
+   "line": "Dust. Cats. Flowers. Spring.",
+   "instruct": "playful, quick",
+   "accent": "Spring",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "hills",
+    "mood": "golden",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "id": "s07",
+   "hud": 0
+  },
+  {
+   "line": "I sneeze two hundred times a day.",
+   "instruct": "playful, quick",
+   "accent": "hundred",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.3"
+   ],
+   "hud": 200,
+   "id": "s08"
+  },
+  {
+   "line": "My room is full of other people's stuff.",
+   "instruct": "playful, quick",
+   "accent": "stuff",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "pull",
+    "angle": 0,
+    "money": true,
+    "balloons": true
+   },
+   "id": "s09",
+   "hud": 200
+  },
+  {
+   "line": "A piano. A stop sign. Somebody's grandpa.",
+   "instruct": "playful, quick",
+   "accent": "grandpa",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       -3,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       3,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "STOP",
+      "at": [
+       8,
+       10,
+       4
+      ],
+      "w": 3,
+      "h": 3,
+      "bg": "#e8452a",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "sfx": [
+    "boing@0.6"
+   ],
+   "id": "s10",
+   "hud": 200
+  },
+  {
+   "line": "Then the bank got robbed.",
+   "instruct": "playful, quick",
+   "accent": "robbed",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "bank",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "alarm@0"
+   ],
+   "id": "s11",
+   "hud": 200
+  },
+  {
+   "line": "A guy in a mask, a giant bag of money, a getaway car.",
+   "instruct": "playful, quick",
+   "accent": "money",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "run:0,10"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "money": true
+   },
+   "id": "s12",
+   "hud": 200
+  },
+  {
+   "line": "Every cop in town was chasing him. And losing.",
+   "instruct": "playful, quick",
+   "accent": "losing",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "run:-3,10"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man2",
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "run:3,10"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "fly",
+    "angle": 0
+   },
+   "id": "s13",
+   "hud": 200
+  },
+  {
+   "line": "Then he drove past the flower shop.",
+   "instruct": "playful, quick",
+   "accent": "flower",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "golden",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s14",
+   "hud": 200
+  },
+  {
+   "line": "Where I was standing.",
+   "instruct": "playful, quick",
+   "accent": "standing",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s15",
+   "hud": 200
+  },
+  {
+   "line": "My nose started to tickle.",
+   "instruct": "slow, building",
+   "accent": "tickle",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "riser@0"
+   ],
+   "id": "s16",
+   "hud": 200
+  },
+  {
+   "line": "Ah. Ah. Ah.",
+   "instruct": "building sneeze",
+   "accent": "Ah",
+   "pause_after": 0.2,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s17",
+   "hud": 200
+  },
+  {
+   "line": "Achoo!",
+   "instruct": "huge sneeze",
+   "accent": "Achoo",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "boom@0"
+   ],
+   "hud": 201,
+   "id": "s18"
+  },
+  {
+   "line": "The money bag landed right in my arms.",
+   "instruct": "playful, quick",
+   "accent": "money",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "money": true
+   },
+   "id": "s19",
+   "hud": 201
+  },
+  {
+   "line": "The robber kept driving, with no money.",
+   "instruct": "playful, quick",
+   "accent": "no",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "fly",
+    "angle": 0
+   },
+   "id": "s20",
+   "hud": 201
+  },
+  {
+   "line": "Achoo! Now he had no car either.",
+   "instruct": "playful, quick",
+   "accent": "car",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "run:0,6"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.2"
+   ],
+   "hud": 202,
+   "id": "s21"
+  },
+  {
+   "line": "He was running down the road, sitting in nothing.",
+   "instruct": "playful, quick",
+   "accent": "nothing",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "run:0,12"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.4"
+   ],
+   "id": "s22",
+   "hud": 202
+  },
+  {
+   "line": "Achoo! And now he was in my bedroom.",
+   "instruct": "playful, quick",
+   "accent": "bedroom",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       -3,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "grandpa",
+      "at": [
+       4,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.1"
+   ],
+   "hud": 203,
+   "id": "s23"
+  },
+  {
+   "line": "Grandpa had him in a headlock.",
+   "instruct": "playful, quick",
+   "accent": "headlock",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "grandpa",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "hit@0.3"
+   ],
+   "id": "s24",
+   "hud": 203
+  },
+  {
+   "line": "The town gave me a medal. And a lifetime supply of tissues.",
+   "instruct": "playful, quick",
+   "accent": "tissues",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "crane",
+    "angle": 0,
+    "crowd": {
+     "n": 18,
+     "do": [
+      "cheer"
+     ],
+     "face": "smile"
+    },
+    "confetti": true
+   },
+   "sfx": [
+    "cheer@0"
+   ],
+   "id": "s25",
+   "hud": 203
+  },
+  {
+   "line": "Achoo. I'm keeping the piano.",
+   "instruct": "playful, quick",
+   "accent": "piano",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 204,
+   "id": "s26"
+  },
+  {
+   "line": "Comment what you'd want to sneeze up.",
+   "instruct": "cheerful sign-off",
+   "accent": "sneeze",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s27",
+   "hud": 204
+  }
+ ]
+}

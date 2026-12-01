@@ -1,0 +1,9 @@
+video   1276x720 30.0fps 22.5s
+shots   {'count': 11, 'mean_shot_s': 2.04, 'shortest_s': 0.6, 'longest_s': 4.57, 'mean_shot_beats': 4.4}
+look    {'low_key_shots': 0.09, 'moving_camera_shots': 0.91, 'mean_brightness': 0.738, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   129.2 bpm, first beat 0.07s, noise floor -18.3 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(6.87, 'lift'), (13.33, 'lift')]
+motion  on ones (20.7 drawings/s), tension peaks at [2.625, 6.583, 13.25]
+flash frames: [3.83, 5.5, 12.33, 15.83, 17.0, 18.67, 20.33]
+wrote research/styles/ig-bigsleyrkgk-tobey-xmen\report.json

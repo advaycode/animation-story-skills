@@ -1,0 +1,8 @@
+fingerprint skipped: list assignment index out of range
+video   720x1280 30.0fps 53.4s  crop → 720x820 (moving picture band between static UI (phone screen recording))
+shots   {'count': 36, 'mean_shot_s': 1.48, 'shortest_s': 0.03, 'longest_s': 3.6, 'mean_shot_beats': 3.5}
+look    {'low_key_shots': 0.0, 'moving_camera_shots': 0.63, 'mean_brightness': 0.293, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   143.55 bpm, first beat 0.534s, noise floor -17.0 dB, phase_inverted=False
+best 30s windows: [0.53, 14.09, 12.4, 2.21, 3.92]
+peak candidates (build → hit): [(8.96, 'lift'), (24.17, 'lift'), (47.79, 'lift')]
+wrote C:\Users\<user>\OneDrive\Desktop\Content Creation\research\hooks\DcMY6OrSc9p\report.json

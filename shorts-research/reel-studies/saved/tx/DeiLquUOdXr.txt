@@ -1,0 +1,42 @@
+[   0.0] You just found $20 million.
+[   2.6] Not in your account.
+[   4.0] In two suitcases, beside a car nobody's coming back for,
+[   8.0] you open one.
+[   9.2] It's packed with $100 bills.
+[  11.6] They look real.
+[  13.0] There's nobody around.
+[  14.6] So you take both.
+[  16.1] One problem.
+[  17.2] $20 million in cash weighs over 400 pounds.
+[  20.8] You drag the bags to your car, then finally make it home.
+[  24.0] Lock the door, close the curtains.
+[  26.4] $20 million.
+[  28.4] You could quit tomorrow.
+[  29.8] Pay off everything.
+[  31.1] Buy your parents a house.
+[  32.6] But then you find something hidden inside one of the bags.
+[  36.0] A phone.
+[  37.0] One unread message.
+[  38.8] Did you get both cases?
+[  40.4] Before you can answer, another message arrives.
+[  43.3] Good.
+[  44.1] You look toward the window.
+[  45.6] Nothing.
+[  46.5] Then the phone rings.
+[  47.8] You don't answer.
+[  51.2] A final message.
+[  52.6] Keep one.
+[  53.6] Bring the other back.
+[  55.0] An address appears.
+[  56.4] Then a deadline.
+[  57.6] Midnight.
+[  58.5] You check the time.
+[  60.3] 1147.
+[  61.2] The phone dies.
+[  63.9] Whoever sent those messages already knows you have the money.
+[  67.2] So what do you think he should do?
+[  69.7] Return one suitcase and walk away with $10 million?
+[  72.7] Or keep both and risk everything?
+[  75.2] What would you choose?
+[  76.4] Comment, return, or keep.
+[  78.4] Your vote decides what happens in part two.

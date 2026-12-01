@@ -1,0 +1,8 @@
+video   1280x720 30.0fps 12.8s
+shots   {'count': 8, 'mean_shot_s': 1.6, 'shortest_s': 0.53, 'longest_s': 3.97, 'mean_shot_beats': 2.7}
+look    {'low_key_shots': 0.12, 'moving_camera_shots': 0.88, 'mean_brightness': 0.32, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   99.38 bpm, first beat 0.07s, noise floor -16.2 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(8.99, 'drop')]
+motion  mixed ones and twos (18.2 drawings/s), tension peaks at [2.958, 9.042]
+wrote research/styles/ig-goyart-steve-doom\report.json

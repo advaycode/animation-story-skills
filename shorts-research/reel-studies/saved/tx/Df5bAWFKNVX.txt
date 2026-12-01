@@ -1,0 +1,271 @@
+[   0.0] You slip into class 20 minutes late.
+[   2.5] Sorry, my bus broke down.
+[   4.8] Outside the window, a bus coughs, shudders, and stops.
+[   9.3] Then your teacher asks for your homework.
+[  11.7] It's sitting on your desk at home.
+[  13.5] So you say, my dog ate it.
+[  15.8] Your phone buzzes.
+[  17.0] Mom has sent a video.
+[  18.8] Your dog is chewing through three pages of algebra.
+[  22.1] You turn the screen toward your teacher.
+[  24.3] Apparently, your excuses now become reality.
+[  28.2] Until a few weeks later, the girl you've liked for months
+[  31.9] finally asks you out.
+[  33.6] You panic.
+[  34.6] I can't.
+[  35.5] I'm busy.
+[  36.5] Your phone starts buzzing.
+[  38.4] Saturday fills up.
+[  39.9] Then Sunday.
+[  41.0] Then every evening, she's free.
+[  43.4] She thinks you're just making excuses.
+[  45.6] For once, you wish you were.
+[  48.8] But right now, your teacher is waving you toward a seat.
+[  51.9] And when he asks why you haven't opened the online exam,
+[  54.7] you try again.
+[  56.1] The Wi-Fi's down.
+[  57.6] Every laptop in the room disconnects.
+[  60.3] Your teacher sighs.
+[  61.8] Exam postponed.
+[  63.4] You're having an incredible morning.
+[  66.2] That evening, Ben offers you his homemade lasagna.
+[  69.7] Something in it slides sideways.
+[  72.2] Sorry, I already ate.
+[  74.2] Your stomach immediately feels full.
+[  77.4] This is magnificent.
+[  79.2] Then Ben asks you to help carry a couch upstairs
+[  81.9] on Saturday.
+[  83.1] Wish I could.
+[  84.1] I'm sick.
+[  85.1] You sneeze before you finish the sentence.
+[  88.0] By Sunday, you've gone through two tissue boxes.
+[  91.4] The flu isn't getting worse.
+[  93.1] It also isn't leaving.
+[  95.0] Ben comes over with soup.
+[  96.6] He winces as he puts the bag down.
+[  99.0] Shoulder, you ask.
+[ 100.7] Couch.
+[ 101.7] He had to move it without you.
+[ 103.4] You stare at the soup.
+[ 104.9] Did you make this?
+[ 106.3] I bought it.
+[ 107.2] I'm trying to help.
+[ 108.5] That somehow makes what you need to say harder.
+[ 112.0] Ben, I wasn't sick when you asked.
+[ 115.0] I just wanted to stay home and play games.
+[ 117.7] Halfway through games, your nose clears.
+[ 120.4] You sit up, take a breath.
+[ 122.6] Another.
+[ 123.6] Ben watches you discover oxygen.
+[ 125.9] You could have just told me, he says.
+[ 130.2] You start confessing everything.
+[ 132.3] Then you text your professor.
+[ 134.0] You overslept, and you hadn't studied.
+[ 136.2] That's why you blame the bus and the Wi-Fi.
+[ 138.6] Nothing changes.
+[ 140.3] But when you repeat those words in his office,
+[ 142.8] the router turns green.
+[ 144.7] Outside, the bus finally starts.
+[ 147.6] Every excuse stays true until you tell the person
+[ 150.5] the real reason, to their face.
+[ 153.3] Your professor closes his laptop.
+[ 155.6] Good, the exam's tomorrow.
+[ 158.4] The sensible thing would be to stop.
+[ 161.0] Instead, you start choosing excuses
+[ 163.2] you think you can handle.
+[ 164.9] At your part-time job, you ask for Friday off.
+[ 167.9] My grandma's visiting.
+[ 169.8] When you get home, she's at your door
+[ 171.6] with three suitcases.
+[ 173.4] Thought I'd surprise you.
+[ 174.9] She has.
+[ 176.1] By Monday, she's rearranged your kitchen.
+[ 178.7] By Tuesday, she's trying to go home,
+[ 180.7] but every train she books gets canceled.
+[ 184.0] Then your boss asks you to stay late.
+[ 186.6] I can't.
+[ 187.4] Ben needs me.
+[ 188.8] Ben calls.
+[ 189.8] His key has snapped in his front door.
+[ 192.7] You help.
+[ 193.8] Then his sink starts leaking.
+[ 195.8] Then his car won't start.
+[ 197.5] It's almost midnight when he calls again.
+[ 200.0] You know exactly why this is happening to him.
+[ 203.4] But telling your boss means admitting you've lied twice
+[ 206.4] after promising to be reliable.
+[ 208.7] You need this job.
+[ 210.4] So you write the excuses down.
+[ 212.5] You'll fix them tomorrow.
+[ 214.3] Tomorrow becomes a surprisingly busy place.
+[ 218.3] Maya works afternoons at the campus cafe.
+[ 221.1] She draws little cartoons on your cups,
+[ 223.3] each one somehow more insulting than the last.
+[ 226.8] When you run into her outside later,
+[ 228.6] she isn't wearing her apron.
+[ 230.4] Would you want to go out sometime?
+[ 232.1] She asks.
+[ 233.9] Like an actual date?
+[ 235.6] You've imagined this conversation hundreds of times.
+[ 238.6] In every version, you are considerably better at it.
+[ 241.9] Because joking with Maya is easy.
+[ 244.3] Dating her means she might discover that the jokes
+[ 246.8] are most of what you've got.
+[ 248.6] You need a second.
+[ 250.0] Unfortunately, your mouth has a sentence
+[ 252.1] it always uses when you need a second.
+[ 255.0] I can't.
+[ 255.8] I'm busy.
+[ 257.1] Her smile stays for half a beat too long.
+[ 260.2] Oh, right.
+[ 262.0] Your phone starts vibrating.
+[ 263.7] By the time you look up, she's walking away.
+[ 266.5] You could call her back.
+[ 268.4] You don't.
+[ 270.3] That night, you make yourself send the message.
+[ 273.2] I panicked.
+[ 274.3] I do want to go out with you.
+[ 276.2] Her reply takes 11 minutes.
+[ 278.6] You experience all of them.
+[ 280.8] Friday?
+[ 281.9] Before you can say yes, your boss adds an inventory shift.
+[ 285.7] Saturday?
+[ 286.6] Your grandmother needs collecting
+[ 287.9] from another canceled train.
+[ 289.7] Sunday?
+[ 290.6] Ben calls from a bathroom filling with water.
+[ 293.4] You hadn't said you were busy Friday.
+[ 295.6] You'd said you were busy.
+[ 297.4] And now, whenever Maya has time for you,
+[ 299.8] something else does too.
+[ 302.2] You try canceling a shift.
+[ 304.1] A mandatory appointment takes its place.
+[ 306.8] You turn off your phone.
+[ 308.3] Ben knocks, holding the tap from his sink.
+[ 311.1] Once, you actually get within sight of the cafe
+[ 313.9] where Maya's waiting.
+[ 315.3] Then your grandmother calls from the station,
+[ 317.5] frightened because her phone is dying
+[ 319.3] and she doesn't know how to get home.
+[ 321.3] You look through the window.
+[ 322.7] Maya has already ordered two drinks.
+[ 325.5] You go to the station.
+[ 327.9] You send messages explaining the curse.
+[ 330.5] You call.
+[ 331.7] You tell her you like her until the words start sounding
+[ 334.2] like something you say before canceling.
+[ 336.7] She believes you want to see her.
+[ 338.8] At first, that's enough.
+[ 340.8] But each time she clears an evening,
+[ 342.8] she ends up spending it alone.
+[ 344.8] Twice, you pass her cafe while she's working.
+[ 347.8] You could go in, but there's a queue
+[ 350.3] and you can already imagine six strangers listening
+[ 352.9] while you explain why you're an idiot.
+[ 355.3] You'll find somewhere private.
+[ 357.5] Eventually, her messages stop offering days.
+[ 360.8] I'll leave it with you.
+[ 362.0] You type three replies.
+[ 363.9] Delete all of them.
+[ 365.4] Tomorrow, you think.
+[ 367.0] You'll find a proper moment tomorrow.
+[ 369.3] Then you look at the list of excuses beside it.
+[ 372.0] That's what you said about all of them.
+[ 374.6] You've been trying to find an evening when Maya's free,
+[ 377.9] but she doesn't need a free evening to hear one sentence.
+[ 381.5] She'll be at the cafe tomorrow, working.
+[ 384.1] There'll probably be a queue.
+[ 386.1] Apparently, looking like an idiot is going to be necessary.
+[ 390.2] First, you go to your boss.
+[ 392.3] Grandma wasn't the reason I wanted Friday off.
+[ 395.1] I wanted a day to myself.
+[ 397.0] And Ben didn't need me when I said he did.
+[ 399.5] I just wanted to go home.
+[ 401.5] You wait for him to fire you.
+[ 403.3] He only takes Friday's paid leave off your time sheet.
+[ 406.4] Just ask for time off next time.
+[ 409.1] Your phone lights up.
+[ 410.6] Grandma has a train.
+[ 412.0] It hasn't been canceled.
+[ 414.1] At Ben's place, the sink has stopped leaking.
+[ 417.2] You tell him why it started.
+[ 419.0] He sits down slowly.
+[ 421.0] I thought you were getting sick of me asking for help.
+[ 424.0] You'd prepared for him to be angry.
+[ 426.2] You hadn't prepared for that.
+[ 428.3] I'm sorry.
+[ 429.3] I kept putting off telling him.
+[ 431.2] Yeah, Ben says.
+[ 433.0] I noticed.
+[ 434.1] You grab a second mop.
+[ 435.8] For once, you don't check the time.
+[ 438.2] When you're done, he tosses you his car keys.
+[ 440.8] Go talk to her.
+[ 442.0] You sure?
+[ 443.1] I'm sure you're helping me with that couch on Saturday.
+[ 446.8] Maya is behind the counter,
+[ 448.4] arguing with a milk steamer.
+[ 450.2] You join the queue.
+[ 451.5] No emergency appears.
+[ 453.1] No appointment steals you away.
+[ 455.2] She's working.
+[ 456.4] This was never a time she offered you for a date.
+[ 459.4] Then it's your turn.
+[ 460.6] And somehow, you'd almost prefer an emergency.
+[ 464.2] What can I get you?
+[ 465.2] She asks.
+[ 466.3] The same voice she used for the person before you.
+[ 469.8] A coffee.
+[ 470.7] And could you listen for a minute?
+[ 473.1] You can keep making it.
+[ 474.5] She reaches for a cup.
+[ 476.2] You had a speech in the car.
+[ 477.8] It was excellent.
+[ 479.1] You have forgotten every word.
+[ 481.5] When you asked me out, I wasn't busy.
+[ 484.1] I was scared.
+[ 485.6] I like what we have.
+[ 486.7] And I thought if we tried dating, I might ruin it.
+[ 489.9] Your phone goes quiet.
+[ 491.4] You don't look at it.
+[ 492.8] Then I made you feel like I didn't want you around.
+[ 495.8] And I kept waiting for an easier time
+[ 497.5] to come and fix that.
+[ 499.1] I'm sorry.
+[ 500.7] Maya puts the cup down.
+[ 502.7] You know I was scared too, right?
+[ 507.1] You think about her turning her phone over.
+[ 509.3] How quickly she'd added an actual date.
+[ 512.6] I know, you say.
+[ 514.3] You still asked.
+[ 516.0] For a moment, all you hear is the steamer.
+[ 518.7] Then she slides the coffee across.
+[ 521.1] Your turn.
+[ 522.7] Your calendar has gaps again.
+[ 524.8] Your heart is doing something deeply unnecessary.
+[ 527.9] There's nothing left to hide behind.
+[ 530.3] Maya, would you like to go out with me?
+[ 532.9] She lets you wait just long enough
+[ 534.6] to regret having a nervous system.
+[ 536.9] Saturday, seven?
+[ 538.5] Yes.
+[ 539.5] No buzzing, no new shift.
+[ 541.7] She picks up her marker and adds something to your cup.
+[ 544.3] A potato and a bow tie.
+[ 546.8] Saturday, seven in the morning.
+[ 549.3] Ben needs the couch moved back downstairs.
+[ 551.6] It blocks his wardrobe.
+[ 553.3] You open your mouth.
+[ 554.6] You can practically feel an excuse getting dressed.
+[ 557.8] Yeah, okay.
+[ 559.6] Halfway down the stairs, Maya texts.
+[ 562.0] Still on for tonight?
+[ 563.4] You send her a picture of your end of the couch.
+[ 565.7] Absolutely, just helping Ben.
+[ 568.0] You know you could have said no, Ben says.
+[ 570.7] I know, I wanted to help.
+[ 572.6] He smiles.
+[ 573.7] I do hate this couch though.
+[ 575.9] It's vintage, it's damp.
+[ 578.5] You lift your end anyway.
+[ 582.1] So, which excuse are you still using?

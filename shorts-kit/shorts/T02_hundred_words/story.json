@@ -1,0 +1,1172 @@
+{
+ "id": "T02",
+ "series": "IN THIS TOWN",
+ "part": 2,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, you only get 100 words a day",
+ "hook_title": "ONLY 100 WORDS|A DAY",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "WORDS LEFT",
+  "unit": ""
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "playful bouncy cartoon comedy score, pizzicato strings, ukulele, marimba and whistling, light claps, cheeky kids TV adventure, upbeat 118 bpm, bright and funny, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s21"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, you get 100 words.",
+   "instruct": "excited, punchy, fast",
+   "accent": "hundred",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "100 WORDS|PER DAY",
+      "at": [
+       -5,
+       8,
+       6
+      ],
+      "w": 7,
+      "h": 3,
+      "bg": "#ffd23a"
+     }
+    ],
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 100,
+   "id": "s01"
+  },
+  {
+   "line": "A day. Use them up, and your mouth zips shut till midnight.",
+   "instruct": "playful, quick",
+   "accent": "zips",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man2",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "swish@0.6"
+   ],
+   "id": "s02",
+   "hud": 100
+  },
+  {
+   "line": "So everybody talks like this.",
+   "instruct": "playful, quick",
+   "accent": "this",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -4,
+       2,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "woman1",
+      "at": [
+       4,
+       2,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "nod"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s03",
+   "hud": 100
+  },
+  {
+   "line": "Coffee. Black. Thanks.",
+   "instruct": "clipped, robotic",
+   "accent": "Coffee",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "id": "s04",
+   "hud": 100
+  },
+  {
+   "line": "Teachers point at the board all day.",
+   "instruct": "playful, quick",
+   "accent": "point",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "teacher",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "2 + 2 = ?",
+      "at": [
+       0,
+       8,
+       7
+      ],
+      "w": 8,
+      "h": 3.2,
+      "bg": "#2a5a3a",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "id": "s05",
+   "hud": 100
+  },
+  {
+   "line": "Couples just hold up signs.",
+   "instruct": "playful, quick",
+   "accent": "signs",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man4",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "woman2",
+      "at": [
+       3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "I LOVE YOU",
+      "at": [
+       -3,
+       0,
+       7
+      ],
+      "w": 4.5,
+      "h": 1.6,
+      "post": false
+     },
+     {
+      "text": "SAME",
+      "at": [
+       3,
+       0,
+       7
+      ],
+      "w": 3,
+      "h": 1.6,
+      "post": false
+     }
+    ]
+   },
+   "id": "s06",
+   "hud": 100
+  },
+  {
+   "line": "But me? I waste mine by eight a.m.",
+   "instruct": "playful, quick",
+   "accent": "eight",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 100,
+   "id": "s07"
+  },
+  {
+   "line": "Good morning, Mom! Did you sleep well? What's for breakfast?",
+   "instruct": "rapid, chatty",
+   "accent": "breakfast",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "kitchen",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       -3,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "mom",
+      "at": [
+       3,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 88,
+   "id": "s08"
+  },
+  {
+   "line": "Twelve words. Gone.",
+   "instruct": "playful, quick",
+   "accent": "Gone",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "kitchen",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mom",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "cash@0.2"
+   ],
+   "hud": 76,
+   "id": "s09"
+  },
+  {
+   "line": "And tomorrow is the school dance.",
+   "instruct": "playful, quick",
+   "accent": "dance",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "balloons": true
+   },
+   "id": "s10",
+   "hud": 76
+  },
+  {
+   "line": "I want to ask Lily. But she never says anything.",
+   "instruct": "playful, quick",
+   "accent": "Lily",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "sis",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "SCHOOL DANCE|TOMORROW!",
+      "at": [
+       6,
+       10,
+       6
+      ],
+      "w": 7,
+      "h": 3,
+      "bg": "#e86aa0",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "hud": 64,
+   "id": "s11"
+  },
+  {
+   "line": "So I made a plan.",
+   "instruct": "playful, quick",
+   "accent": "plan",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0.2"
+   ],
+   "id": "s12",
+   "hud": 64
+  },
+  {
+   "line": "Not one word all day. Save all hundred for her.",
+   "instruct": "playful, quick",
+   "accent": "hundred",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "nod"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 100,
+   "id": "s13"
+  },
+  {
+   "line": "Brock found out. Brock ruins everything.",
+   "instruct": "playful, quick",
+   "accent": "Brock",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "low_push",
+    "angle": 0
+   },
+   "sfx": [
+    "record_stop@0.2"
+   ],
+   "id": "s14",
+   "hud": 100
+  },
+  {
+   "line": "Hey, what's two plus two?",
+   "instruct": "mocking",
+   "accent": "two",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       -2,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s15",
+   "hud": 100
+  },
+  {
+   "line": "I held up four fingers.",
+   "instruct": "playful, quick",
+   "accent": "four",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "id": "s16",
+   "hud": 100
+  },
+  {
+   "line": "He stole my lunch. I didn't scream.",
+   "instruct": "playful, quick",
+   "accent": "scream",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       -2,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "run:-8,6"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "face": "angry",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s17",
+   "hud": 100
+  },
+  {
+   "line": "He threw me in the fountain. Nothing.",
+   "instruct": "playful, quick",
+   "accent": "Nothing",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       22,
+       0
+      ],
+      "face": "angry",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "splash@0.3"
+   ],
+   "id": "s18",
+   "hud": 100
+  },
+  {
+   "line": "Then he did the worst thing possible.",
+   "instruct": "dramatic, slower",
+   "accent": "worst",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s19",
+   "hud": 100
+  },
+  {
+   "line": "He told a joke.",
+   "instruct": "playful, quick",
+   "accent": "joke",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "hills",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.3"
+   ],
+   "id": "s20",
+   "hud": 100
+  },
+  {
+   "line": "A really, really good one.",
+   "instruct": "playful, quick",
+   "accent": "good",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "id": "s21",
+   "hud": 100
+  },
+  {
+   "line": "I laughed. Out loud. For a whole minute.",
+   "instruct": "playful, quick",
+   "accent": "laughed",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "cash@0.3"
+   ],
+   "hud": 3,
+   "id": "s22"
+  },
+  {
+   "line": "Three words left.",
+   "instruct": "quiet, panicked",
+   "accent": "Three",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 3,
+   "id": "s23"
+  },
+  {
+   "line": "The dance started. There was Lily.",
+   "instruct": "playful, quick",
+   "accent": "Lily",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "sis",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "balloons": true,
+    "spotlight": [
+     0,
+     4
+    ]
+   },
+   "id": "s24",
+   "hud": 3
+  },
+  {
+   "line": "Will. You.",
+   "instruct": "nervous, slow",
+   "accent": "You",
+   "pause_after": 0.6,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 1,
+   "id": "s25"
+  },
+  {
+   "line": "One word left. And it's gone.",
+   "instruct": "playful, quick",
+   "accent": "gone",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "record_stop@0.4"
+   ],
+   "hud": 0,
+   "id": "s26"
+  },
+  {
+   "line": "Lily smiled. She hadn't said a word all day.",
+   "instruct": "warm, slower",
+   "accent": "all",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "sis",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s27",
+   "hud": 0
+  },
+  {
+   "line": "She'd been saving them. All hundred.",
+   "instruct": "playful, quick",
+   "accent": "hundred",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "sis",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "nod"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s28",
+   "hud": 0
+  },
+  {
+   "line": "Yes. Yes, yes, yes, yes, yes!",
+   "instruct": "overjoyed",
+   "accent": "Yes",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "hills",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "sis",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       5,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true
+   },
+   "sfx": [
+    "cheer@0"
+   ],
+   "id": "s29",
+   "hud": 0
+  },
+  {
+   "line": "Ninety-four left. She used them on me.",
+   "instruct": "happy, warm",
+   "accent": "me",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "sis",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "angle": 0,
+    "balloons": true
+   },
+   "id": "s30",
+   "hud": 0
+  },
+  {
+   "line": "Comment what you'd do with one hundred words.",
+   "instruct": "cheerful sign-off",
+   "accent": "hundred",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s31",
+   "hud": 0
+  }
+ ]
+}

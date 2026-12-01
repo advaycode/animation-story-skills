@@ -1,0 +1,16 @@
+[   0.0] 10-14, middle of math class. Every phone in the room screams at once.
+[   9.0] It's just a test, right?
+[  13.0] Phones away! Now!
+[  15.0] Today is not a test day. Jonas tries to reach his mom. The network is overloaded.
+[  22.0] Mom? Mom, pick up!
+[  24.0] It won't go through! It just won't go through!
+[  28.0] When we hear it, quiet at first. Then...
+[  32.0] Get away from the windows! Everybody down!
+[  36.0] Attention! Attention! This is not a drill. All students go to the basement immediately. Stay calm.
+[  43.0] Go! Go! Out! Leave your bags!
+[  46.0] The whole school runs downstairs. The little ones are crying.
+[  49.0] Faster! Go faster!
+[  53.0] 10-31, the basement. No signal. Only the light of our phones. Then the ground shakes.
+[  62.0] And then one bar of signal. One message from Mom.
+[  66.0] Nobody leaves this basement. Nobody!
+[  70.0] Do you stay in the basement or do you run to the gate?

@@ -1,0 +1,18 @@
+[   0.0] Claude just killed the token problem.
+[   2.0] Wait! My $20 plan dies in two days!
+[   5.1] Not anymore. One free tool makes it work like the $100 plan.
+[   9.0] So why does it die so fast?
+[  10.9] Every new Claude Code session re-reads your whole codebase.
+[  14.4] Every file. Every function.
+[  16.4] Thousands of tokens. Gone. Before you even ask a question.
+[  20.1] Okay, so what's the fix?
+[  22.2] It's called Graphify! Free and open source!
+[  25.4] Run it once, and it turns your whole codebase into a knowledge graph.
+[  28.7] Like a map of my code?
+[  30.2] Exactly. Every file. Every function. Every connection.
+[  34.0] Next session, Claude doesn't reread a thing. It just walks the graph.
+[  37.8] And the savings?
+[  38.8] Up to 71 times fewer tokens.
+[  41.8] That has to be a typo.
+[  43.4] Not a typo. Drop a comment. Graph.
+[  45.8] And we'll DM you the repo. Plus the full setup guide.

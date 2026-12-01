@@ -1,0 +1,489 @@
+{
+ "id": "W06",
+ "series": "SIMULATED",
+ "part": 6,
+ "parts": 6,
+ "min_sec": 61.5,
+ "title": "What if you woke up 100 metres tall?",
+ "hook_title": "WHAT IF YOU WERE|100 M TALL?",
+ "hook_sec": 2.2,
+ "look": "sim (cinematic what-if simulation, wordless)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.0,
+ "voice": {
+  "engine": "none"
+ },
+ "mix": {
+  "bed_db": 0,
+  "duck_db": 0,
+  "fx_db": 7
+ },
+ "hud": {
+  "type": "readout",
+  "label": "Your height",
+  "fmt": "{:.1f} m"
+ },
+ "tags": "#whatif #simulation #science #animation #3danimation #physics #fyp #shorts #reels",
+ "endcard": {
+  "q": "What if you woke up 100 metres tall?",
+  "accent": "100",
+  "ask": "What should we simulate next?"
+ },
+ "music": {
+  "caption": "epic monster-movie score, booming low brass, huge drum hits, choir-free, earth-shaking footstep rhythm, playful-ominous, 100 bpm, instrumental, no vocals",
+  "bpm": 96,
+  "key": "D minor",
+  "lifts": [
+   "s09",
+   "s13"
+  ],
+  "drop_out": [
+   "s14"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Taller than the buildings. For about three seconds.",
+   "instruct": "",
+   "accent": "three",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "morning",
+    "frame": "street",
+    "cam": "low_push",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "look_up"
+     ]
+    },
+    "cast": [
+     {
+      "crowd": 16,
+      "do": [
+       "look_up"
+      ]
+     }
+    ]
+   },
+   "hud": 100,
+   "sfx": [
+    "boom@0",
+    "stomp@0.4"
+   ],
+   "id": "s01"
+  },
+  {
+   "line": "Last night you were 1.8 metres tall.",
+   "instruct": "",
+   "accent": "1.8",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "room",
+    "time": "night",
+    "frame": "medium",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "lie"
+      ]
+     }
+    ]
+   },
+   "hud": 1.8,
+   "place": "Your bedroom. 23:00.",
+   "id": "s02"
+  },
+  {
+   "line": "This morning, your head is in the clouds.",
+   "instruct": "",
+   "accent": "clouds",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "morning",
+    "frame": "wide",
+    "cam": "tilt_up",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "idle"
+     ]
+    }
+   },
+   "hud": 100,
+   "sfx": [
+    "hit_low@0"
+   ],
+   "flash": "white",
+   "id": "s03"
+  },
+  {
+   "line": "You're 55 times taller than yesterday.",
+   "instruct": "",
+   "accent": "55",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "morning",
+    "frame": "epic",
+    "cam": "orbit",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "look_up"
+     ]
+    }
+   },
+   "hud": 100,
+   "id": "s04"
+  },
+  {
+   "line": "But you also weigh 166,000 times more.",
+   "instruct": "",
+   "accent": "166,000",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "morning",
+    "frame": "street",
+    "cam": "low_push",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "idle"
+     ]
+    }
+   },
+   "hud": 100,
+   "stat": "12,000 T|YOUR NEW WEIGHT",
+   "id": "s05"
+  },
+  {
+   "line": "And your bones? Only 3,000 times stronger.",
+   "instruct": "",
+   "accent": "3,000",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "void",
+    "time": "noon",
+    "frame": "full",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 100,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s06"
+  },
+  {
+   "line": "Height grows. Weight grows faster. Way faster.",
+   "instruct": "",
+   "accent": "faster",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "void",
+    "time": "night",
+    "frame": "full",
+    "cam": "orbit",
+    "wire": true,
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 100,
+   "id": "s07"
+  },
+  {
+   "line": "You stand up.",
+   "instruct": "",
+   "accent": "stand",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "morning",
+    "frame": "street",
+    "cam": "low_push",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "idle"
+     ]
+    },
+    "cast": [
+     {
+      "crowd": 12,
+      "do": [
+       "run"
+      ]
+     }
+    ]
+   },
+   "hud": 100,
+   "sfx": [
+    "rumble@0"
+   ],
+   "id": "s08"
+  },
+  {
+   "line": "Your heart cannot push blood 100 metres up to your brain.",
+   "instruct": "",
+   "accent": "brain",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "wide",
+    "cam": "push",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "shiver"
+     ]
+    }
+   },
+   "hud": 100,
+   "sfx": [
+    "heartbeat@0",
+    "heartbeat@1"
+   ],
+   "id": "s09"
+  },
+  {
+   "line": "You feel dizzy.",
+   "instruct": "",
+   "accent": "dizzy",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "street",
+    "cam": "handheld",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "shiver"
+     ]
+    }
+   },
+   "hud": 100,
+   "id": "s10"
+  },
+  {
+   "line": "Then you try to take one step.",
+   "instruct": "",
+   "accent": "step",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "street",
+    "cam": "low_push",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "walk:0,46"
+     ]
+    }
+   },
+   "hud": 100,
+   "sfx": [
+    "riser@0"
+   ],
+   "id": "s11"
+  },
+  {
+   "line": "Both legs snap under your own weight.",
+   "instruct": "",
+   "accent": "snap",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "wide",
+    "cam": "static",
+    "shake": "0.2",
+    "giant": {
+     "at": [
+      0,
+      40
+     ],
+     "height": 100,
+     "outfit": "navy",
+     "hair": "#2a2018",
+     "do": [
+      "faint"
+     ]
+    }
+   },
+   "hud": 100,
+   "sfx": [
+    "boom@0.1"
+   ],
+   "flash": "white",
+   "id": "s12"
+  },
+  {
+   "line": "Three streets flatten as you fall.",
+   "instruct": "",
+   "accent": "flatten",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "aerial",
+    "cam": "pull",
+    "fx": [
+     "debris",
+     "collapse@0.1",
+     "dust"
+    ]
+   },
+   "hud": 100,
+   "id": "s13"
+  },
+  {
+   "line": "That's why the biggest land animal ever weighed about 70 tonnes.",
+   "instruct": "",
+   "accent": "70",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "desert_road",
+    "time": "dusk",
+    "frame": "epic",
+    "cam": "drift"
+   },
+   "hud": 100,
+   "id": "s14"
+  },
+  {
+   "line": "Giants only work in the movies.",
+   "instruct": "",
+   "accent": "movies",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "dusk",
+    "frame": "aerial",
+    "cam": "crane"
+   },
+   "hud": 100,
+   "id": "s15"
+  },
+  {
+   "line": "Or underwater. Ask a blue whale.",
+   "instruct": "",
+   "accent": "whale",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "underwater",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "bubbles"
+    ]
+   },
+   "hud": 100,
+   "id": "s16"
+  },
+  {
+   "line": "",
+   "instruct": "",
+   "accent": "",
+   "pause_after": 0.0,
+   "endcard": true,
+   "hold": 4.5,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s17"
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "id": "W05",
+ "series": "SIMULATED",
+ "part": 5,
+ "parts": 6,
+ "min_sec": 61.5,
+ "title": "What if every other human vanished?",
+ "hook_title": "WHAT IF EVERYONE|ELSE VANISHED?",
+ "hook_sec": 2.2,
+ "look": "sim (cinematic what-if simulation, wordless)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.0,
+ "voice": {
+  "engine": "none"
+ },
+ "mix": {
+  "bed_db": 0,
+  "duck_db": 0,
+  "fx_db": 7
+ },
+ "hud": {
+  "type": "readout",
+  "label": "People on Earth",
+  "fmt": "{:,.0f}"
+ },
+ "tags": "#whatif #simulation #science #animation #3danimation #physics #fyp #shorts #reels",
+ "endcard": {
+  "q": "What if every other human vanished?",
+  "accent": "vanished",
+  "ask": "What should we simulate next?"
+ },
+ "music": {
+  "caption": "lonely ambient score, soft felt piano, distant reverb guitar, warm drones, wind, bittersweet and haunting, 72 bpm, instrumental, no vocals",
+  "bpm": 96,
+  "key": "D minor",
+  "lifts": [
+   "s10",
+   "s14"
+  ],
+  "drop_out": [
+   "s15"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Vines up every tower. A city with no one in it. Except you.",
+   "instruct": "",
+   "accent": "you",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "dusk",
+    "frame": "aerial",
+    "cam": "spin_down",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "walk:0,6"
+      ]
+     }
+    ],
+    "fx": [
+     "dust"
+    ]
+   },
+   "hud": 1,
+   "sfx": [
+    "boom@0",
+    "wind@0.3"
+   ],
+   "id": "s01"
+  },
+  {
+   "line": "Yesterday. 8.2 billion people.",
+   "instruct": "",
+   "accent": "billion",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "street",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "walk:0,5"
+      ]
+     },
+     {
+      "crowd": 30,
+      "do": [
+       "walk"
+      ]
+     }
+    ]
+   },
+   "hud": 8200000000,
+   "sfx": [
+    "crowd@0"
+   ],
+   "place": "Monday. 08:30.",
+   "id": "s02"
+  },
+  {
+   "line": "You blink.",
+   "instruct": "",
+   "accent": "blink",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "noon",
+    "frame": "close",
+    "cam": "static",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 8200000000,
+   "id": "s03"
+  },
+  {
+   "line": "Everyone is gone.",
+   "instruct": "",
+   "accent": "gone",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "noon",
+    "frame": "full",
+    "cam": "pull",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "look_up"
+      ]
+     }
+    ]
+   },
+   "hud": 1,
+   "sfx": [
+    "hit_low@0",
+    "heartbeat@0.5"
+   ],
+   "flash": "white",
+   "id": "s04"
+  },
+  {
+   "line": "Cars roll to a stop. Nobody is driving.",
+   "instruct": "",
+   "accent": "Nobody",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "drift"
+   },
+   "hud": 1,
+   "id": "s05"
+  },
+  {
+   "line": "Phones ring in empty pockets.",
+   "instruct": "",
+   "accent": "empty",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "noon",
+    "frame": "close",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "look_down"
+      ]
+     }
+    ]
+   },
+   "hud": 1,
+   "sfx": [
+    "ding@0.3"
+   ],
+   "id": "s06"
+  },
+  {
+   "line": "For a few hours, the lights stay on. Power plants run themselves.",
+   "instruct": "",
+   "accent": "themselves",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "dusk",
+    "frame": "wide",
+    "cam": "push"
+   },
+   "hud": 1,
+   "stamp": "+6 HOURS",
+   "id": "s07"
+  },
+  {
+   "line": "Then, one by one, they shut down.",
+   "instruct": "",
+   "accent": "down",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "night",
+    "frame": "aerial",
+    "cam": "static",
+    "fx": [
+     "lights_out@0.4"
+    ]
+   },
+   "hud": 1,
+   "sfx": [
+    "hit@0.4"
+   ],
+   "stamp": "+2 DAYS",
+   "id": "s08"
+  },
+  {
+   "line": "You have every shop. Every car. Every house. And no one to talk to.",
+   "instruct": "",
+   "accent": "talk",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "overcast",
+    "frame": "full",
+    "cam": "orbit",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 1,
+   "id": "s09"
+  },
+  {
+   "line": "Pets find their way outside. They stop waiting.",
+   "instruct": "",
+   "accent": "waiting",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "overcast",
+    "frame": "wide",
+    "cam": "drift"
+   },
+   "hud": 1,
+   "stamp": "+1 MONTH",
+   "id": "s10"
+  },
+  {
+   "line": "Weeds split the roads.",
+   "instruct": "",
+   "accent": "Weeds",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "overcast",
+    "frame": "street",
+    "cam": "low_push"
+   },
+   "hud": 1,
+   "stamp": "+1 YEAR",
+   "id": "s11"
+  },
+  {
+   "line": "Windows crack in the frost. Rain gets in.",
+   "instruct": "",
+   "accent": "Rain",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "storm",
+    "frame": "street",
+    "cam": "push",
+    "fx": [
+     "rain"
+    ]
+   },
+   "hud": 1,
+   "stamp": "+5 YEARS",
+   "id": "s12"
+  },
+  {
+   "line": "Deer walk down Main Street.",
+   "instruct": "",
+   "accent": "Deer",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "morning",
+    "frame": "street",
+    "cam": "drift",
+    "fx": [
+     "dust"
+    ]
+   },
+   "hud": 1,
+   "stamp": "+10 YEARS",
+   "id": "s13"
+  },
+  {
+   "line": "You learn to grow food. To fix things. To talk to yourself.",
+   "instruct": "",
+   "accent": "yourself",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "morning",
+    "frame": "medium",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "kneel"
+      ]
+     }
+    ]
+   },
+   "hud": 1,
+   "id": "s14"
+  },
+  {
+   "line": "Then one day, a radio crackles.",
+   "instruct": "",
+   "accent": "crackles",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "room",
+    "time": "night",
+    "frame": "close",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "look_up"
+      ]
+     }
+    ]
+   },
+   "hud": 1,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "stamp": "+25 YEARS",
+   "id": "s15"
+  },
+  {
+   "line": "A voice. Far away.",
+   "instruct": "",
+   "accent": "voice",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "room",
+    "time": "night",
+    "frame": "ecu",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 1,
+   "sfx": [
+    "riser@0"
+   ],
+   "id": "s16"
+  },
+  {
+   "line": "People on Earth: two.",
+   "instruct": "",
+   "accent": "two",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "desert_road",
+    "time": "dusk",
+    "frame": "wide",
+    "cam": "fly",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "walk:0,12"
+      ]
+     }
+    ]
+   },
+   "hud": 2,
+   "flash": "white",
+   "id": "s17"
+  },
+  {
+   "line": "",
+   "instruct": "",
+   "accent": "",
+   "pause_after": 0.0,
+   "endcard": true,
+   "hold": 4.5,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s18"
+  }
+ ]
+}

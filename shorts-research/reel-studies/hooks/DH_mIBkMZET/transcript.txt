@@ -1,0 +1,25 @@
+[  0.8-  2.8] You have brought down the wall.
+[  2.8-  6.8] Here's the shield I so carefully and costly built.
+[  7.8-  9.8] For what?
+[  9.8- 12.8] You wish to be Baron of the Waste?
+[ 12.8- 14.8] Very well.
+[ 14.8- 18.8] I will permit you to keep the Horde if you can find your faith.
+[ 19.8- 22.8] Call it an endowment of goodwill.
+[ 22.8- 23.8] If not...
+[ 23.8- 25.8] You offer me a gift.
+[ 25.8- 28.8] Me, you forget I was a god as well.
+[ 28.8- 32.8] The Infinity Gauntlet gave me that power.
+[ 32.8- 37.8] And when I was a god, I did not use those powers as a mortal would.
+[ 37.8- 38.8] As you have.
+[ 38.8- 41.8] Saving what you can.
+[ 41.8- 44.8] No, I wielded them as a god should.
+[ 44.8- 47.8] In judgment of all living things.
+[ 47.8- 49.8] You are a weak god.
+[ 49.8- 51.8] A pretender.
+[ 51.8- 54.8] It is you who should bow before me.
+[ 57.3- 61.3] And do you have an Infinity Gauntlet now?
+[ 61.3- 64.3] I do not.
+[ 64.3- 67.3] Yet I remain Thanos.
+[ 67.3- 69.3] The Great Tyrant.
+[ 69.3- 72.3] And for you, that will be enough.
+[ 72.3- 80.2] Appears untrue.

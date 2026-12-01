@@ -1,0 +1,13 @@
+[   0.0] In this town, everybody's out partying, except me.
+[   3.5] I'm drawing supply and demand curves.
+[   5.7] Where they cross? Equilibrium. The perfect price.
+[   9.6] Then I look outside.
+[  11.2] The club has a queue round the block.
+[  13.4] More people than tickets.
+[  15.0] Economists call that excess demand.
+[  17.5] The textbook says, raise the price and the queue disappears.
+[  21.2] But the club doesn't.
+[  22.7] A queue makes it look better.
+[  24.6] Why?
+[  25.2] There's a free LSE lecture on exactly that.
+[  28.1] The 3rd of February.

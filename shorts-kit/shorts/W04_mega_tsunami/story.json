@@ -1,0 +1,463 @@
+{
+ "id": "W04",
+ "series": "SIMULATED",
+ "part": 4,
+ "parts": 6,
+ "min_sec": 61.5,
+ "title": "What if a 300-metre wave hit your city?",
+ "hook_title": "WHAT IF A 300 M|WAVE HIT?",
+ "hook_sec": 2.2,
+ "look": "sim (cinematic what-if simulation, wordless)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.0,
+ "voice": {
+  "engine": "none"
+ },
+ "mix": {
+  "bed_db": 0,
+  "duck_db": 0,
+  "fx_db": 7
+ },
+ "hud": {
+  "type": "countdown",
+  "label": "Wave arrives in"
+ },
+ "tags": "#whatif #simulation #science #animation #3danimation #physics #fyp #shorts #reels",
+ "endcard": {
+  "q": "What if a 300-metre wave hit your city?",
+  "accent": "300-metre",
+  "ask": "What should we simulate next?"
+ },
+ "music": {
+  "caption": "massive disaster movie score, pounding taiko drums, rising brass, roaring low strings, ticking clock, climactic and huge, 110 bpm, instrumental, no vocals",
+  "bpm": 96,
+  "key": "D minor",
+  "lifts": [
+   "s10",
+   "s14"
+  ],
+  "drop_out": [
+   "s15"
+  ]
+ },
+ "shots": [
+  {
+   "line": "A wall of water taller than the Eiffel Tower.",
+   "instruct": "",
+   "accent": "taller",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "storm",
+    "frame": "street",
+    "cam": "low_push",
+    "cast": [
+     {
+      "crowd": 20,
+      "do": [
+       "run:0,-20"
+      ]
+     }
+    ],
+    "fx": [
+     "wave_wall",
+     "storm_rain"
+    ]
+   },
+   "sfx": [
+    "boom@0",
+    "rumble@0.1"
+   ],
+   "id": "s01"
+  },
+  {
+   "line": "Twenty minutes earlier. A normal Tuesday by the sea.",
+   "instruct": "",
+   "accent": "normal",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "morning",
+    "frame": "full",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "walk:0,5"
+      ]
+     },
+     {
+      "crowd": 12,
+      "do": [
+       "walk"
+      ]
+     }
+    ]
+   },
+   "hud": 1200,
+   "place": "09:40. A coastal city.",
+   "id": "s02"
+  },
+  {
+   "line": "Every phone screams at once.",
+   "instruct": "",
+   "accent": "screams",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "morning",
+    "frame": "close",
+    "cam": "handheld",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "look_down"
+      ]
+     }
+    ]
+   },
+   "hud": 1140,
+   "sfx": [
+    "alarm@0"
+   ],
+   "id": "s03"
+  },
+  {
+   "line": "Far out at sea, a mountainside has slid into the ocean.",
+   "instruct": "",
+   "accent": "mountainside",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "overcast",
+    "frame": "epic",
+    "cam": "push"
+   },
+   "hud": 1080,
+   "id": "s04"
+  },
+  {
+   "line": "The wave crosses open ocean at 800 km/h. As fast as a jet.",
+   "instruct": "",
+   "accent": "jet",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "overcast",
+    "frame": "wide",
+    "cam": "fly"
+   },
+   "hud": 1000,
+   "id": "s05"
+  },
+  {
+   "line": "Then the sea does something strange. It pulls back.",
+   "instruct": "",
+   "accent": "back",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "overcast",
+    "frame": "wide",
+    "cam": "crane"
+   },
+   "hud": 780,
+   "sfx": [
+    "drone_in@0"
+   ],
+   "id": "s06"
+  },
+  {
+   "line": "Fish flap on dry sand. People walk out to look.",
+   "instruct": "",
+   "accent": "look",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "desert_road",
+    "time": "overcast",
+    "frame": "full",
+    "cam": "push",
+    "cast": [
+     {
+      "crowd": 10,
+      "do": [
+       "walk"
+      ]
+     }
+    ]
+   },
+   "hud": 620,
+   "id": "s07"
+  },
+  {
+   "line": "Don't. That water is coming back.",
+   "instruct": "",
+   "accent": "Don't",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "desert_road",
+    "time": "overcast",
+    "frame": "close",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "look_up"
+      ]
+     }
+    ]
+   },
+   "hud": 560,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s08"
+  },
+  {
+   "line": "You run. Uphill. Not up a building.",
+   "instruct": "",
+   "accent": "Uphill",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "overcast",
+    "frame": "full",
+    "cam": "handheld",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "run:0,10"
+      ]
+     }
+    ]
+   },
+   "hud": 420,
+   "id": "s09"
+  },
+  {
+   "line": "Roads jam. Everyone had the same idea.",
+   "instruct": "",
+   "accent": "jam",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "aerial",
+    "cam": "push",
+    "cast": [
+     {
+      "crowd": 36,
+      "area": [
+       20,
+       60
+      ],
+      "do": [
+       "run"
+      ]
+     }
+    ]
+   },
+   "hud": 300,
+   "id": "s10"
+  },
+  {
+   "line": "Ten minutes. Near the coast, the wave slows down. And grows.",
+   "instruct": "",
+   "accent": "grows",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "storm",
+    "frame": "epic",
+    "cam": "push",
+    "fx": [
+     "wave_wall",
+     "storm_rain"
+    ]
+   },
+   "hud": 200,
+   "sfx": [
+    "riser@0"
+   ],
+   "id": "s11"
+  },
+  {
+   "line": "You can hear it before you see it. Like a freight train.",
+   "instruct": "",
+   "accent": "train",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "storm",
+    "frame": "street",
+    "cam": "tilt_up",
+    "fx": [
+     "wave_wall",
+     "storm_rain"
+    ]
+   },
+   "hud": 90,
+   "sfx": [
+    "rumble@0"
+   ],
+   "id": "s12"
+  },
+  {
+   "line": "Then it hits.",
+   "instruct": "",
+   "accent": "hits",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "storm",
+    "frame": "wide",
+    "cam": "static",
+    "shake": "0.1,0.5",
+    "fx": [
+     "wave_wall",
+     "collapse@0.2",
+     "debris"
+    ]
+   },
+   "hud": 0,
+   "sfx": [
+    "boom@0"
+   ],
+   "flash": "white",
+   "id": "s13"
+  },
+  {
+   "line": "Water that tall doesn't break. It just keeps coming. For kilometres.",
+   "instruct": "",
+   "accent": "coming",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "storm",
+    "frame": "aerial",
+    "cam": "pull",
+    "fx": [
+     "wave_wall",
+     "debris",
+     "storm_rain"
+    ]
+   },
+   "hud": 0,
+   "id": "s14"
+  },
+  {
+   "line": "Up on the hill, you watch the city disappear.",
+   "instruct": "",
+   "accent": "disappear",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "storm",
+    "frame": "wide",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "kneel"
+      ]
+     }
+    ],
+    "fx": [
+     "storm_rain"
+    ]
+   },
+   "id": "s15"
+  },
+  {
+   "line": "Height saved you. Not speed.",
+   "instruct": "",
+   "accent": "Height",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "overcast",
+    "frame": "close",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "id": "s16"
+  },
+  {
+   "line": "Scientists still argue whether a wave this big could ever happen.",
+   "instruct": "",
+   "accent": "argue",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "ocean",
+    "time": "dusk",
+    "frame": "epic",
+    "cam": "pull"
+   },
+   "id": "s17"
+  },
+  {
+   "line": "",
+   "instruct": "",
+   "accent": "",
+   "pause_after": 0.0,
+   "endcard": true,
+   "hold": 4.5,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s18"
+  }
+ ]
+}

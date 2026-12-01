@@ -1,0 +1,20 @@
+[   0.0] Elon Musk wants to build the biggest building in human history, but the craziest part isn't
+[   4.0] its size. Look closely, this building is Elon Musk's future terafab in Texas. Nobody realizes
+[  10.1] what's being prepared out there. A hundred million square feet of floor space wants its
+[  14.0] fully built. Almost three times Central Park, fifteen times the Pentagon, and the first
+[  19.0] phase alone is budgeted at 16.8 billion dollars. Why build something like that? Because, he says,
+[  24.8] he has no choice. He's promised to buy every chip TSMC, Samsung, and Micron can make.
+[  29.8] Except, by his count, the whole industry makes about 20 gigawatts of compute a year. He wants a
+[  34.6] thousand. One terawatt. The entire planet covers only 2% of what he needs. So the terafab isn't a
+[  40.8] whim to crush TSMC. For him, it's the only way to keep his projects alive. And this is where it
+[  45.7] gets dizzying. These chips are for Optimus, his humanoid robot. He talks about a billion robots
+[  50.6] a year, but he says three quarters of the production won't even stay on Earth. It would
+[  54.2] go to orbit into space data centers launched by Starship. Up there, in the right orbit,
+[  58.5] the sun shines non-stop. A solar panel can make up to five times more than on the ground,
+[  63.1] and the plan is to do it all in one place. Design, lithography, memory, packaging, testing? Musk
+[  68.6] says that exists nowhere else. Intel has already joined the project. So the plan? Build the
+[  73.2] biggest building in history to make 50 times more computing power than the whole planet does
+[  77.4] today. To send millions of chips to orbit. To run the world's AI from space. The catch? Tesla
+[  82.9] and SpaceX have never made a chip, but people said the same thing about reusable rockets.
+[  87.2] So what do you think? A stroke of genius or the biggest mistake of his career? Tell me in the
+[  91.3] comments.

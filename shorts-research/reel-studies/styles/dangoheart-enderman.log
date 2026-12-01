@@ -1,0 +1,8 @@
+video   360x640 24.0fps 20.6s  crop → 360x204 (moving picture band between static UI (phone screen recording))
+shots   {'count': 2, 'mean_shot_s': 10.31, 'shortest_s': 4.33, 'longest_s': 16.29, 'mean_shot_beats': 23.4}
+look    {'low_key_shots': 0.0, 'moving_camera_shots': 0.0, 'mean_brightness': 0.633, 'camera_kinds': ['static']}
+audio   136.0 bpm, first beat 0.58s, noise floor -37.8 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(11.94, 'lift')]
+motion  mixed ones and twos (15.2 drawings/s), tension peaks at [4.333, 15.667, 19.708]
+wrote research/styles/dangoheart-enderman\report.json

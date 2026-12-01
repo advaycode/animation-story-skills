@@ -1,0 +1,8 @@
+video   720x1280 30.0fps 68.8s  crop → 720x934 (picture is a strip inside a larger frame (screen recording / letterbox))
+shots   {'count': 10, 'mean_shot_s': 6.87, 'shortest_s': 1.0, 'longest_s': 15.7, 'mean_shot_beats': 11.0}
+look    {'low_key_shots': 0.2, 'moving_camera_shots': 0.9, 'mean_brightness': 0.182, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   95.7 bpm, first beat 0.093s, noise floor -25.1 dB, phase_inverted=False
+best 30s windows: [23.03, 28.19, 5.36, 25.52, 17.93]
+peak candidates (build → hit): [(11.01, 'lift'), (47.02, 'lift'), (64.74, 'lift')]
+motion  on ones (23.6 drawings/s), tension peaks at [35.833, 47.458, 51.917]
+wrote C:\Users\<user>\OneDrive\Desktop\Content Creation\research\hooks\DgIriKUxmJ6\report.json

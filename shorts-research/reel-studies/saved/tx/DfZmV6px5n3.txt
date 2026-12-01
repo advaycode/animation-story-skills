@@ -1,0 +1,20 @@
+[   0.0] This is the easiest way to use AI to find new content formats.
+[   4.0] It's called the format finder.
+[   5.8] All you have to do is describe your niche and Claude will build this matrix of
+[   9.6] all the best performing formats.
+[  11.6] It links all the videos that are using each format as well as deep explanations
+[  15.6] for why those formats work. But here's the best part.
+[  17.7] Not only will it show you which formats are crushing,
+[  20.0] it will also identify the open gaps formats that no one's using that you
+[  24.8] could take advantage of.
+[  25.7] So this is basically a one shot tool to identify the wide open formats in your
+[  29.7] niche that no one sees. To run this,
+[  31.4] all you need is the sandcastles.ai plugin inside of Claude,
+[  34.8] chatgbt or grokbot. It will find all the competitors in your niche,
+[  38.3] analyze their videos, and then build this matrix visually for you to look at.
+[  42.0] You've got the formats on one axis and then the visual styles on the other.
+[  45.7] Anytime working with someone on content strategy,
+[  47.6] this is one of the first exercises I run so I can see the landscape of what
+[  51.4] formats are working best. Comment format,
+[  53.4] and I'll send through this skill file as well as instructions for how to set
+[  56.2] it up.

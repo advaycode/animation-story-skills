@@ -1,0 +1,8 @@
+video   1280x720 30.0fps 595.8s
+shots   {'count': 325, 'mean_shot_s': 1.83, 'shortest_s': 0.5, 'longest_s': 10.97, 'mean_shot_beats': 3.8}
+look    {'low_key_shots': 0.01, 'moving_camera_shots': 0.27, 'mean_brightness': 0.377, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   123.05 bpm, first beat 0.093s, noise floor -25.3 dB, phase_inverted=False
+best 30s windows: [273.97, 492.84, 272.0, 275.9, 270.0]
+peak candidates (build → hit): [(367.73, 'drop'), (412.73, 'drop'), (444.22, 'drop')]
+motion  on ones (23.3 drawings/s), tension peaks at [108.25, 153.25, 405.458]
+wrote research/styles/ig-onetwistlater-copy-talent\report.json

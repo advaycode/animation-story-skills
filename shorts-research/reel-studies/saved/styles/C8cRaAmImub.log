@@ -1,0 +1,8 @@
+video   720x1280 30.0fps 11.7s  crop → 720x680 (moving picture band between static UI (phone screen recording))
+shots   {'count': 2, 'mean_shot_s': 5.8, 'shortest_s': 5.53, 'longest_s': 6.07, 'mean_shot_beats': 10.0}
+look    {'low_key_shots': 0.5, 'moving_camera_shots': 0.0, 'mean_brightness': 0.135, 'camera_kinds': ['static']}
+audio   103.36 bpm, first beat 0.116s, noise floor -15.3 dB, phase_inverted=False
+best 30s windows: []
+peak candidates (build → hit): [(4.71, 'lift')]
+motion  on ones (19.9 drawings/s), tension peaks at [5.333, 10.667]
+wrote styles/C8cRaAmImub\report.json

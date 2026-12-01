@@ -1,0 +1,1121 @@
+{
+ "id": "T07",
+ "series": "IN THIS TOWN",
+ "part": 7,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, everybody goes out partying except me",
+ "hook_title": "EVERYBODY PARTIES|EXCEPT ME",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "SHOTS TONIGHT",
+  "unit": ""
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "hard phonk beat, cowbell melody, heavy distorted 808 bass, jersey club kicks, drift phonk energy, aggressive but playful gym montage, 130 bpm, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s18"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, everybody goes out partying except me.",
+   "instruct": "excited, punchy, fast",
+   "accent": "partying",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "ball": {
+     "dribble": [
+      1.4,
+      1
+     ]
+    },
+    "party": true,
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 0,
+   "id": "s01"
+  },
+  {
+   "line": "Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "ball": {
+     "dribble": [
+      1.4,
+      5
+     ]
+    }
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.35",
+    "stomp@0.60"
+   ],
+   "id": "s02",
+   "hud": 0
+  },
+  {
+   "line": "Every night, the whole town is at the block party.",
+   "instruct": "playful, quick",
+   "accent": "party",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "man2",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "crowd": {
+     "n": 22,
+     "do": [
+      "dance"
+     ],
+     "face": "smile"
+    },
+    "party": true
+   },
+   "sfx": [
+    "cheer@0"
+   ],
+   "id": "s03",
+   "hud": 0
+  },
+  {
+   "line": "The baker is the DJ.",
+   "instruct": "playful, quick",
+   "accent": "DJ",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "DJ BAKER",
+      "at": [
+       0,
+       6,
+       4
+      ],
+      "w": 5,
+      "h": 1.6,
+      "bg": "#ff3ac8",
+      "fg": "#ffffff"
+     }
+    ],
+    "party": true
+   },
+   "id": "s04",
+   "hud": 0
+  },
+  {
+   "line": "Grandma breakdances. The mayor is in a hot tub. On the roof.",
+   "instruct": "playful, quick",
+   "accent": "roof",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "angle": 0,
+    "party": true
+   },
+   "sfx": [
+    "boing@0.6"
+   ],
+   "id": "s05",
+   "hud": 0
+  },
+  {
+   "line": "But me? I'm on the court. Every night.",
+   "instruct": "playful, quick",
+   "accent": "court",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "ball": {
+     "dribble": [
+      1.4,
+      5
+     ]
+    }
+   },
+   "id": "s06",
+   "hud": 0
+  },
+  {
+   "line": "Bro, come to the party, my friends text me.",
+   "instruct": "mocking friend voice",
+   "accent": "party",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "bff",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "PARTY @ MAYOR 9PM",
+      "at": [
+       4,
+       10,
+       6
+      ],
+      "w": 6,
+      "h": 1.8,
+      "bg": "#7a3aff",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "id": "s07",
+   "hud": 0
+  },
+  {
+   "line": "Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "ball": {
+     "from": [
+      0,
+      4,
+      3
+     ],
+     "t0": 0.1,
+     "t1": 0.7
+    }
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.35",
+    "stomp@0.60"
+   ],
+   "hud": 150,
+   "id": "s08"
+  },
+  {
+   "line": "Five hundred shots. Then five hundred more.",
+   "instruct": "playful, quick",
+   "accent": "five",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "angle": 0,
+    "ball": {
+     "from": [
+      0,
+      4,
+      3
+     ]
+    }
+   },
+   "sfx": [
+    "swish@0.7"
+   ],
+   "hud": 1000,
+   "id": "s09"
+  },
+  {
+   "line": "Then a letter came from the town next door.",
+   "instruct": "playful, quick",
+   "accent": "letter",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "CHALLENGE:|5 v 5 BASKETBALL",
+      "at": [
+       5,
+       8,
+       6
+      ],
+      "w": 7,
+      "h": 3
+     }
+    ]
+   },
+   "sfx": [
+    "ding@0"
+   ],
+   "id": "s10",
+   "hud": 1000
+  },
+  {
+   "line": "Basketball. Winner gets the town's party budget. For a year.",
+   "instruct": "playful, quick",
+   "accent": "year",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "crowd": {
+     "n": 16,
+     "do": [
+      "shocked"
+     ],
+     "face": "shock"
+    }
+   },
+   "id": "s11",
+   "hud": 1000
+  },
+  {
+   "line": "The mayor picked the five best partiers in town.",
+   "instruct": "playful, quick",
+   "accent": "partiers",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -6,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man2",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "granny",
+      "at": [
+       6,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s12",
+   "hud": 1000
+  },
+  {
+   "line": "Game day. Our team showed up in sunglasses.",
+   "instruct": "playful, quick",
+   "accent": "sunglasses",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -4,
+       2,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man2",
+      "at": [
+       4,
+       2,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "crowd": {
+     "n": 22,
+     "area": [
+      -30,
+      -10,
+      -22,
+      34
+     ],
+     "turn": -90,
+     "do": [
+      "cheer"
+     ]
+    }
+   },
+   "id": "s13",
+   "hud": 1000
+  },
+  {
+   "line": "Grandma tried to dance the ball down the court.",
+   "instruct": "playful, quick",
+   "accent": "dance",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.4"
+   ],
+   "id": "s14",
+   "hud": 1000
+  },
+  {
+   "line": "Down by thirty. Nobody had slept.",
+   "instruct": "playful, quick",
+   "accent": "thirty",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "coach",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0,
+    "board": {
+     "title": "HALFTIME",
+     "left": "HOME",
+     "right": "AWAY",
+     "a": 8,
+     "b": 38,
+     "at": [
+      10,
+      20,
+      9
+     ]
+    }
+   },
+   "hud": 0,
+   "id": "s15"
+  },
+  {
+   "line": "Coach looked down the bench. At the kid in the blue hoodie.",
+   "instruct": "slow, dramatic",
+   "accent": "hoodie",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "coach",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "hoodie",
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s16",
+   "hud": 0
+  },
+  {
+   "line": "Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "ball": {
+     "from": [
+      0,
+      4,
+      3
+     ],
+     "t0": 0.05,
+     "t1": 0.55
+    }
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.35",
+    "stomp@0.60"
+   ],
+   "hud": 3,
+   "id": "s17"
+  },
+  {
+   "line": "Huss, Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "orbit",
+    "angle": 0,
+    "ball": {
+     "from": [
+      0,
+      4,
+      3
+     ],
+     "t0": 0.05,
+     "t1": 0.55,
+     "arc": 9
+    }
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.29",
+    "stomp@0.47",
+    "stomp@0.66"
+   ],
+   "hud": 24,
+   "id": "s18"
+  },
+  {
+   "line": "Last second. Down by one.",
+   "instruct": "tense, clipped",
+   "accent": "one",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "board": {
+     "title": "0:01",
+     "left": "HOME",
+     "right": "AWAY",
+     "a": 37,
+     "b": 38,
+     "at": [
+      10,
+      20,
+      9
+     ]
+    }
+   },
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "hud": 37,
+   "id": "s19"
+  },
+  {
+   "line": "Swish.",
+   "instruct": "cool, quiet",
+   "accent": "Swish",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true,
+    "ball": {
+     "from": [
+      0,
+      0,
+      3
+     ],
+     "t0": 0.05,
+     "t1": 0.7,
+     "arc": 10
+    }
+   },
+   "sfx": [
+    "swish@0.6",
+    "cheer@0.8"
+   ],
+   "hud": 40,
+   "id": "s20"
+  },
+  {
+   "line": "The mayor ran up to me. When did you get so good?",
+   "instruct": "amazed, out of breath",
+   "accent": "good",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s21",
+   "hud": 40
+  },
+  {
+   "line": "While you were out partying.",
+   "instruct": "cool, slow, iconic",
+   "accent": "partying",
+   "pause_after": 0.6,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "record_stop@0.9"
+   ],
+   "id": "s22",
+   "hud": 40
+  },
+  {
+   "line": "The next night, nobody partied. The whole town trained.",
+   "instruct": "playful, quick",
+   "accent": "trained",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -5,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "granny",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "mayor",
+      "at": [
+       5,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0
+   },
+   "id": "s23",
+   "hud": 40
+  },
+  {
+   "line": "Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.35",
+    "stomp@0.60"
+   ],
+   "id": "s24",
+   "hud": 40
+  },
+  {
+   "line": "So now, in this town, everybody trains. Except me.",
+   "instruct": "playful, quick",
+   "accent": "me",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "party": true
+   },
+   "id": "s25",
+   "hud": 40
+  },
+  {
+   "line": "I finally went to a party. I'm the only one here.",
+   "instruct": "deadpan",
+   "accent": "only",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "town_square",
+    "mood": "party",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "pull",
+    "angle": 0,
+    "party": true
+   },
+   "id": "s26",
+   "hud": 40
+  }
+ ]
+}

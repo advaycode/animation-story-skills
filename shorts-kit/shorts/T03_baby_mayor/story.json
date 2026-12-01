@@ -1,0 +1,1065 @@
+{
+ "id": "T03",
+ "series": "IN THIS TOWN",
+ "part": 3,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, the youngest person is in charge",
+ "hook_title": "THE YOUNGEST|IS IN CHARGE",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "MAYOR'S AGE",
+  "unit": " YRS"
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "playful bouncy cartoon comedy score, pizzicato strings, ukulele, marimba and whistling, light claps, cheeky kids TV adventure, upbeat 118 bpm, bright and funny, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s19"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, the youngest kid is boss.",
+   "instruct": "excited, punchy, fast",
+   "accent": "youngest",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "kid3",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0,
+      "scale": 0.4
+     }
+    ],
+    "frame": "full",
+    "cam": "crane",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "MAYOR",
+      "at": [
+       0,
+       8,
+       6
+      ],
+      "w": 5,
+      "h": 1.8
+     }
+    ],
+    "confetti": true,
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 4,
+   "id": "s01"
+  },
+  {
+   "line": "Our mayor is four. Her first law? Dessert first.",
+   "instruct": "playful, quick",
+   "accent": "Dessert",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "kid3",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "point"
+      ],
+      "turn": 0,
+      "scale": 0.4
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "LAW #1:|DESSERT FIRST",
+      "at": [
+       5,
+       6,
+       5
+      ],
+      "w": 6,
+      "h": 3
+     }
+    ]
+   },
+   "id": "s02",
+   "hud": 4
+  },
+  {
+   "line": "Law two: bedtime is cancelled.",
+   "instruct": "playful, quick",
+   "accent": "cancelled",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "dad",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.5"
+   ],
+   "id": "s03",
+   "hud": 4
+  },
+  {
+   "line": "Law three: every Tuesday is pyjama day. For the police too.",
+   "instruct": "playful, quick",
+   "accent": "police",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.6"
+   ],
+   "id": "s04",
+   "hud": 4
+  },
+  {
+   "line": "Grown-ups hate it. Kids love it.",
+   "instruct": "playful, quick",
+   "accent": "love",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "kid1",
+      "at": [
+       -6,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "kid2",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "dance"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "kid4",
+      "at": [
+       6,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "drift",
+    "angle": 0,
+    "balloons": true
+   },
+   "id": "s05",
+   "hud": 4
+  },
+  {
+   "line": "But me? I'm twelve. I'm basically nobody.",
+   "instruct": "playful, quick",
+   "accent": "nobody",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s06",
+   "hud": 4
+  },
+  {
+   "line": "Then my little sister was born.",
+   "instruct": "playful, quick",
+   "accent": "sister",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mom",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       5,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0.4"
+   ],
+   "id": "s07",
+   "hud": 4
+  },
+  {
+   "line": "Youngest person in town. Brand new mayor.",
+   "instruct": "playful, quick",
+   "accent": "mayor",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0,
+    "confetti": true
+   },
+   "hud": 0,
+   "id": "s08"
+  },
+  {
+   "line": "One problem. Babies can't talk.",
+   "instruct": "playful, quick",
+   "accent": "can't",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s09",
+   "hud": 0
+  },
+  {
+   "line": "So the town needed a translator.",
+   "instruct": "playful, quick",
+   "accent": "translator",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "crowd": {
+     "n": 14,
+     "do": [
+      "look_up"
+     ]
+    }
+   },
+   "id": "s10",
+   "hud": 0
+  },
+  {
+   "line": "Guess who.",
+   "instruct": "playful, quick",
+   "accent": "who",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0.2"
+   ],
+   "id": "s11",
+   "hud": 0
+  },
+  {
+   "line": "She cried. I said that means free pizza.",
+   "instruct": "playful, quick",
+   "accent": "pizza",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "FREE PIZZA!",
+      "at": [
+       5,
+       8,
+       5
+      ],
+      "w": 6,
+      "h": 2.2,
+      "bg": "#e8452a",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "id": "s12",
+   "hud": 0
+  },
+  {
+   "line": "She burped. That means no homework. Ever.",
+   "instruct": "playful, quick",
+   "accent": "homework",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.3"
+   ],
+   "id": "s13",
+   "hud": 0
+  },
+  {
+   "line": "She sneezed. New skate park downtown.",
+   "instruct": "playful, quick",
+   "accent": "skate",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "kid1",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "kid5",
+      "at": [
+       3,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true
+   },
+   "id": "s14",
+   "hud": 0
+  },
+  {
+   "line": "I was the most powerful kid in history.",
+   "instruct": "playful, quick",
+   "accent": "powerful",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0,
+      "scale": 1.4
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "angle": 0,
+    "money": true
+   },
+   "id": "s15",
+   "hud": 0
+  },
+  {
+   "line": "Until Brock noticed.",
+   "instruct": "playful, quick",
+   "accent": "Brock",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "low_push",
+    "angle": 0
+   },
+   "sfx": [
+    "record_stop@0.2"
+   ],
+   "id": "s16",
+   "hud": 0
+  },
+  {
+   "line": "He told everyone I was making it up.",
+   "instruct": "playful, quick",
+   "accent": "making",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       -3,
+       2,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "me",
+      "at": [
+       4,
+       2,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "crowd": {
+     "n": 14,
+     "do": [
+      "look_up"
+     ],
+     "face": "stern"
+    }
+   },
+   "id": "s17",
+   "hud": 0
+  },
+  {
+   "line": "So the town made a test. Live on TV.",
+   "instruct": "playful, quick",
+   "accent": "test",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "TRANSLATOR TEST",
+      "at": [
+       0,
+       8,
+       7
+      ],
+      "w": 8,
+      "h": 2.4,
+      "bg": "#ffd23a"
+     }
+    ]
+   },
+   "id": "s18",
+   "hud": 0
+  },
+  {
+   "line": "Brock held up a lollipop and a vegetable.",
+   "instruct": "playful, quick",
+   "accent": "vegetable",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s19",
+   "hud": 0
+  },
+  {
+   "line": "Which one does the mayor want?",
+   "instruct": "mocking",
+   "accent": "want",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s20",
+   "hud": 0
+  },
+  {
+   "line": "Easy. Every baby wants the lollipop.",
+   "instruct": "playful, quick",
+   "accent": "lollipop",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s21",
+   "hud": 0
+  },
+  {
+   "line": "She grabbed the broccoli.",
+   "instruct": "playful, quick",
+   "accent": "broccoli",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "record_stop@0.2"
+   ],
+   "id": "s22",
+   "hud": 0
+  },
+  {
+   "line": "The whole town gasped.",
+   "instruct": "playful, quick",
+   "accent": "gasped",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       10,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "pull",
+    "angle": 0,
+    "crowd": {
+     "n": 24,
+     "do": [
+      "shocked"
+     ],
+     "face": "shock"
+    }
+   },
+   "sfx": [
+    "crowd@0"
+   ],
+   "id": "s23",
+   "hud": 0
+  },
+  {
+   "line": "Then she looked at Brock and said her first word ever.",
+   "instruct": "slow, suspenseful",
+   "accent": "first",
+   "pause_after": 0.5,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s24",
+   "hud": 0
+  },
+  {
+   "line": "No.",
+   "instruct": "a baby-like squeak",
+   "accent": "No",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "hit@0"
+   ],
+   "id": "s25",
+   "hud": 0
+  },
+  {
+   "line": "Brock got banned from the skate park for life.",
+   "instruct": "playful, quick",
+   "accent": "banned",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "bully",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.3"
+   ],
+   "id": "s26",
+   "hud": 0
+  },
+  {
+   "line": "And me? I'm still her translator.",
+   "instruct": "playful, quick",
+   "accent": "translator",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s27",
+   "hud": 0
+  },
+  {
+   "line": "Today she cried. That means you follow for part four.",
+   "instruct": "cheeky sign-off",
+   "accent": "follow",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s28",
+   "hud": 0
+  }
+ ]
+}

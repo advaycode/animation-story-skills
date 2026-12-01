@@ -1,0 +1,11 @@
+{
+ "still": {
+  "day": "stylized low-poly 3D toy-town render, blocky toy characters with cube heads and simple painted faces, smooth matte plastic, soft warm global illumination, pastel colours, shallow depth of field, clean vertical composition",
+  "night": "stylized low-poly 3D toy-town render at night, blocky toy characters with cube heads and simple painted faces, matte plastic, cool blue moonlight and warm window glow, soft shadows, shallow depth of field, vertical composition",
+  "dark": "stylized 3D render, dark winter night, snow, deep green and charcoal palette, strong green rim light and volumetric green glow, high contrast, cinematic, shallow depth of field, vertical composition",
+  "memory": "stylized low-poly 3D toy render, warm golden memory light, soft focus, gentle vignette, blocky toy characters with simple painted faces, vertical composition"
+ },
+ "hero": "detailed stylized 3D character render, game-cinematic quality, heavy cloth and riveted metal, dramatic rim lighting, volumetric light, vertical composition",
+ "negative": "photorealistic, realistic human skin, pores, realistic human face, uncanny, deformed, extra limbs, extra fingers, bad anatomy, blurry, low quality, jpeg artifacts, watermark, logo, emblem, text, letters, subtitles, flickering, morphing, melting, camera movement, zoom, pan",
+ "negative_still": "photorealistic, realistic human skin, pores, realistic human face, uncanny, deformed, extra limbs, extra fingers, bad anatomy, blurry, low quality, jpeg artifacts, watermark, logo, emblem, text, letters, subtitles, flickering, morphing, melting, collage, border, frame, split screen"
+}

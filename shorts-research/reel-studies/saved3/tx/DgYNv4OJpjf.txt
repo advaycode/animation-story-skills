@@ -1,0 +1,25 @@
+[   0.0] Claude can now tell you when your best format is about to die.
+[   3.2] One account in our niche found a format that did 64 times its normal views, so it posted
+[   7.6] it again.
+[   8.6] 19 times normal.
+[   9.6] Then 10.
+[  10.6] Then 5.
+[  11.6] Then 1.8.
+[  12.6] 16 days.
+[  13.6] Start to finish.
+[  14.6] This is called format fatigue, and it's more important than you might think, because the
+[  16.3] format that made you is the one you'll keep repeating, right until it stops working.
+[  20.1] And in step 3, I'll show you the warning sign that showed up on the very first repeat.
+[  23.7] Claude catches it in 3 steps.
+[  25.2] It groups your posts by format.
+[  26.8] The hook.
+[  27.8] The length.
+[  28.8] The style.
+[  29.8] The views divided by your normal.
+[  31.3] Then it tracks each format over time.
+[  33.1] The warning sign?
+[  34.1] The first repeat did less than a third of the original.
+[  36.2] That's your cue to change the hook or the format before it dies.
+[  39.0] It reads your posts through the posi plugin.
+[  41.1] Comment format, and I'll send you the format check skill, the guide to set it up, and
+[  44.4] the posi plugin.

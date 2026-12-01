@@ -1,0 +1,1286 @@
+{
+ "id": "T01",
+ "series": "IN THIS TOWN",
+ "part": 1,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, every lie makes you shorter",
+ "hook_title": "IN THIS TOWN...|EVERY LIE = SHORTER",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "MY HEIGHT",
+  "unit": " CM"
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "playful bouncy cartoon comedy score, pizzicato strings, ukulele, marimba and whistling, light claps, cheeky kids TV adventure, upbeat 118 bpm, bright and funny, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s23"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, every lie shrinks you.",
+   "instruct": "excited, punchy, fast",
+   "accent": "shorter",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 2.6
+     },
+     {
+      "who": "kid1",
+      "at": [
+       -6,
+       -2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0,
+      "scale": 0.25
+     },
+     {
+      "who": "man2",
+      "at": [
+       5,
+       -3,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0,
+      "scale": 0.2
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true,
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 248,
+   "id": "s01"
+  },
+  {
+   "line": "One centimetre per lie. The weatherman said sunny. Now he's ankle high.",
+   "instruct": "playful, quick",
+   "accent": "ankle",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "talk",
+       "point"
+      ],
+      "turn": 0,
+      "scale": 0.3
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "WEATHER: SUNNY!",
+      "at": [
+       -5,
+       6,
+       5
+      ],
+      "w": 7,
+      "h": 2.2,
+      "bg": "#5ac8f0"
+     }
+    ]
+   },
+   "sfx": [
+    "pop@0.8"
+   ],
+   "hud": 248,
+   "id": "s02"
+  },
+  {
+   "line": "The car salesman lives in a shoebox.",
+   "instruct": "playful, quick",
+   "accent": "shoebox",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 0.18
+     }
+    ],
+    "frame": "medium",
+    "cam": "low_push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s03"
+  },
+  {
+   "line": "Grandma says she loves my cooking.",
+   "instruct": "playful, quick",
+   "accent": "loves",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "kitchen",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s04"
+  },
+  {
+   "line": "She's the size of a cat.",
+   "instruct": "playful, quick",
+   "accent": "cat",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "kitchen",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "nod"
+      ],
+      "turn": 0,
+      "scale": 0.22
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.2"
+   ],
+   "hud": 248,
+   "id": "s05"
+  },
+  {
+   "line": "And the mayor? He gives speeches standing on a pile of books.",
+   "instruct": "playful, quick",
+   "accent": "books",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "talk",
+       "arms_up@0.5"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "VOTE FOR ME!|(I NEVER LIE)",
+      "at": [
+       5,
+       8,
+       5
+      ],
+      "w": 7,
+      "h": 3
+     }
+    ]
+   },
+   "hud": 248,
+   "id": "s06"
+  },
+  {
+   "line": "But me? I've never told a single lie.",
+   "instruct": "playful, quick",
+   "accent": "never",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "full",
+    "cam": "tilt_up",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s07"
+  },
+  {
+   "line": "I'm twelve years old, and I'm taller than the school.",
+   "instruct": "playful, quick",
+   "accent": "school",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "school",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       30,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 3.2
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.5"
+   ],
+   "hud": 248,
+   "id": "s08"
+  },
+  {
+   "line": "I don't fit on the bus.",
+   "instruct": "playful, quick",
+   "accent": "bus",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "fx": []
+   },
+   "hud": 248,
+   "id": "s09"
+  },
+  {
+   "line": "At birthday parties, I sit outside and wave through the window.",
+   "instruct": "playful, quick",
+   "accent": "outside",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 1.6
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "balloons": true
+   },
+   "hud": 248,
+   "id": "s10"
+  },
+  {
+   "line": "Then the mayor made an announcement.",
+   "instruct": "playful, quick",
+   "accent": "announcement",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0"
+   ],
+   "hud": 248,
+   "id": "s11"
+  },
+  {
+   "line": "Someone stole the golden key to the town vault.",
+   "instruct": "playful, quick",
+   "accent": "golden",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "bank",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       -4,
+       4,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "mayor",
+      "at": [
+       3,
+       4,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "hit@0.1"
+   ],
+   "hud": 248,
+   "id": "s12"
+  },
+  {
+   "line": "Whoever finds it gets one wish.",
+   "instruct": "playful, quick",
+   "accent": "wish",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "medium",
+    "cam": "low_push",
+    "angle": 0,
+    "crowd": {
+     "n": 16,
+     "do": [
+      "cheer"
+     ],
+     "face": "shock"
+    }
+   },
+   "hud": 248,
+   "id": "s13"
+  },
+  {
+   "line": "Everyone looked for days.",
+   "instruct": "playful, quick",
+   "accent": "days",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "kid2",
+      "at": [
+       -4,
+       2,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "walk:-4,8"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man4",
+      "at": [
+       4,
+       4,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "walk:3,10"
+      ],
+      "turn": 0,
+      "scale": 0.4
+     }
+    ],
+    "frame": "wide",
+    "cam": "drift",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s14"
+  },
+  {
+   "line": "But when you're this tall, you can see everything.",
+   "instruct": "playful, quick",
+   "accent": "everything",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       10,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0,
+      "scale": 3.0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s15"
+  },
+  {
+   "line": "And I saw it. In the mayor's back pocket.",
+   "instruct": "hushed, then a gasp",
+   "accent": "pocket",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "idle"
+      ],
+      "turn": 180,
+      "scale": 0.12
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "ding@0.5"
+   ],
+   "hud": 248,
+   "id": "s16"
+  },
+  {
+   "line": "He saw me see it.",
+   "instruct": "playful, quick",
+   "accent": "saw",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "record_stop@0.3"
+   ],
+   "hud": 248,
+   "id": "s17"
+  },
+  {
+   "line": "Kid, he whispered. Say you found it in the park.",
+   "instruct": "sly whisper",
+   "accent": "park",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "point"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s18"
+  },
+  {
+   "line": "One little lie, and I'll make you normal size.",
+   "instruct": "playful, quick",
+   "accent": "normal",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "talk"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "money": true
+   },
+   "hud": 248,
+   "id": "s19"
+  },
+  {
+   "line": "Normal size. No more sitting outside.",
+   "instruct": "dreamy, slower",
+   "accent": "Normal",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "look_down"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s20"
+  },
+  {
+   "line": "The whole town was watching. Live on TV.",
+   "instruct": "playful, quick",
+   "accent": "TV",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       10,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "wide",
+    "cam": "drift",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "LIVE",
+      "at": [
+       10,
+       4,
+       6
+      ],
+      "w": 4,
+      "h": 1.6,
+      "bg": "#e8452a",
+      "fg": "#ffffff"
+     }
+    ],
+    "crowd": {
+     "n": 22,
+     "do": [
+      "look_up"
+     ],
+     "face": "neutral"
+    }
+   },
+   "hud": 248,
+   "id": "s21"
+  },
+  {
+   "line": "I took a deep breath and said:",
+   "instruct": "playful, quick",
+   "accent": "breath",
+   "pause_after": 0.5,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "idle"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s22"
+  },
+  {
+   "line": "It's in his back pocket.",
+   "instruct": "firm, loud, proud",
+   "accent": "pocket",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0,
+      "scale": 2.4
+     }
+    ],
+    "frame": "medium",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "hit@0.2"
+   ],
+   "hud": 248,
+   "id": "s23"
+  },
+  {
+   "line": "That's a lie! the mayor screamed.",
+   "instruct": "mocking scream",
+   "accent": "lie",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0,
+      "scale": 0.12
+     }
+    ],
+    "frame": "close",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s24"
+  },
+  {
+   "line": "And he shrank to the size of a pea.",
+   "instruct": "playful, quick",
+   "accent": "pea",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0,
+      "scale": 0.03
+     }
+    ],
+    "frame": "ecu",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "boing@0.1"
+   ],
+   "hud": 248,
+   "id": "s25"
+  },
+  {
+   "line": "After that, people got scared of lying.",
+   "instruct": "playful, quick",
+   "accent": "scared",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -4,
+       2,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "woman1",
+      "at": [
+       4,
+       2,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "nod"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s26"
+  },
+  {
+   "line": "The weatherman said, honestly, I have no idea.",
+   "instruct": "playful, quick",
+   "accent": "idea",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "neutral",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0,
+      "scale": 0.6
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "hud": 248,
+   "id": "s27"
+  },
+  {
+   "line": "Grandma said my cooking is terrible.",
+   "instruct": "playful, quick",
+   "accent": "terrible",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "kitchen",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "granny",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "talk"
+      ],
+      "turn": 0,
+      "scale": 0.7
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "pop@0.6"
+   ],
+   "hud": 248,
+   "id": "s28"
+  },
+  {
+   "line": "Week by week, everyone grew back.",
+   "instruct": "playful, quick",
+   "accent": "grew",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -5,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "granny",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man3",
+      "at": [
+       5,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "cheer"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true
+   },
+   "hud": 248,
+   "id": "s29"
+  },
+  {
+   "line": "Then they kept growing. Truth makes you taller.",
+   "instruct": "playful, quick",
+   "accent": "taller",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -6,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 2.8
+     },
+     {
+      "who": "granny",
+      "at": [
+       6,
+       6,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 2.6
+     }
+    ],
+    "frame": "wide",
+    "cam": "tilt_up",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.3"
+   ],
+   "hud": 248,
+   "id": "s30"
+  },
+  {
+   "line": "So now everyone in town is a giant.",
+   "instruct": "playful, quick",
+   "accent": "giant",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man2",
+      "at": [
+       -8,
+       12,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 3.4
+     },
+     {
+      "who": "woman2",
+      "at": [
+       8,
+       12,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0,
+      "scale": 3.2
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "crowd": {
+     "n": 0
+    }
+   },
+   "hud": 248,
+   "id": "s31"
+  },
+  {
+   "line": "And for the first time in my life, I'm the short one.",
+   "instruct": "deadpan, comic",
+   "accent": "short",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "street_shop",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "low_push",
+    "angle": 0
+   },
+   "hud": 148,
+   "id": "s32"
+  },
+  {
+   "line": "Comment the rule for our next town.",
+   "instruct": "cheerful sign-off",
+   "accent": "rule",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "me",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s33",
+   "hud": 148
+  }
+ ]
+}

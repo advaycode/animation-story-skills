@@ -1,0 +1,8 @@
+video   1276x718 25.0fps 77.9s
+shots   {'count': 44, 'mean_shot_s': 1.77, 'shortest_s': 0.64, 'longest_s': 5.16, 'mean_shot_beats': 2.8}
+look    {'low_key_shots': 0.02, 'moving_camera_shots': 0.93, 'mean_brightness': 0.229, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   95.7 bpm, first beat 0.07s, noise floor -16.2 dB, phase_inverted=False
+best 30s windows: [25.17, 22.57, 20.11, 17.6, 27.63]
+peak candidates (build → hit): [(1.86, 'drop'), (24.57, 'lift'), (48.48, 'lift')]
+motion  on ones (23.9 drawings/s), tension peaks at [17.25, 35.375, 45.625]
+wrote research/styles/ig-bcstudio-spidey-xmen\report.json

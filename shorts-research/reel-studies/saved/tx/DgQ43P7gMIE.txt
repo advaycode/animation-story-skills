@@ -1,0 +1,25 @@
+[   0.0] Same prompt, same Claude, only one difference,
+[   3.1] and you'll see it in three seconds.
+[   4.8] The prompt was, make a 20-second video,
+[   7.4] why is the sky blue?
+[   8.8] Left is what most people get
+[  10.4] when they ask Claude for a video,
+[  12.0] a neat diagram with captions.
+[  13.7] Clean, but nobody stops scrolling for it.
+[  16.5] Right is the same Claude and the same sentence,
+[  19.5] but this time it knew a style
+[  21.1] that already got millions of views.
+[  23.1] Look at the light, look at how the camera moves,
+[  25.5] look at the depth behind everything.
+[  27.2] The AI isn't the difference.
+[  28.9] What you give it is.
+[  30.2] A style is everything a good animator knows.
+[  32.8] The colors, how the camera moves,
+[  34.9] how fast to cut, where every sound goes.
+[  37.5] One tool gives Claude 64 of those
+[  40.2] and every new one we add.
+[  41.7] I'll tell you which at the end.
+[  42.7] So be honest, left or right?
+[  44.8] Comment it.
+[  45.6] If it's right, the tool is called Criago.
+[  47.7] Comment Criago and I'll send it to you.

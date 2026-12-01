@@ -65,3 +65,12 @@ motion-graphics engine that `film-knowledge` was written for is a separate libra
 
 No licence has been chosen yet, so all rights are reserved for now. Items marked **(original)** in
 `skills/film-knowledge` are the author's own story and visual devices.
+
+## Shorts studio (blocky 3D series kit, added 1 Dec 2026)
+
+| Folder | What it is |
+|---|---|
+| [`shorts-kit`](shorts-kit) | **The renderer for the vertical Shorts series.** It turns a `story.json` into a finished video: local voice, timing, music, Blender stage director (`kit/stage.py`, `kit/town.py`, `kit/sim.py`), finish (`kit/post.py`, `kit/sim_post.py`) and mix. It includes the series generators (`series/`), the story files (`shorts/`), the run, queue, progress and resume scripts, and `setup/SETUP.ps1`. Copy `config.example.json` to `config.json` with your machine's paths. |
+| [`skills/shorts-*`](skills) | The Claude Code skills for the studio. Start with `shorts-studio`; then `shorts-kit`, `shorts-series`, `shorts-hooks-and-story`, `shorts-style-library`, `shorts-new-style-pack`, `shorts-partner-handoff`, and every look/series variant (`shorts-variant-t-in-this-town`, `-w-sim-whatif`, `v1`-`v10`). |
+| [`kit-specs/2026-11-30`](kit-specs/2026-11-30) | **The build specs for the next kits.** Start with `SHIPPING_OVERVIEW.md`, then `README.md`. They cover: shared engine upgrades (acting, faces/lip-sync, camera, captions/overlays, sound, QA); TOWN 2.0 with the **In This Town script bible** (`01b`); PALS (ASMR-first creature dramas); DOUBLE IT; YOU DECIDE; the render contract; and `kit_patch/` (overlay fixes). The reference videos are not in git; they come in the partner zip. |
+| [`shorts-research`](shorts-research) | The research behind it: reports, deep-research notes (formats, local models, storytelling, audio, animation, town trends) and reel studies (metadata, transcripts, cut/sound measurements and the scripts that measure them). Downloaded videos are not included. |

@@ -1,0 +1,146 @@
+{
+ "ref/town/elii.rbl_7713137884517109006.mp4": {
+  "dur": 313.6,
+  "cuts": 166,
+  "sec_per_shot": 1.88,
+  "first_cut": 2.166667
+ },
+ "ref/town/goopie.yt_7711730651443105063.mp4": {
+  "dur": 120.0,
+  "cuts": 73,
+  "sec_per_shot": 1.62,
+  "first_cut": 3.066667
+ },
+ "ref/town/goopie.yt_7712214019691662631.mp4": {
+  "dur": 115.8,
+  "cuts": 40,
+  "sec_per_shot": 2.82,
+  "first_cut": 3.533333
+ },
+ "ref/town/herrorbit_7710619102678764833.mp4": {
+  "dur": 125.7,
+  "cuts": 54,
+  "sec_per_shot": 2.29,
+  "first_cut": 3.866667
+ },
+ "ref/town/jexario_7711472675046034721.mp4": {
+  "dur": 118.3,
+  "cuts": 47,
+  "sec_per_shot": 2.46,
+  "first_cut": 1.533333
+ },
+ "ref/town/jexario_7713613867498130721.mp4": {
+  "dur": 137.6,
+  "cuts": 24,
+  "sec_per_shot": 5.51,
+  "first_cut": 1.766667
+ },
+ "ref/town/neyroblox23_7713636208269675806.mp4": {
+  "dur": 96.8,
+  "cuts": 33,
+  "sec_per_shot": 2.85,
+  "first_cut": 5.466667
+ },
+ "ref/town/pininas8up_7709944392798244110.mp4": {
+  "dur": 48.3,
+  "cuts": 10,
+  "sec_per_shot": 4.39,
+  "first_cut": 0.1
+ },
+ "ref/town/synelite1_7710291075755216160.mp4": {
+  "dur": 66.4,
+  "cuts": 55,
+  "sec_per_shot": 1.19,
+  "first_cut": 0.666667
+ },
+ "ref/town/whatifstoriess__7711096736927845664.mp4": {
+  "dur": 134.8,
+  "cuts": 82,
+  "sec_per_shot": 1.62,
+  "first_cut": 2.633333
+ },
+ "ref/town/zaylento.yt_7712875729075162407.mp4": {
+  "dur": 143.9,
+  "cuts": 61,
+  "sec_per_shot": 2.32,
+  "first_cut": 1.233333
+ },
+ "ref/town/zaylento.yt_7713213344471076129.mp4": {
+  "dur": 142.9,
+  "cuts": 68,
+  "sec_per_shot": 2.07,
+  "first_cut": 1.1
+ },
+ "ref/whatif/curiousbrainbits_7709524727110323477.mp4": {
+  "dur": 36.0,
+  "cuts": 1,
+  "sec_per_shot": 18.02,
+  "first_cut": 9.3
+ },
+ "ref/whatif/ifinity3d_7697688945232039201.mp4": {
+  "dur": 60.0,
+  "cuts": 0,
+  "sec_per_shot": 60.0,
+  "first_cut": null
+ },
+ "ref/whatif/man_ia_c_7693305573487562016.mp4": {
+  "dur": 80.0,
+  "cuts": 2,
+  "sec_per_shot": 26.67,
+  "first_cut": 55.266667
+ },
+ "ref/whatif/man_ia_c_7693494009494342945.mp4": {
+  "dur": 80.0,
+  "cuts": 3,
+  "sec_per_shot": 20.0,
+  "first_cut": 8.0
+ },
+ "ref/whatif/mindblown.labor_7699546375121390880.mp4": {
+  "dur": 76.0,
+  "cuts": 14,
+  "sec_per_shot": 5.07,
+  "first_cut": 3.0
+ },
+ "ref/whatif/oytunjfqayi_7703743260660911374.mp4": {
+  "dur": 201.4,
+  "cuts": 27,
+  "sec_per_shot": 7.19,
+  "first_cut": 1.4
+ },
+ "ref/whatif/simplysimulated_7695317174335868173.mp4": {
+  "dur": 76.0,
+  "cuts": 10,
+  "sec_per_shot": 6.91,
+  "first_cut": 16.0
+ },
+ "ref/whatif/simulator_universe_7705178791638813965.mp4": {
+  "dur": 71.5,
+  "cuts": 2,
+  "sec_per_shot": 23.84,
+  "first_cut": 5.066667
+ },
+ "ref/whatif/thecreator18089_7699588596184927521.mp4": {
+  "dur": 150.1,
+  "cuts": 18,
+  "sec_per_shot": 7.9,
+  "first_cut": 7.833333
+ },
+ "ref/whatif/what_if_space_7696540696928439585.mp4": {
+  "dur": 85.6,
+  "cuts": 6,
+  "sec_per_shot": 12.22,
+  "first_cut": 2.9
+ },
+ "ref/whatif/whatifimpact_7706560285624028438.mp4": {
+  "dur": 80.0,
+  "cuts": 1,
+  "sec_per_shot": 40.0,
+  "first_cut": 28.1
+ },
+ "ref/whatif/whatifimpact_7708064177507585302.mp4": {
+  "dur": 80.0,
+  "cuts": 4,
+  "sec_per_shot": 16.0,
+  "first_cut": 33.266667
+ }
+}

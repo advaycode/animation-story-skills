@@ -1,0 +1,61 @@
+[   0.0] In this town, every clock skips exactly one minute at 11.59 p.m.
+[   4.0] Nobody knows why.
+[   5.0] Every night, clocks jump straight from 11.59 to 12.01.
+[   8.5] The locals have learned to live with it, but everyone follows one strange rule.
+[  12.0] Never look outside during the missing minute.
+[  14.0] I thought it was ridiculous, until one night, when I saw someone standing outside my bedroom window.
+[  18.0] It was a little girl, probably around seven years old.
+[  20.5] She was completely still, staring directly at me.
+[  23.0] Something about her face felt familiar, but I couldn't figure out why.
+[  26.0] I immediately checked my clock, 11.59.
+[  28.5] I blinked, and suddenly it was 12.01.
+[  30.5] The girl was gone.
+[  31.5] The following night, I saw her again.
+[  33.5] This time, she was standing at the end of my driveway.
+[  35.5] I opened the front door and called out to her, but she didn't move.
+[  38.5] Instead, she slowly raised her hand and pointed toward the old house across the street.
+[  41.5] She disappeared.
+[  42.5] So I decided to investigate the house that night.
+[  44.5] It had been abandoned for years, but something about it seemed strangely familiar.
+[  48.5] Inside, I found an old grandfather clock standing against the wall.
+[  51.5] But something was wrong.
+[  52.5] The grandfather clock wasn't showing 12.01.
+[  54.5] It was showing 12 o'clock, the missing minute.
+[  57.5] Its pendulum was still swinging, even though every other clock in town had already moved forward.
+[  61.5] I stepped closer, trying to understand what I was looking at.
+[  63.5] Nearby, I found an old music box sitting on a dusty table.
+[  66.5] I wound it up, and it started playing a melody I somehow recognized.
+[  69.5] Suddenly, I heard a little girl's voice behind me.
+[  72.5] You still remember?
+[  73.5] I turned around.
+[  74.5] There she was.
+[  75.5] I asked her who she was and why she kept following me.
+[  77.5] She just smiled and said,
+[  78.5] You promised you'd never forget.
+[  80.5] Before I could respond, I heard another voice coming from behind the staircase.
+[  83.5] A little boy stepped out.
+[  84.5] Do you still remember us?
+[  85.5] I backed away, completely confused.
+[  87.5] Then more children began appearing from the hallways.
+[  89.5] Some were sitting on the stairs, while others stood quietly beside the walls.
+[  93.5] One of them finally spoke.
+[  94.5] In here, it's always 12.
+[  96.5] I looked back at the grandfather clock.
+[  97.5] Why are you all here?
+[  98.5] A little girl looked down before answering.
+[ 100.5] This is the only place where forgotten children can still exist.
+[ 103.5] Another child stepped forward.
+[ 104.5] You're the only one who can still remember us.
+[ 106.5] I didn't understand what they meant,
+[ 108.5] until an old photograph had slipped out from behind the music box and landed on the floor.
+[ 112.5] I picked it up.
+[ 113.5] I wrote a group of children standing together in front of the very same house.
+[ 116.5] And standing right in the middle was me.
+[ 118.5] I looked younger, maybe 6 or 7 years old.
+[ 120.5] Beside me was the little girl from my window.
+[ 122.5] Suddenly, memories came rushing back.
+[ 124.5] The games we played.
+[ 125.5] The music box.
+[ 126.5] The promises I made.
+[ 127.5] She wasn't a stranger.
+[ 128.5] She was my little sister.

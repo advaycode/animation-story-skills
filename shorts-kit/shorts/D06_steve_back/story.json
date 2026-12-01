@@ -1,0 +1,484 @@
+{
+ "id": "D06",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 6,
+ "parts": 10,
+ "title": "Why is Steve Rogers back?",
+ "hook_title": "HE RETIRED IN 2019.|SO WHY IS HE BACK?",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "nostalgic 1940s big-band brass motif turning into dark suspense strings, mystery, instrumental, no vocals",
+  "bpm": 114,
+  "key": "F minor",
+  "lifts": [
+   "s05",
+   "s09"
+  ],
+  "drop_out": [
+   "s13"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Steve Rogers retired in 2019. So why is he in the Doomsday trailer?",
+   "instruct": "curious, intrigued",
+   "accent": "why",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "look_up@0.6"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "STEVE ROGERS",
+   "id": "s01",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "Clue one. In Endgame, Steve went back in time to live his life with Peggy.",
+   "instruct": "warm, nostalgic",
+   "accent": "Peggy",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "memory",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       -1.2,
+       0
+      ],
+      "face": "smile",
+      "turn": 30,
+      "do": [
+       "dance"
+      ]
+     },
+     {
+      "who": "peggy",
+      "at": [
+       1.2,
+       0.3
+      ],
+      "face": "smile",
+      "turn": -30,
+      "do": [
+       "dance"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "orbit",
+    "fx": []
+   },
+   "tag": "CLUE 1",
+   "id": "s02",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "He grew old there, then handed his shield to Sam.",
+   "instruct": "bittersweet",
+   "accent": "shield",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "plaza",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "steve_old",
+      "at": [
+       -1.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 25,
+      "do": [
+       "point@0.4"
+      ]
+     },
+     {
+      "who": "sam",
+      "at": [
+       1.4,
+       0.4
+      ],
+      "face": "worried",
+      "turn": -25,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s03",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "And Sam has carried that shield ever since.",
+   "instruct": "respectful",
+   "accent": "shield",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "plaza",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "sam",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "arms_cross"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": []
+   },
+   "tag": "SAM WILSON",
+   "id": "s04",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "That means there's a whole other timeline where Steve lived an entire life.",
+   "instruct": "thoughtful",
+   "accent": "timeline",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "end_of_time",
+    "mood": "cosmic",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       0,
+       2
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "pull",
+    "fx": [
+     "timeline_tree"
+    ]
+   },
+   "id": "s05",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "Clue two. The first teaser shows Steve back home, holding a baby.",
+   "instruct": "softer, a reveal",
+   "accent": "baby",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nursery",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       1.6,
+       2.5
+      ],
+      "face": "smile",
+      "turn": -30,
+      "do": [
+       "look_down@0.3"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": [
+     "baby@0,3.4,2.2"
+    ]
+   },
+   "tag": "CLUE 2",
+   "id": "s06",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "Steve has a family now. Something to lose.",
+   "instruct": "quiet, weight on 'lose'",
+   "accent": "lose",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nursery",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "face@0.5"
+      ],
+      "face_b": "worried"
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s07",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "Clue three. Doctor Doom.",
+   "instruct": "cold, a beat after 'three'",
+   "accent": "Doom",
+   "pause_after": 0.25,
+   "scene": "doom_turn",
+   "tag": "CLUE 3",
+   "sfx": [
+    "hit@0.1"
+   ],
+   "id": "s08",
+   "hud": 63
+  },
+  {
+   "line": "The big fan theory? Doom takes Steve's family to build his new world.",
+   "instruct": "conspiratorial",
+   "accent": "family",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "castle_hall",
+    "mood": "dark",
+    "cast": [
+     {
+      "who": "doom",
+      "at": [
+       0,
+       2.6
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "glow_hands@0.4"
+      ],
+      "eyes": 22
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": [
+     "holo_table@0,-1.2"
+    ]
+   },
+   "tag": "FAN THEORY",
+   "id": "s09",
+   "hud": 63,
+   "sfx": []
+  },
+  {
+   "line": "And a Steve Rogers with nothing left to lose is the most dangerous man alive.",
+   "instruct": "rising, intense",
+   "accent": "dangerous",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "cap_steve",
+      "at": [
+       0,
+       0
+      ],
+      "face": "angry",
+      "turn": 0,
+      "do": [
+       "walk:0,-2"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": [
+     "embers"
+    ]
+   },
+   "hud": 58,
+   "id": "s10",
+   "sfx": []
+  },
+  {
+   "line": "Doom versus Captain America isn't a fistfight. It's a war of wills.",
+   "instruct": "intense",
+   "accent": "wills",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "cap_steve",
+      "at": [
+       -1.8,
+       0
+      ],
+      "face": "angry",
+      "turn": 25,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "doom",
+      "at": [
+       1.8,
+       1
+      ],
+      "face": "neutral",
+      "turn": -25,
+      "do": [
+       "idle"
+      ],
+      "eyes": 25
+     }
+    ],
+    "frame": "full",
+    "cam": "orbit",
+    "fx": [
+     "embers"
+    ]
+   },
+   "id": "s11",
+   "hud": 58,
+   "sfx": []
+  },
+  {
+   "line": "But to get here, someone had to bring him across universes. And in the trailer, it's the Fantastic Four.",
+   "instruct": "cliffhanger",
+   "accent": "Fantastic",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "retro_city",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "reed",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "sue",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "johnny",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "ben",
+      "at": [
+       2.8,
+       0.5
+      ],
+      "face": "neutral",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "hud": 55,
+   "id": "s12",
+   "sfx": []
+  },
+  {
+   "line": "Part seven: the family Doom is hunting.",
+   "instruct": "low, a promise",
+   "accent": "hunting",
+   "pause_after": 1.0,
+   "scene": "card_secretwars",
+   "card": "NEXT: PART 7|THE FANTASTIC FOUR",
+   "id": "s13",
+   "hud": 55,
+   "sfx": []
+  }
+ ]
+}

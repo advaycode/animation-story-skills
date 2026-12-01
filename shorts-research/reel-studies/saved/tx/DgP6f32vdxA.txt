@@ -1,0 +1,27 @@
+[   0.0] These are the 25 best cloud code plugins on GitHub right now
+[   2.8] that make your cloud 10 times better
+[   4.3] and they're all completely free.
+[   5.6] The first is Ponytail,
+[   6.6] which optimizes your cloud code's output,
+[   8.4] cutting down on usage by over 50%
+[  10.3] without losing any accuracy at all.
+[  12.0] The second is Unslop,
+[  13.2] which turns your ugly vibe-coded apps
+[  15.1] into something that looks like real designers made it.
+[  17.2] The third is Google's Elephant Goldfish model,
+[  19.3] which stops your AI from writing buggy, sloppy code,
+[  22.0] and Google's own engineers
+[  23.1] already use it literally every day.
+[  24.7] The fourth is Agent Reach,
+[  25.8] which lets you scrape anything off the internet,
+[  27.7] even gated platforms like LinkedIn,
+[  29.5] Instagram, X, and Reddit without paying a cent.
+[  32.2] And finally, there's Cloud Code Setup,
+[  34.0] which is an official anthropic plugin
+[  35.4] that scans your entire code base
+[  36.8] and recommends the best hooks, skills, sub-agents,
+[  39.6] and MCP servers that fit your project,
+[  41.5] and it removes all the rest of the useless stuff.
+[  43.4] There are 20 more that I couldn't fit in here,
+[  44.7] so if you guys want the full list,
+[  46.0] comment Claude down below and I'll send it to you.

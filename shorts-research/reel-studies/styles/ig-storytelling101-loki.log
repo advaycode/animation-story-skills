@@ -1,0 +1,9 @@
+video   720x1280 30.0fps 68.4s
+shots   {'count': 48, 'mean_shot_s': 1.42, 'shortest_s': 0.1, 'longest_s': 4.1, 'mean_shot_beats': 2.2}
+look    {'low_key_shots': 0.12, 'moving_camera_shots': 0.96, 'mean_brightness': 0.444, 'camera_kinds': ['move_down', 'move_left', 'move_right', 'move_up', 'pull_out', 'push_in', 'roll/orbit', 'static']}
+audio   92.29 bpm, first beat 0.163s, noise floor -18.8 dB, phase_inverted=False
+best 30s windows: [0.16, 2.88, 5.48, 7.92, 10.77]
+peak candidates (build → hit): [(10.77, 'lift'), (29.4, 'lift'), (38.85, 'lift')]
+motion  on ones (23.7 drawings/s), tension peaks at [19.083, 32.125, 62.5]
+flash frames: [16.5, 50.83, 54.17]
+wrote research/styles/ig-storytelling101-loki\report.json

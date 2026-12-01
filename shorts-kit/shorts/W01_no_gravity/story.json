@@ -1,0 +1,549 @@
+{
+ "id": "W01",
+ "series": "SIMULATED",
+ "part": 1,
+ "parts": 6,
+ "min_sec": 61.5,
+ "title": "What if gravity vanished for 10 seconds?",
+ "hook_title": "WHAT IF GRAVITY|VANISHED?",
+ "hook_sec": 2.2,
+ "look": "sim (cinematic what-if simulation, wordless)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.0,
+ "voice": {
+  "engine": "none"
+ },
+ "mix": {
+  "bed_db": 0,
+  "duck_db": 0,
+  "fx_db": 7
+ },
+ "hud": {
+  "type": "countdown",
+  "label": "Gravity returns in"
+ },
+ "tags": "#whatif #simulation #science #animation #3danimation #physics #fyp #shorts #reels",
+ "endcard": {
+  "q": "What if gravity vanished for 10 seconds?",
+  "accent": "gravity",
+  "ask": "What should we simulate next?"
+ },
+ "music": {
+  "caption": "dark cinematic documentary score, deep sub-bass pulses, slow swelling strings, ticking percussion, tension rising, heartbeat-like low drum, epic but restrained, 96 bpm, instrumental, no vocals",
+  "bpm": 96,
+  "key": "D minor",
+  "lifts": [
+   "s10",
+   "s14"
+  ],
+  "drop_out": [
+   "s15"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Cars, people, coffee cups. All drifting into the sky.",
+   "instruct": "",
+   "accent": "sky",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "crane",
+    "cast": [
+     {
+      "crowd": 30,
+      "do": [
+       "float:6"
+      ]
+     }
+    ],
+    "fx": [
+     "float_all@0.0",
+     "debris"
+    ]
+   },
+   "sfx": [
+    "boom@0",
+    "whoosh@0"
+   ],
+   "id": "s01"
+  },
+  {
+   "line": "Ten seconds earlier. Noon. A normal street.",
+   "instruct": "",
+   "accent": "normal",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "noon",
+    "frame": "full",
+    "cam": "push",
+    "angle": 200,
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "walk:0,5"
+      ]
+     },
+     {
+      "crowd": 14,
+      "do": [
+       "walk"
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    "crowd@0"
+   ],
+   "place": "Noon. Downtown.",
+   "id": "s02"
+  },
+  {
+   "line": "Then gravity switches off.",
+   "instruct": "",
+   "accent": "off",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "medium",
+    "cam": "static",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 10.0,
+   "sfx": [
+    "hit_low@0",
+    "heartbeat@0.6"
+   ],
+   "flash": "white",
+   "id": "s03"
+  },
+  {
+   "line": "At first, almost nothing happens.",
+   "instruct": "",
+   "accent": "nothing",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "full",
+    "cam": "drift",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "float:0.15"
+      ]
+     }
+    ]
+   },
+   "hud": 9.4,
+   "id": "s04"
+  },
+  {
+   "line": "You just stop being pressed into the ground.",
+   "instruct": "",
+   "accent": "pressed",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "noon",
+    "frame": "close",
+    "cam": "push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "float:0.2"
+      ]
+     }
+    ]
+   },
+   "hud": 8.8,
+   "id": "s05"
+  },
+  {
+   "line": "Then you take one step. And you keep going up.",
+   "instruct": "",
+   "accent": "up",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "full",
+    "cam": "crane",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "float:2.5"
+      ]
+     }
+    ]
+   },
+   "hud": 8.0,
+   "sfx": [
+    "whoosh@0.3"
+   ],
+   "id": "s06"
+  },
+  {
+   "line": "Nothing pulls you back down.",
+   "instruct": "",
+   "accent": "Nothing",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "medium",
+    "cam": "orbit",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "float:1.5",
+       "panic@0.4"
+      ],
+      "z": 2.5
+     }
+    ]
+   },
+   "hud": 7.1,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s07"
+  },
+  {
+   "line": "Every jump, every bump, every braking car sends something up.",
+   "instruct": "",
+   "accent": "up",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "push",
+    "cast": [
+     {
+      "crowd": 26,
+      "do": [
+       "float:3"
+      ]
+     }
+    ],
+    "fx": [
+     "float_all@0.1"
+    ]
+   },
+   "hud": 6.2,
+   "id": "s08"
+  },
+  {
+   "line": "A jogger is three metres up, still running on nothing.",
+   "instruct": "",
+   "accent": "nothing",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "street",
+    "time": "noon",
+    "frame": "full",
+    "cam": "orbit",
+    "cast": [
+     {
+      "who": "jogger",
+      "at": [
+       0,
+       0
+      ],
+      "outfit": "red",
+      "hair": "#c8a860",
+      "do": [
+       "run:0,4",
+       "float:3"
+      ]
+     }
+    ]
+   },
+   "hud": 5.3,
+   "id": "s09"
+  },
+  {
+   "line": "In the park, benches and picnics lift like slow balloons.",
+   "instruct": "",
+   "accent": "balloons",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "park",
+    "time": "noon",
+    "frame": "wide",
+    "cam": "drift",
+    "cast": [
+     {
+      "crowd": 16,
+      "area": [
+       24,
+       30
+      ],
+      "do": [
+       "float:4"
+      ]
+     }
+    ],
+    "fx": [
+     "float_all@0.05"
+    ]
+   },
+   "hud": 4.4,
+   "id": "s10"
+  },
+  {
+   "line": "You look down.",
+   "instruct": "",
+   "accent": "down",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "top",
+    "cam": "push",
+    "cast": [
+     {
+      "crowd": 20,
+      "do": [
+       "idle"
+      ]
+     }
+    ]
+   },
+   "hud": 3.6,
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s11"
+  },
+  {
+   "line": "Eleven metres. Two seconds left.",
+   "instruct": "",
+   "accent": "Eleven",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "noon",
+    "frame": "medium",
+    "angle": 160,
+    "cam": "handheld",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "panic"
+      ],
+      "z": 11
+     }
+    ]
+   },
+   "hud": 2.0,
+   "sfx": [
+    "riser@0"
+   ],
+   "id": "s12"
+  },
+  {
+   "line": "Gravity comes back.",
+   "instruct": "",
+   "accent": "back",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "wide",
+    "cam": "static",
+    "shake": "0.05",
+    "cast": [
+     {
+      "crowd": 20,
+      "do": [
+       "fall"
+      ]
+     }
+    ],
+    "fx": [
+     "debris"
+    ]
+   },
+   "hud": 0.0,
+   "sfx": [
+    "boom@0"
+   ],
+   "flash": "white",
+   "id": "s13"
+  },
+  {
+   "line": "You hit the ground at 53 km/h. Like being hit by a car.",
+   "instruct": "",
+   "accent": "car",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "full",
+    "cam": "low_push",
+    "cast": [
+     {
+      "who": "you",
+      "outfit": "navy",
+      "hair": "#2a2018",
+      "at": [
+       0,
+       0
+      ],
+      "do": [
+       "fall"
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    "hit@0.2"
+   ],
+   "stat": "53 KM/H|YOUR SPEED WHEN YOU LAND",
+   "id": "s14"
+  },
+  {
+   "line": "And so does everyone who took a step. Billions of people.",
+   "instruct": "",
+   "accent": "Billions",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "overcast",
+    "frame": "aerial",
+    "cam": "pull",
+    "cast": [
+     {
+      "crowd": 40,
+      "area": [
+       30,
+       60
+      ],
+      "do": [
+       "lie"
+      ]
+     }
+    ],
+    "fx": [
+     "debris",
+     "dust"
+    ]
+   },
+   "id": "s15"
+  },
+  {
+   "line": "Ten seconds without gravity doesn't throw us into space.",
+   "instruct": "",
+   "accent": "space",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "dusk",
+    "frame": "epic",
+    "cam": "crane"
+   },
+   "id": "s16"
+  },
+  {
+   "line": "It drops all of us at once.",
+   "instruct": "",
+   "accent": "drops",
+   "pause_after": 0.0,
+   "sim": {
+    "set": "city",
+    "time": "dusk",
+    "frame": "aerial",
+    "cam": "spin_down",
+    "cast": [
+     {
+      "crowd": 30,
+      "do": [
+       "lie"
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    "drone_low@0"
+   ],
+   "id": "s17"
+  },
+  {
+   "line": "",
+   "instruct": "",
+   "accent": "",
+   "pause_after": 0.0,
+   "endcard": true,
+   "hold": 4.5,
+   "sfx": [
+    "swell@0"
+   ],
+   "id": "s18"
+  }
+ ]
+}

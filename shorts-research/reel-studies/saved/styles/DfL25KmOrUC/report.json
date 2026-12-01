@@ -1,0 +1,123 @@
+{
+ "source": "source.mp4",
+ "input": "dl/DfL25KmOrUC.mp4",
+ "video": {
+  "duration": 7.105306,
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "has_audio": true,
+  "channels": 2
+ },
+ "crop": {
+  "w": 720,
+  "h": 388,
+  "x": 0,
+  "y": 460,
+  "note": "moving picture band between static UI (phone screen recording)"
+ },
+ "analysed": "proxy.mp4",
+ "shots": [],
+ "pacing": {
+  "count": 0,
+  "mean_shot_s": null,
+  "shortest_s": null,
+  "longest_s": null
+ },
+ "audio": {
+  "present": true,
+  "silent": false,
+  "levels_db": {
+   "L": -14.9,
+   "R": -15.2,
+   "mono": -15.1
+  },
+  "phase_inverted": false,
+  "noise_floor_db": -24.2,
+  "bpm": 143.55,
+  "beat_seconds": 0.418,
+  "first_beat": 0.093,
+  "beats": [
+   0.093,
+   0.464,
+   0.859,
+   1.324,
+   1.718,
+   2.159,
+   2.577,
+   3.019,
+   3.46,
+   3.878,
+   4.296,
+   4.714,
+   5.155,
+   5.573,
+   6.014,
+   6.432
+  ],
+  "best_30s_starts": [],
+  "peak_candidates": [
+   {
+    "t": 2.58,
+    "rise": 1.13,
+    "level_after": 0.5,
+    "kind": "lift"
+   }
+  ],
+  "quality_warning": null
+ },
+ "shot_details": [
+  {
+   "shot": 1,
+   "start": 0.0,
+   "end": 7.11,
+   "camera": {
+    "pan_x": -0.001,
+    "tilt_y": 0.001,
+    "zoom": 0.0173,
+    "rotate": -0.0282,
+    "kind": [
+     "push_in",
+     "roll/orbit"
+    ],
+    "speed": 0.028,
+    "pace": "slow"
+   },
+   "look": {
+    "brightness": 0.556,
+    "contrast": 0.208,
+    "dark_ratio": 0.009,
+    "colourfulness": 0.239,
+    "dominant": [
+     "#DEB387",
+     "#435655",
+     "#C09A75",
+     "#232024"
+    ]
+   }
+  }
+ ],
+ "flashes": [],
+ "look_summary": {
+  "low_key_shots": 0.0,
+  "moving_camera_shots": 1.0,
+  "mean_brightness": 0.556,
+  "camera_kinds": [
+   "push_in",
+   "roll/orbit"
+  ]
+ },
+ "fingerprint": {
+  "file": "fingerprint.json",
+  "cadence": {
+   "moving_frames": 165,
+   "hold_ratio": 0.0,
+   "frames_per_drawing": 1.0,
+   "drawings_per_second": 24.0,
+   "label": "on ones"
+  },
+  "peaks": [],
+  "static_overlay": 0.0,
+  "rhythm": {}
+ }
+}

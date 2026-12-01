@@ -1,0 +1,593 @@
+{
+ "id": "D05",
+ "min_sec": 61.5,
+ "series": "DOOMSDAY FILES",
+ "part": 5,
+ "parts": 10,
+ "title": "The X-Men return",
+ "hook_title": "HAVEN'T SEEN X-MEN|SINCE 2006?",
+ "look": "blocky engine 3D (lightsaber reel)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "Aiden",
+  "fallback_kokoro": "bm_lewis",
+  "base_instruct": "A calm, low, confident male storyteller. Mid-low pitch, unhurried, warm, slightly dramatic, like a movie-trailer narrator telling a secret. Clear emphasis on key words. Deep chest voice."
+ },
+ "hud": {
+  "type": "gauge",
+  "label": "MULTIVERSE",
+  "unit": "%"
+ },
+ "music": {
+  "caption": "heroic 2000s superhero orchestral theme, driving strings and brass, adventurous, instrumental, no vocals",
+  "bpm": 126,
+  "key": "G minor",
+  "lifts": [
+   "s06",
+   "s11"
+  ],
+  "drop_out": [
+   "s15"
+  ]
+ },
+ "shots": [
+  {
+   "line": "Haven't seen an X-Men movie in twenty years? Here's the team in forty seconds.",
+   "instruct": "upbeat, helpful, fast",
+   "accent": "forty",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "profx",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "magneto",
+      "at": [
+       -2.8,
+       0.8
+      ],
+      "face": "stern",
+      "turn": 15,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "cyclops",
+      "at": [
+       2.8,
+       0.8
+      ],
+      "face": "stern",
+      "turn": -15,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "beast",
+      "at": [
+       -5.4,
+       2
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "mystique",
+      "at": [
+       5.4,
+       2
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s01",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Professor X. The most powerful mind on Earth.",
+   "instruct": "respectful",
+   "accent": "mind",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "profx",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "glow_hands@0.4#9ac8ff"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "PROFESSOR X",
+   "id": "s02",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Magneto. His oldest friend, and his oldest enemy.",
+   "instruct": "weighty",
+   "accent": "enemy",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "dusk",
+    "cast": [
+     {
+      "who": "magneto",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 0,
+      "do": [
+       "glow_hands@0.4#c85aff",
+       "float"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "low_push",
+    "fx": []
+   },
+   "tag": "MAGNETO",
+   "id": "s03",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Back in 2000, these movies kicked off the whole superhero boom.",
+   "instruct": "nostalgic",
+   "accent": "boom",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "memory",
+    "cast": [
+     {
+      "who": "profx",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "cyclops",
+      "at": [
+       2.8,
+       0.8
+      ],
+      "face": "smile",
+      "turn": -15,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "magneto",
+      "at": [
+       -2.8,
+       0.8
+      ],
+      "face": "stern",
+      "turn": 15,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "fx": []
+   },
+   "id": "s04",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Cyclops. Laser eyes he can't switch off.",
+   "instruct": "punchy",
+   "accent": "Laser",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "cyclops",
+      "at": [
+       0,
+       0
+      ],
+      "face": "stern",
+      "turn": 40,
+      "do": [
+       "turn_cam@0.3"
+      ]
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "fx": []
+   },
+   "tag": "CYCLOPS",
+   "id": "s05",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Beast. A genius in a blue fur coat.",
+   "instruct": "light, amused",
+   "accent": "genius",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "lab",
+    "mood": "studio",
+    "cast": [
+     {
+      "who": "beast",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "talk"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "BEAST",
+   "id": "s06",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Mystique. She can look like anyone, even you.",
+   "instruct": "sly",
+   "accent": "anyone",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "nyc_street",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "mystique",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smirk",
+      "turn": -40,
+      "do": [
+       "turn_cam@0.4"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "tag": "MYSTIQUE",
+   "flash": "blue",
+   "id": "s07",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Nightcrawler. Blink, and he's behind you.",
+   "instruct": "playful whisper on 'behind you'",
+   "accent": "Blink",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "night",
+    "cast": [
+     {
+      "who": "nightcrawler",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "whip",
+    "fx": [
+     "flash@0.5"
+    ]
+   },
+   "tag": "NIGHTCRAWLER",
+   "sfx": [
+    "whoosh@0.5"
+   ],
+   "id": "s08",
+   "hud": 70
+  },
+  {
+   "line": "And Gambit, who finally got his big-screen moment in Deadpool and Wolverine.",
+   "instruct": "fun",
+   "accent": "Gambit",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "void",
+    "mood": "void",
+    "cast": [
+     {
+      "who": "gambit",
+      "at": [
+       0,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "glow_hands@0.4#ff4fd0"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "orbit",
+    "fx": []
+   },
+   "tag": "GAMBIT",
+   "id": "s09",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "And most of the original actors are back, twenty-five years later.",
+   "instruct": "delighted",
+   "accent": "back",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "mansion",
+    "mood": "day",
+    "cast": [
+     {
+      "who": "beast",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "wave@0.3"
+      ]
+     },
+     {
+      "who": "nightcrawler",
+      "at": [
+       0,
+       0.4
+      ],
+      "face": "smile",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "mystique",
+      "at": [
+       2.4,
+       0
+      ],
+      "face": "smirk",
+      "turn": 0,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "push",
+    "fx": []
+   },
+   "id": "s10",
+   "hud": 70,
+   "sfx": []
+  },
+  {
+   "line": "Why does this matter? They're from a different universe.",
+   "instruct": "turning serious",
+   "accent": "different",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "space",
+    "mood": "cosmic",
+    "cast": [],
+    "frame": "wide",
+    "cam": "push",
+    "fx": [
+     "earths"
+    ]
+   },
+   "hud": 66,
+   "id": "s11",
+   "sfx": []
+  },
+  {
+   "line": "And when universes start crashing, nobody stays in their own lane.",
+   "instruct": "ominous",
+   "accent": "crashing",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "battlefield",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "cyclops",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "angry",
+      "turn": 20,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "magneto",
+      "at": [
+       1.6,
+       0.5
+      ],
+      "face": "stern",
+      "turn": -20,
+      "do": [
+       "glow_hands@0.3#c85aff"
+      ]
+     }
+    ],
+    "frame": "full",
+    "cam": "orbit",
+    "fx": []
+   },
+   "id": "s12",
+   "hud": 66,
+   "sfx": []
+  },
+  {
+   "line": "Picture two Magnetos in one room, and neither one backing down.",
+   "instruct": "playful, then tense",
+   "accent": "two",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "red",
+    "cast": [
+     {
+      "who": "magneto",
+      "at": [
+       -1.6,
+       0
+      ],
+      "face": "stern",
+      "turn": 25,
+      "do": [
+       "idle"
+      ]
+     },
+     {
+      "who": "magneto",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": "angry",
+      "turn": -25,
+      "do": [
+       "idle"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "orbit",
+    "fx": []
+   },
+   "id": "s13",
+   "hud": 66,
+   "sfx": []
+  },
+  {
+   "line": "But the biggest shock in the trailer isn't the X-Men. It's a man who was supposed to be retired.",
+   "instruct": "cliffhanger, slow on 'retired'",
+   "accent": "retired",
+   "pause_after": 0.25,
+   "stage": {
+    "set": "studio",
+    "mood": "memory",
+    "cast": [
+     {
+      "who": "steve",
+      "at": [
+       0,
+       0
+      ],
+      "face": "neutral",
+      "turn": 170,
+      "do": [
+       "turn_cam@0.6"
+      ]
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "fx": []
+   },
+   "hud": 63,
+   "id": "s14",
+   "sfx": []
+  },
+  {
+   "line": "Part six: why is Steve Rogers back?",
+   "instruct": "low, a promise",
+   "accent": "Steve",
+   "pause_after": 1.0,
+   "scene": "card_secretwars",
+   "card": "NEXT: PART 6|WHY IS STEVE ROGERS BACK?",
+   "id": "s15",
+   "hud": 63,
+   "sfx": []
+  }
+ ]
+}

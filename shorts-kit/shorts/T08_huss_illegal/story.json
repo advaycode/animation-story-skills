@@ -1,0 +1,942 @@
+{
+ "id": "T08",
+ "series": "IN THIS TOWN",
+ "part": 8,
+ "parts": 9,
+ "min_sec": 61.5,
+ "title": "In this town, saying huss is illegal",
+ "hook_title": "SAYING HUSS|IS ILLEGAL",
+ "hook_sec": 2.2,
+ "look": "blocky town (In This Town)",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "pause_scale": 0.6,
+ "caption_mode": "word",
+ "bloom": 0.3,
+ "voice": {
+  "engine": "qwen3",
+  "speaker": "ryan",
+  "fallback_kokoro": "am_puck",
+  "wps": 3.0,
+  "base_instruct": "An excited, playful 12-year-old boy telling a funny story to his friends. Bright, youthful, higher-pitched voice, fast and bouncy, big energy, comic timing, punchy short sentences."
+ },
+ "mix": {
+  "bed_db": -5,
+  "duck_db": -3.5,
+  "fx_db": 5
+ },
+ "hud": {
+  "type": "counter",
+  "label": "HUSS FINES",
+  "unit": "$"
+ },
+ "tags": "#inthistown #roblox #animation #story #funny #robloxstory #fyp #shorts #reels",
+ "music": {
+  "caption": "hard phonk beat, cowbell melody, heavy distorted 808 bass, jersey club kicks, drift phonk energy, aggressive but playful gym montage, 130 bpm, instrumental, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "lifts": [
+   "s17"
+  ],
+  "drop_out": []
+ },
+ "shots": [
+  {
+   "line": "In this town, saying huss is illegal.",
+   "instruct": "excited, punchy, fast",
+   "accent": "illegal",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "punch",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "NO HUSSING|$50 FINE",
+      "at": [
+       5,
+       8,
+       6
+      ],
+      "w": 7,
+      "h": 3,
+      "bg": "#e8452a",
+      "fg": "#ffffff"
+     }
+    ],
+    "fx": [
+     "flash@0.04"
+    ]
+   },
+   "hud": 0,
+   "id": "s01"
+  },
+  {
+   "line": "Last year, the whole town hussed at once. Every window broke.",
+   "instruct": "playful, quick",
+   "accent": "window",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man3",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0
+   },
+   "sfx": [
+    "boom@0.5"
+   ],
+   "id": "s02",
+   "hud": 0
+  },
+  {
+   "line": "So the mayor banned it.",
+   "instruct": "playful, quick",
+   "accent": "banned",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "id": "s03",
+   "hud": 0
+  },
+  {
+   "line": "Now the gym is silent. People lift weights and whisper, ow.",
+   "instruct": "playful, quick",
+   "accent": "ow",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "bank",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man2",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "idle"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "GYM - SILENCE",
+      "at": [
+       0,
+       18,
+       8
+      ],
+      "w": 7,
+      "h": 2,
+      "post": false
+     }
+    ],
+    "barbell": {
+     "at": [
+      0,
+      4
+     ]
+    }
+   },
+   "id": "s04",
+   "hud": 0
+  },
+  {
+   "line": "The huss police listen at every door.",
+   "instruct": "playful, quick",
+   "accent": "police",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "look_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "low_push",
+    "angle": 0
+   },
+   "id": "s05",
+   "hud": 0
+  },
+  {
+   "line": "But me? I can't train without hussing. It's physically impossible.",
+   "instruct": "playful, quick",
+   "accent": "impossible",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s06",
+   "hud": 0
+  },
+  {
+   "line": "So I trained in secret. Into a pillow.",
+   "instruct": "playful, quick",
+   "accent": "pillow",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "kneel"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s07",
+   "hud": 0
+  },
+  {
+   "line": "Huss, huss, huss.",
+   "instruct": "muffled into a pillow, heavy breathy exhales",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "kneel"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.2",
+    "stomp@0.45",
+    "stomp@0.7"
+   ],
+   "id": "s08",
+   "hud": 0
+  },
+  {
+   "line": "Push-ups. Sit-ups. Five hundred stairs. Every night.",
+   "instruct": "playful, quick",
+   "accent": "Every",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town",
+    "mood": "night_red",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "run:0,10"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "fly",
+    "angle": 0
+   },
+   "id": "s09",
+   "hud": 0
+  },
+  {
+   "line": "Then, knock knock. Huss police.",
+   "instruct": "playful, quick",
+   "accent": "police",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "cop",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "point"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "hit@0.1",
+    "hit@0.3"
+   ],
+   "hud": 50,
+   "id": "s10"
+  },
+  {
+   "line": "Fifty dollar fine. My whole allowance.",
+   "instruct": "playful, quick",
+   "accent": "Fifty",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "home",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "facepalm"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "sfx": [
+    "cash@0.3"
+   ],
+   "hud": 50,
+   "id": "s11"
+  },
+  {
+   "line": "Then the big day. Tug of war against the next town.",
+   "instruct": "playful, quick",
+   "accent": "Tug",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "TUG OF WAR|FINAL",
+      "at": [
+       0,
+       14,
+       8
+      ],
+      "w": 8,
+      "h": 3,
+      "bg": "#ffd23a"
+     }
+    ],
+    "crowd": {
+     "n": 22,
+     "do": [
+      "cheer"
+     ]
+    }
+   },
+   "sfx": [
+    "cheer@0"
+   ],
+   "id": "s12",
+   "hud": 50
+  },
+  {
+   "line": "Their team hussed so hard the ground shook.",
+   "instruct": "playful, quick",
+   "accent": "shook",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "rival1",
+      "at": [
+       -4,
+       6,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0,
+      "scale": 1.2
+     },
+     {
+      "who": "rival2",
+      "at": [
+       4,
+       6,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0,
+      "scale": 1.2
+     }
+    ],
+    "frame": "full",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "rumble@0"
+   ],
+   "id": "s13",
+   "hud": 50
+  },
+  {
+   "line": "Our team pulled. In total silence.",
+   "instruct": "playful, quick",
+   "accent": "silence",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "man1",
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     },
+     {
+      "who": "man3",
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "face": "worried",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s14",
+   "hud": 50
+  },
+  {
+   "line": "We slid forward. One metre from losing.",
+   "instruct": "playful, quick",
+   "accent": "losing",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "shocked"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "punch",
+    "angle": 0
+   },
+   "sfx": [
+    "heartbeat@0"
+   ],
+   "id": "s15",
+   "hud": 50
+  },
+  {
+   "line": "I grabbed the rope. I looked at the mayor.",
+   "instruct": "slow, intense",
+   "accent": "mayor",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s16",
+   "hud": 50
+  },
+  {
+   "line": "Do it, he whispered.",
+   "instruct": "whisper",
+   "accent": "Do",
+   "pause_after": 0.4,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "nod"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "ecu",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s17",
+   "hud": 50
+  },
+  {
+   "line": "Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "handheld",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.35",
+    "stomp@0.60"
+   ],
+   "hud": 50,
+   "id": "s18"
+  },
+  {
+   "line": "Then the whole town joined in.",
+   "instruct": "playful, quick",
+   "accent": "whole",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "shout",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "crane",
+    "angle": 0,
+    "crowd": {
+     "n": 24,
+     "do": [
+      "fight"
+     ],
+     "face": "shout"
+    }
+   },
+   "id": "s19",
+   "hud": 50
+  },
+  {
+   "line": "Huss, Huss, Huss, Huss.",
+   "instruct": "heavy breathy exhales on every huss, panting mid-workout, rhythmic and hype, like gym grunts on the beat",
+   "accent": "Huss",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "stern",
+      "do": [
+       "fight"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "wide",
+    "cam": "orbit",
+    "angle": 0
+   },
+   "sfx": [
+    "stomp@0.10",
+    "stomp@0.29",
+    "stomp@0.47",
+    "stomp@0.66"
+   ],
+   "hud": 50,
+   "id": "s20"
+  },
+  {
+   "line": "We pulled them right across the line. Every window in town broke again.",
+   "instruct": "playful, quick",
+   "accent": "window",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "arms_up"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "crane",
+    "angle": 0,
+    "confetti": true
+   },
+   "sfx": [
+    "boom@0.4",
+    "cheer@0.6"
+   ],
+   "id": "s21",
+   "hud": 50
+  },
+  {
+   "line": "The mayor asked, when did you get so strong?",
+   "instruct": "amazed",
+   "accent": "strong",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "mayor",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "shock",
+      "do": [
+       "talk"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "close",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s22",
+   "hud": 50
+  },
+  {
+   "line": "While you were out whispering.",
+   "instruct": "cool, slow, iconic",
+   "accent": "whispering",
+   "pause_after": 0.5,
+   "stage": {
+    "set": "stadium_town",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smirk",
+      "do": [
+       "arms_cross"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "full",
+    "cam": "punch",
+    "angle": 0
+   },
+   "id": "s23",
+   "hud": 50
+  },
+  {
+   "line": "Hussing is legal again. Just not near windows.",
+   "instruct": "playful, quick",
+   "accent": "windows",
+   "pause_after": 0.3,
+   "stage": {
+    "set": "town_square",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       2,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "shrug"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0,
+    "signs": [
+     {
+      "text": "HUSSING OK|(NOT NEAR WINDOWS)",
+      "at": [
+       5,
+       8,
+       6
+      ],
+      "w": 7,
+      "h": 3,
+      "bg": "#3ac85a",
+      "fg": "#ffffff"
+     }
+    ]
+   },
+   "hud": 0,
+   "id": "s24"
+  },
+  {
+   "line": "Comment huss if you train while they party.",
+   "instruct": "cheerful sign-off",
+   "accent": "huss",
+   "pause_after": 0.8,
+   "stage": {
+    "set": "court",
+    "mood": "sunny",
+    "cast": [
+     {
+      "who": "hoodie",
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "face": "smile",
+      "do": [
+       "wave"
+      ],
+      "turn": 0
+     }
+    ],
+    "frame": "medium",
+    "cam": "push",
+    "angle": 0
+   },
+   "id": "s25",
+   "hud": 0
+  }
+ ]
+}

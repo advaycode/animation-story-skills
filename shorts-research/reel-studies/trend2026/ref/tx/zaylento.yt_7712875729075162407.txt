@@ -1,0 +1,49 @@
+[   0.0] In this town, you can see how loyal everyone is.
+[   3.0] Everyone has a loyalty percentage floating above their head.
+[   6.0] The higher the number, the more loyal they are.
+[   8.0] My dog, Max, has 100%.
+[  11.0] But when my neighbor offers him a sausage, his loyalty drops to zero.
+[  15.0] He immediately runs into my neighbor's house and refuses to come back.
+[  19.0] Bro, I've been feeding you for five years.
+[  22.0] My best friend, Tyler, has 99%.
+[  25.0] But whenever I order French fries, it drops to 50.
+[  28.0] He always promises not to steal my food, and then eats half of it when I'm not looking.
+[  33.0] And our mayor, he has a loyalty percentage of one.
+[  36.0] And somehow, people still vote for him.
+[  39.0] But my parents have always been different.
+[  41.0] They both had 100% loyalty.
+[  44.0] Until last Monday, a new fitness trainer moved into our neighborhood.
+[  48.0] And suddenly, my mom's loyalty dropped to 80%.
+[  51.0] The next morning, it dropped to 60.
+[  54.0] And when the trainer walked past our house, it dropped to 2%.
+[  57.0] What is going on?
+[  59.0] My dad didn't seem to notice anything, so I decided to investigate.
+[  63.0] Every morning, my dad left for work at 8.
+[  66.0] And exactly 10 minutes later, the fitness trainer knocked on our door.
+[  70.0] My mom always let him inside.
+[  72.0] Then, she closed all the curtains.
+[  74.0] One morning, I pretended to leave for school.
+[  77.0] But instead, I hid behind a bush.
+[  79.0] The trainer arrived again.
+[  81.0] He was carrying a mysterious black bag.
+[  83.0] My mom quickly pulled him inside.
+[  86.0] Then, I heard something strange coming from the living room.
+[  91.0] What are they doing in there?
+[  92.0] I climbed onto a trash can and looked through the window.
+[  95.0] And what I saw made absolutely no sense.
+[  98.0] My mom was sitting on the couch, eating a massive cheeseburger.
+[ 102.0] The fitness trainer opened his bag.
+[ 104.0] It was filled with burgers, pizza, fries, and chocolate.
+[ 108.0] Apparently, my parents had promised each other to follow a strict diet.
+[ 112.0] But the fitness trainer was secretly selling fast food to his clients.
+[ 116.0] That's why my mom's loyalty was so low.
+[ 118.0] I immediately ran to my dad's office to tell him everything.
+[ 121.0] But when I opened his office door, my dad was sitting behind his desk,
+[ 125.0] surrounded by empty pizza boxes.
+[ 128.0] And the same fitness trainer was standing next to him.
+[ 131.0] My dad slowly looked at me.
+[ 133.0] His loyalty dropped to zero.
+[ 135.0] Then, he offered me a slice of pizza to keep quiet.
+[ 138.0] I looked at my own loyalty percentage.
+[ 140.0] It dropped from 100 to zero.
+[ 143.0] Sorry, Mom.
